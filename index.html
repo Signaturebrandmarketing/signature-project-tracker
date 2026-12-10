@@ -549,6 +549,12 @@
   .act-seo { background: rgba(52,211,153,0.15); color: var(--green); }
   .act-ads { background: rgba(251,146,60,0.15); color: var(--orange); }
   .act-optimization { background: rgba(167,139,250,0.15); color: var(--accent); }
+  .act-now { background: rgba(248,113,113,0.15); color: var(--red); }
+  .act-week { background: rgba(251,146,60,0.15); color: var(--orange); }
+  .act-money { background: rgba(52,211,153,0.15); color: var(--green); }
+  .act-decide { background: rgba(167,139,250,0.15); color: var(--accent); }
+  .act-content { background: rgba(96,165,250,0.15); color: var(--blue); }
+  .act-waiting, .act-ezra, .act-later, .act-done { background: rgba(148,163,184,0.15); color: var(--text-secondary, #94a3b8); }
 
   .action-empty {
     text-align: center;
@@ -933,7 +939,9 @@ function saveActionsDone(done) {
 }
 function toggleActionDone(id) {
   const done = loadActionsDone();
-  done[id] = !done[id];
+  const item = ((window._d && window._d.actionItems) || []).find(i => i.id === id);
+  const cur = (id in done) ? !!done[id] : !!(item && item.status === 'done');
+  done[id] = !cur;
   saveActionsDone(done);
   renderActionItems(window._d);
 }
@@ -942,7 +950,8 @@ function renderActionItems(data) {
   const items = data.actionItems || [];
   const done = loadActionsDone();
   const total = items.length;
-  const completedCount = items.filter(i => done[i.id]).length;
+  const isItemDone = (i) => (i.id in done) ? !!done[i.id] : i.status === 'done';
+  const completedCount = items.filter(isItemDone).length;
   const pendingCount = total - completedCount;
   const pct = total > 0 ? Math.round((completedCount / total) * 100) : 0;
 
@@ -954,15 +963,29 @@ function renderActionItems(data) {
     'seo': 'SEO',
     'ads': 'Ads',
     'optimization': 'Optimization',
+    'now': 'Do now',
+    'week': 'This week',
+    'money': 'Money',
+    'decide': 'Your decisions',
+    'content': 'Record',
+    'waiting': 'Waiting on others',
+    'ezra': 'Ezra',
+    'later': 'Coming up',
+    'done': 'Done',
   };
+  const whoLabels = { 'you': 'You', 'ezra': 'Ezra', 'both': 'You + Ezra' };
+  const fmtDue = (d) => { if (!d) return ''; const [y,m,dd] = d.split('-').map(Number); return new Date(y, m-1, dd).toLocaleDateString('en-US', { weekday: 'short', month: 'numeric', day: 'numeric' }); };
+  const todayStr = new Date().toLocaleDateString('en-CA');
 
   // Sort: critical > high > medium > low, pending before done
   const priorityOrder = { 'critical': 0, 'high': 1, 'medium': 2, 'low': 3 };
   const sorted = [...items].sort((a, b) => {
-    const aDone = !!done[a.id];
-    const bDone = !!done[b.id];
+    const aDone = isItemDone(a);
+    const bDone = isItemDone(b);
     if (aDone !== bDone) return aDone ? 1 : -1;
-    return (priorityOrder[a.priority] || 99) - (priorityOrder[b.priority] || 99);
+    const pa = priorityOrder[a.priority] ?? 99, pb = priorityOrder[b.priority] ?? 99;
+    if (pa !== pb) return pa - pb;
+    return (a.due || '9999') < (b.due || '9999') ? -1 : (a.due || '9999') > (b.due || '9999') ? 1 : 0;
   });
 
   const filtered = actionFilter === 'all' ? sorted : sorted.filter(i => i.category === actionFilter);
@@ -971,7 +994,7 @@ function renderActionItems(data) {
     <div class="action-panel">
       <div class="action-header" onclick="toggleActionsOpen()">
         <div class="action-header-left">
-          <h2>Action Items</h2>
+          <h2>To-Do List</h2>
           <span class="action-badge">${pendingCount} pending</span>
         </div>
         <div class="action-arrow ${actionsOpen ? 'open' : ''}">\u25BC</div>
@@ -986,7 +1009,8 @@ function renderActionItems(data) {
         </div>
         <div class="action-list">
           ${filtered.length === 0 ? `<div class="action-empty">All clear \u2014 no pending items in this category</div>` : filtered.map(item => {
-            const isDone = !!done[item.id];
+            const isDone = isItemDone(item);
+            const overdue = !isDone && item.due && (item.dueEnd || item.due) < todayStr;
             return `
               <div class="action-item ${isDone ? 'done' : ''}">
                 <div class="action-checkbox" onclick="toggleActionDone('${item.id}')"></div>
@@ -996,8 +1020,10 @@ function renderActionItems(data) {
                   <div class="action-desc">${item.description}</div>
                   <div class="action-meta">
                     <span class="action-category-tag act-${item.category}">${catLabels[item.category] || item.category}</span>
-                    <span class="action-meta-item">\u23F1 ${item.estimatedTime}</span>
-                    <span class="action-impact">\u2191 ${item.impact}</span>
+                    ${item.due ? `<span class="action-meta-item"${overdue ? ' style="color:var(--red)"' : ''}>\u{1F4C5} ${fmtDue(item.due)}${item.dueEnd ? ' \u2013 ' + fmtDue(item.dueEnd) : ''}${item.time ? ' \u00B7 ' + item.time : ''}${overdue ? ' \u00B7 overdue' : ''}</span>` : ''}
+                    ${item.who ? `<span class="action-meta-item">\u{1F464} ${whoLabels[item.who] || item.who}</span>` : ''}
+                    ${item.estimatedTime ? `<span class="action-meta-item">\u23F1 ${item.estimatedTime}</span>` : ''}
+                    ${item.impact ? `<span class="action-impact">\u2191 ${item.impact}</span>` : ''}
                   </div>
                 </div>
               </div>
