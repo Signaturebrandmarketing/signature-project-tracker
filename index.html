@@ -120,6 +120,11 @@ h2.sec em{font-style:italic;color:var(--gold-soft)}
 .ring{position:relative;width:78px;height:78px;flex:none}
 .ring svg{transform:rotate(-90deg)}
 .ring b{position:absolute;inset:0;display:grid;place-items:center;font-family:var(--serif);font-size:26px;font-weight:500;color:var(--fg)}
+.scores{display:flex;gap:18px;margin-top:8px}
+.scores div{display:flex;flex-direction:column}
+.scores b{font-family:var(--serif);font-size:24px;font-weight:500;line-height:1;color:var(--fg)}
+.scores span{font-size:9px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--muted);margin-top:5px}
+.scores .togo b{color:#d8b636}.scores .hit b{color:#3fbf7f}
 /* health colors: green / yellow / orange / red / slate */
 :root{--g-bg:#1d5c3b;--g-br:#c9a567;--g-tx:#e6cf9a;--y-bg:#d8b636;--y-tx:#1a1503;--o-bg:#d0702c;--o-tx:#1c0c02;--r-bg:#b23a2c;--r-tx:#fff2ee;--s-bg:#27303b;--s-br:#3b4757;--s-tx:#a7b3c2}
 .htiles{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;flex:1;min-width:0}
@@ -335,6 +340,10 @@ function renderProjects(d) {
   const n = h => P.filter(p => p.health === h).length;
   const quiet = P.filter(p => QUIET.includes(p.health)).length;
   const C = 2 * Math.PI * 34, off = C * (1 - score / 100);
+  const goal = Math.max(1, Math.min(100, Number(d.target) || 95));
+  const gap = Math.max(0, goal - score);
+  const ga = (goal / 100) * 2 * Math.PI, gx = 39 + 34 * Math.cos(ga), gy = 39 + 34 * Math.sin(ga);
+  const lift = active.map(p => ({ p, add: (100 - (HEALTH_SCORE[p.health] ?? 60)) / active.length })).sort((a, b) => b.add - a.add)[0];
   const order = { blocked:0, 'needs-attention':1, building:2, healthy:3, planned:4, paused:5, idle:6 };
   const featured = P.filter(p => p.featured);
   const sorted = P.filter(p => !p.featured).sort((a, b) => (order[a.health] ?? 9) - (order[b.health] ?? 9) || (b.lastActivity || '').localeCompare(a.lastActivity || ''));
@@ -350,8 +359,12 @@ function renderProjects(d) {
     </section>`; }).join('')}
     <div class="health">
       <div style="display:flex;align-items:center;gap:16px">
-        <div class="ring"><svg width="78" height="78"><circle cx="39" cy="39" r="34" fill="none" stroke="rgba(201,165,103,.14)" stroke-width="4"/><circle cx="39" cy="39" r="34" fill="none" stroke="url(#g)" stroke-width="4" stroke-linecap="round" stroke-dasharray="${C}" stroke-dashoffset="${off}"/><defs><linearGradient id="g"><stop offset="0" stop-color="#c79e4d"/><stop offset="1" stop-color="#e6cf9a"/></linearGradient></defs></svg><b>${score}</b></div>
-        <div><div class="eyebrow">Ecosystem health</div><div style="font-size:12.5px;color:var(--muted);margin-top:6px">Across the ${active.length} projects in motion</div></div>
+        <div class="ring"><svg width="78" height="78"><circle cx="39" cy="39" r="34" fill="none" stroke="rgba(201,165,103,.14)" stroke-width="4"/><circle cx="39" cy="39" r="34" fill="none" stroke="url(#g)" stroke-width="4" stroke-linecap="round" stroke-dasharray="${C}" stroke-dashoffset="${off}"/><circle cx="${gx.toFixed(1)}" cy="${gy.toFixed(1)}" r="4" fill="#0a0a0a" stroke="#e6cf9a" stroke-width="2"/><defs><linearGradient id="g"><stop offset="0" stop-color="#c79e4d"/><stop offset="1" stop-color="#e6cf9a"/></linearGradient></defs></svg><b>${score}</b></div>
+        <div style="flex:1;min-width:0">
+          <div class="eyebrow">Ecosystem health score</div>
+          <div class="scores"><div><b>${score}</b><span>Now</span></div><div><b>${goal}</b><span>Goal</span></div><div class="${gap ? 'togo' : 'hit'}"><b>${gap ? gap : '✓'}</b><span>${gap ? 'To goal' : 'Goal hit'}</span></div></div>
+          <div style="font-size:12px;color:var(--muted);margin-top:8px">Across the ${active.length} projects in motion${gap && lift ? ` · Biggest lift: ${esc(lift.p.name)} to Healthy adds +${Math.round(lift.add)}` : ''}</div>
+        </div>
       </div>
       <div class="htiles">
         <div class="ht hc-healthy"><b>${n('healthy')}</b><span>Healthy</span></div>
