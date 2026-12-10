@@ -983,11 +983,11 @@
         "id": "ghl-agency",
         "name": "GoHighLevel Agency",
         "icon": "layers",
-        "monthToDate": 97.0,
+        "monthToDate": 297.0,
         "lastMonth": 97.0,
-        "dailyAvg": 3.23,
-        "trend": "stable",
-        "note": "Agency plan $97 (promo ended Nov 2026) · card •0978 has declined 4× — watch · synced 2026-12-10 07:05",
+        "dailyAvg": 9.9,
+        "trend": "up",
+        "note": "Agency plan $297/mo (Ken, 12/10/26; was $97) · updated 2026-12-10",
         "category": "infra"
       },
       {
@@ -1198,7 +1198,7 @@
         "total": 41.8
       }
     ],
-    "stackTotalMonthToDate": 610.0,
+    "stackTotalMonthToDate": 810.0,
     "lastSynced": "2026-12-10 07:05"
   },
   "projects": [
