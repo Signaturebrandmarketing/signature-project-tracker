@@ -941,7 +941,7 @@
     }
   ],
   "costs": {
-    "monthlyBudget": 700,
+    "monthlyBudget": 850,
     "alertThreshold": 80,
     "currentMonth": "2026-12",
     "services": [
