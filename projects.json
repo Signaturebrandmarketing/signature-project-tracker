@@ -1203,6 +1203,19 @@
   },
   "projects": [
     {
+      "id": "clothing-line",
+      "name": "SIG-NUH-TURE",
+      "subtitle": "Signature Clothing Line",
+      "featured": true,
+      "spotlight": "Now launching",
+      "status": "active",
+      "health": "healthy",
+      "now": "Everything is set up. The push is starting now.",
+      "description": "“Make your own Signature”: mix-and-match apparel with a live design builder, curated collections and local print fulfillment in Winter Haven.",
+      "lastActivity": "2026-12-10",
+      "link": "https://sig-nuh-ture.com"
+    },
+    {
       "id": "liveloop",
       "name": "Signature LiveLoop™",
       "status": "active",
@@ -1331,9 +1344,41 @@
       "description": "Complimentary apartment-community events run with ambassadors.",
       "lastActivity": "2026-11-13",
       "link": ""
+    },
+    {
+      "id": "academy",
+      "name": "Signature Branding Academy",
+      "status": "planned",
+      "health": "planned",
+      "now": "Next: finish the Higgsfield work, then record talking-head, instructional content for it.",
+      "description": "The Signature DNA method taught step by step, with the free Signature DNA Kit.",
+      "lastActivity": "2026-12-10"
+    },
+    {
+      "id": "tow-outbound",
+      "name": "Signature Tow · Outbound",
+      "status": "active",
+      "health": "idle",
+      "now": "Cold email to towing companies is still running. Not a focus right now.",
+      "description": "Outbound for Signature’s towing-company offer.",
+      "lastActivity": "2026-12-10"
+    },
+    {
+      "id": "good-hands-hauling",
+      "name": "Good Hands Hauling",
+      "status": "paused",
+      "health": "paused",
+      "now": "Set up (brand, services, pricing and a launch plan). Not being pushed right now.",
+      "description": "Junk removal and construction cleanup in Winter Haven and Polk County.",
+      "lastActivity": "2026-08-09"
     }
   ],
   "timeline": [
+    {
+      "date": "2026-12-10",
+      "project": "Project Tracker",
+      "entry": "Ken’s review: SIG-NUH-TURE (the clothing line) is back and in the spotlight as the next push. The Academy, Signature Tow outbound and Good Hands Hauling are back on the board as planned, idle and paused. Health colors are now green, yellow, orange and red, and the To-Do counts work as filters."
+    },
     {
       "date": "2026-12-10",
       "project": "Project Tracker",
