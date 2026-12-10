@@ -2,1571 +2,429 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Signature Projects — Claude Tracker</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#010101">
+<meta name="robots" content="noindex">
+<title>Signature · Project Tracker</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-  :root {
-    --bg: #0a0a0f;
-    --card: #12121a;
-    --border: #1e1e2e;
-    --text: #e4e4e7;
-    --muted: #71717a;
-    --accent: #a78bfa;
-    --green: #34d399;
-    --yellow: #fbbf24;
-    --red: #f87171;
-    --blue: #60a5fa;
-    --orange: #fb923c;
-  }
-  * { margin: 0; padding: 0; box-sizing: border-box; }
-  body {
-    font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', sans-serif;
-    background: var(--bg);
-    color: var(--text);
-    min-height: 100vh;
-    padding: 2rem;
-  }
-  .header {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    margin-bottom: 1.5rem;
-    padding-bottom: 1.25rem;
-    border-bottom: 1px solid var(--border);
-  }
-  .header h1 { font-size: 1.5rem; font-weight: 600; letter-spacing: -0.02em; }
-  .header h1 span { color: var(--accent); }
-  .live-badge { display: flex; align-items: center; gap: 0.5rem; font-size: 0.8rem; color: var(--muted); }
-  .live-dot { width: 8px; height: 8px; background: var(--green); border-radius: 50%; animation: pulse 2s infinite; }
-  @keyframes pulse { 0%,100%{opacity:1} 50%{opacity:0.4} }
+:root{
+  --bg:#010101;--card:#0a0a0a;--card2:#0e0d0b;--panel:#100f0d;
+  --line:rgba(201,165,103,.18);--line2:rgba(201,165,103,.38);
+  --gold:#c9a567;--gold-deep:#c79e4d;--gold-soft:#e6cf9a;--ink:#0b0904;
+  --fg:#ffffff;--body:#d9d4c9;--muted:#989898;--dim:#6e6a62;
+  --alert:#d98a74;--ok:#9fbf8f;
+  --serif:"Playfair Display",Georgia,serif;
+  --sans:Inter,-apple-system,"Helvetica Neue",Arial,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--body);font-family:var(--sans);line-height:1.55;-webkit-font-smoothing:antialiased;min-height:100vh;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;background:radial-gradient(900px 520px at 50% -10%,rgba(201,165,103,.13),transparent 65%);pointer-events:none;z-index:0}
+a{color:inherit}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+.wrap{position:relative;z-index:1;max-width:860px;margin:0 auto;padding:0 18px calc(48px + env(safe-area-inset-bottom))}
+.eyebrow{font-size:10.5px;letter-spacing:.28em;text-transform:uppercase;color:var(--gold);font-weight:600}
+.hair{height:1px;background:linear-gradient(90deg,transparent,var(--line2) 15%,var(--line2) 85%,transparent)}
+.serif{font-family:var(--serif)}
 
-  /* HERO SCORE */
-  .hero-score {
-    background: var(--card);
-    border: 1px solid var(--border);
-    border-radius: 16px;
-    padding: 1.75rem 2rem;
-    margin-bottom: 1.5rem;
-    display: flex;
-    align-items: center;
-    gap: 2rem;
-  }
-  .score-ring {
-    position: relative;
-    width: 120px;
-    height: 120px;
-    flex-shrink: 0;
-  }
-  .score-ring svg { transform: rotate(-90deg); }
-  .score-ring-bg { fill: none; stroke: var(--border); stroke-width: 8; }
-  .score-ring-fill { fill: none; stroke-width: 8; stroke-linecap: round; transition: stroke-dashoffset 1s ease, stroke 0.5s ease; }
-  .score-number {
-    position: absolute;
-    top: 50%;
-    left: 50%;
-    transform: translate(-50%, -50%);
-    text-align: center;
-  }
-  .score-number .value { font-size: 2.2rem; font-weight: 800; line-height: 1; }
-  .score-number .label { font-size: 0.6rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.06em; margin-top: 0.15rem; }
-  .score-details { flex: 1; min-width: 0; }
-  .score-details h2 { font-size: 1rem; font-weight: 600; margin-bottom: 0.5rem; }
-  .score-breakdown {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
-    gap: 0.5rem;
-    margin-bottom: 0.75rem;
-  }
-  .breakdown-item {
-    display: flex;
-    align-items: center;
-    gap: 0.4rem;
-    font-size: 0.72rem;
-  }
-  .bd-dot { width: 8px; height: 8px; border-radius: 50%; flex-shrink: 0; }
-  .bd-count { font-weight: 700; min-width: 14px; }
-  .target-bar {
-    display: flex;
-    align-items: center;
-    gap: 0.75rem;
-    margin-top: 0.5rem;
-  }
-  .target-track {
-    flex: 1;
-    height: 6px;
-    background: var(--border);
-    border-radius: 6px;
-    position: relative;
-    overflow: visible;
-  }
-  .target-fill {
-    height: 100%;
-    border-radius: 6px;
-    transition: width 1s ease;
-  }
-  .target-marker {
-    position: absolute;
-    top: -3px;
-    height: 12px;
-    width: 2px;
-    background: var(--text);
-    border-radius: 1px;
-    transition: left 0.5s;
-  }
-  .target-label { font-size: 0.65rem; color: var(--muted); white-space: nowrap; }
+/* header */
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:18px 0 14px}
+.top img{height:46px;width:auto;display:block}
+.top-meta{text-align:right}
+.top-meta .eyebrow{display:block}
+.live{display:inline-flex;align-items:center;gap:6px;font-size:11px;color:var(--muted);margin-top:4px}
+.live i{width:6px;height:6px;border-radius:50%;background:var(--gold);box-shadow:0 0 8px var(--gold);animation:pulse 2.4s infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
 
-  /* COST TRACKER */
-  .cost-panel {
-    background: var(--card);
-    border: 1px solid var(--border);
-    border-radius: 16px;
-    padding: 1.5rem 1.75rem;
-    margin-bottom: 1.5rem;
-  }
-  .cost-header {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    margin-bottom: 1rem;
-  }
-  .cost-header-left { display: flex; align-items: center; gap: 0.5rem; }
-  .cost-header-left::before { content: ''; width: 3px; height: 14px; background: var(--green); border-radius: 2px; }
-  .cost-header h2 { font-size: 0.85rem; font-weight: 600; }
-  .cost-total {
-    text-align: right;
-  }
-  .cost-total .amount { font-size: 1.5rem; font-weight: 800; line-height: 1; }
-  .cost-total .sub { font-size: 0.62rem; color: var(--muted); margin-top: 0.15rem; }
-  .cost-budget-bar {
-    margin-bottom: 1.25rem;
-  }
-  .cost-budget-labels {
-    display: flex;
-    justify-content: space-between;
-    font-size: 0.65rem;
-    color: var(--muted);
-    margin-bottom: 0.35rem;
-  }
-  .cost-budget-track {
-    height: 8px;
-    background: var(--border);
-    border-radius: 8px;
-    overflow: hidden;
-    position: relative;
-  }
-  .cost-budget-fill {
-    height: 100%;
-    border-radius: 8px;
-    transition: width 0.8s ease;
-  }
-  .cost-budget-alert {
-    font-size: 0.68rem;
-    margin-top: 0.4rem;
-    padding: 0.3rem 0.6rem;
-    border-radius: 6px;
-    display: none;
-  }
-  .cost-budget-alert.show { display: block; }
-  .cost-services {
-    display: grid;
-    grid-template-columns: 1fr;
-    gap: 0.4rem;
-    margin-bottom: 1.25rem;
-  }
-  .cost-service {
-    display: flex;
-    align-items: center;
-    gap: 0.6rem;
-    padding: 0.5rem 0.6rem;
-    border-radius: 8px;
-    background: rgba(255,255,255,0.02);
-    transition: background 0.2s;
-  }
-  .cost-service:hover { background: rgba(255,255,255,0.04); }
-  .cost-svc-icon {
-    width: 28px;
-    height: 28px;
-    border-radius: 8px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-size: 0.7rem;
-    flex-shrink: 0;
-  }
-  .svc-ai { background: rgba(167,139,250,0.15); color: var(--accent); }
-  .svc-infrastructure { background: rgba(96,165,250,0.15); color: var(--blue); }
-  .svc-platform { background: rgba(251,191,36,0.15); color: var(--yellow); }
-  .svc-payments { background: rgba(52,211,153,0.15); color: var(--green); }
-  .svc-advertising { background: rgba(248,113,113,0.15); color: var(--red); }
-  .cost-svc-info { flex: 1; min-width: 0; }
-  .cost-svc-name { font-size: 0.74rem; font-weight: 500; }
-  .cost-svc-note { font-size: 0.6rem; color: var(--muted); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-  .cost-svc-amount { text-align: right; flex-shrink: 0; }
-  .cost-svc-mtd { font-size: 0.8rem; font-weight: 700; }
-  .cost-svc-trend { font-size: 0.58rem; }
-  .trend-up { color: var(--red); }
-  .trend-down { color: var(--green); }
-  .trend-stable { color: var(--muted); }
-  .cost-chart {
-    margin-top: 0.75rem;
-  }
-  .cost-chart-title { font-size: 0.7rem; color: var(--muted); margin-bottom: 0.5rem; }
-  .cost-bars {
-    display: flex;
-    align-items: flex-end;
-    gap: 3px;
-    height: 50px;
-  }
-  .cost-bar-col {
-    flex: 1;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 2px;
-  }
-  .cost-bar {
-    width: 100%;
-    border-radius: 3px 3px 0 0;
-    transition: height 0.5s ease;
-    min-height: 2px;
-  }
-  .cost-bar-label { font-size: 0.5rem; color: var(--muted); }
+/* status strip */
+#gemini-status{margin:6px 0 0}
+.strip{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-size:12px;color:var(--muted);padding:9px 12px;border:1px solid var(--line);border-radius:8px;background:rgba(16,15,13,.6)}
+.strip b{color:var(--body);font-weight:600}
+.strip i{width:7px;height:7px;border-radius:50%;flex:none}
+.strip.bad{border-color:rgba(217,138,116,.55);background:rgba(217,138,116,.08);color:var(--body)}
+.strip.bad b{color:var(--alert)}
+.strip a{color:var(--alert);font-weight:600}
 
-  /* ECOSYSTEM MAP */
-  .eco-section {
-    background: var(--card);
-    border: 1px solid var(--border);
-    border-radius: 16px;
-    padding: 1.5rem 1.75rem;
-    margin-bottom: 1.5rem;
-  }
-  .eco-toggle {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    cursor: pointer;
-    -webkit-tap-highlight-color: transparent;
-  }
-  .eco-toggle-left { display: flex; align-items: center; gap: 0.5rem; }
-  .eco-toggle-left::before { content: ''; width: 3px; height: 14px; background: var(--accent); border-radius: 2px; }
-  .eco-toggle h2 { font-size: 0.85rem; font-weight: 600; }
-  .eco-arrow { font-size: 0.7rem; color: var(--muted); transition: transform 0.3s; }
-  .eco-arrow.open { transform: rotate(180deg); }
-  .eco-body { display: none; margin-top: 1.25rem; }
-  .eco-body.open { display: block; }
+/* hero */
+.hero{padding:30px 0 18px}
+.hero h1{font-family:var(--serif);font-weight:500;color:var(--fg);font-size:clamp(38px,9vw,58px);line-height:1.02;margin:10px 0 0;letter-spacing:-.01em}
+.hero h1 em{font-style:italic;color:var(--gold-soft)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:22px}
+.stat{border:1px solid var(--line);background:linear-gradient(180deg,#121110,#0a0a0a);border-radius:10px;padding:12px 12px 10px}
+.stat b{display:block;font-family:var(--serif);font-weight:500;font-size:30px;line-height:1;color:var(--fg)}
+.stat b.warn{color:var(--alert)}
+.stat b.gold{color:var(--gold-soft)}
+.stat span{display:block;font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--dim);margin-top:7px}
+.prog{margin-top:14px;display:flex;align-items:center;gap:10px;font-size:11px;color:var(--dim);letter-spacing:.06em}
+.prog .track{flex:1;height:3px;background:rgba(201,165,103,.12);border-radius:3px;overflow:hidden}
+.prog .fill{height:100%;background:linear-gradient(90deg,var(--gold-deep),var(--gold-soft));border-radius:3px;transition:width .5s}
 
-  /* Umbrella */
-  .eco-umbrella {
-    text-align: center;
-    margin-bottom: 1.5rem;
-  }
-  .eco-umbrella-name {
-    font-size: 1rem;
-    font-weight: 700;
-    color: var(--accent);
-    margin-bottom: 0.2rem;
-  }
-  .eco-umbrella-tagline {
-    font-size: 0.68rem;
-    color: var(--muted);
-    font-style: italic;
-  }
-  .eco-connector-v {
-    width: 2px;
-    height: 20px;
-    background: var(--border);
-    margin: 0 auto;
-  }
+/* filters */
+.chips{display:flex;gap:8px;overflow-x:auto;padding:14px 18px 12px;margin:0 -18px;scrollbar-width:none;-webkit-overflow-scrolling:touch;position:sticky;top:0;z-index:5;background:linear-gradient(180deg,var(--bg) 78%,rgba(1,1,1,0))}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:none;font-size:12px;letter-spacing:.03em;padding:7px 13px;border:1px solid var(--line2);border-radius:999px;color:var(--body);white-space:nowrap;transition:.15s}
+.chip small{color:var(--dim);margin-left:5px;font-size:11px}
+.chip.on{background:var(--gold);border-color:var(--gold);color:var(--ink);font-weight:600}
+.chip.on small{color:rgba(11,9,4,.6)}
 
-  /* Value Ladder */
-  .eco-ladder {
-    display: flex;
-    flex-direction: column;
-    gap: 0;
-    margin-bottom: 1.5rem;
-  }
-  .eco-ladder-step {
-    display: flex;
-    align-items: stretch;
-    gap: 0;
-  }
-  .eco-ladder-bar {
-    width: 4px;
-    flex-shrink: 0;
-    border-radius: 0;
-  }
-  .eco-ladder-step:first-child .eco-ladder-bar { border-radius: 4px 4px 0 0; }
-  .eco-ladder-step:last-child .eco-ladder-bar { border-radius: 0 0 4px 4px; }
-  .eco-ladder-content {
-    flex: 1;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    padding: 0.55rem 0.75rem;
-    border-bottom: 1px solid var(--border);
-    gap: 0.5rem;
-  }
-  .eco-ladder-step:last-child .eco-ladder-content { border-bottom: none; }
-  .eco-ladder-name { font-size: 0.74rem; font-weight: 500; flex: 1; }
-  .eco-ladder-price { font-size: 0.72rem; font-weight: 700; flex-shrink: 0; }
-  .eco-ladder-arrow {
-    text-align: center;
-    font-size: 0.6rem;
-    color: var(--muted);
-    padding: 0.2rem 0;
-    letter-spacing: 0.1em;
-  }
+/* to-do list */
+.list{display:flex;flex-direction:column;gap:10px}
+.item{display:flex;gap:13px;align-items:flex-start;padding:15px 15px 13px;border:1px solid var(--line);border-radius:12px;background:linear-gradient(180deg,#0f0e0c,#0a0a0a);position:relative}
+.item.p-critical{border-color:rgba(217,138,116,.45)}
+.item.p-critical:before{content:"";position:absolute;left:-1px;top:14px;bottom:14px;width:2px;background:var(--alert);border-radius:2px}
+.item.p-high:before{content:"";position:absolute;left:-1px;top:14px;bottom:14px;width:2px;background:var(--gold);border-radius:2px}
+.check{flex:none;width:24px;height:24px;border-radius:50%;border:1.5px solid var(--line2);margin-top:1px;display:grid;place-items:center;transition:.15s}
+.check:hover{border-color:var(--gold)}
+.check svg{width:12px;height:12px;opacity:0}
+.item.done .check{background:var(--gold);border-color:var(--gold)}
+.item.done .check svg{opacity:1}
+.item-body{min-width:0;flex:1}
+.item-title{color:var(--fg);font-weight:600;font-size:15px;line-height:1.35}
+.item-desc{color:var(--body);font-size:13px;line-height:1.5;margin-top:5px;opacity:.85}
+.item.done{background:transparent;border-color:rgba(201,165,103,.1)}
+.item.done:before{display:none}
+.item.done .item-title{color:var(--dim);text-decoration:line-through;text-decoration-color:rgba(201,165,103,.45);font-weight:500}
+.item.done .item-desc{display:none}
+.meta{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center;margin-top:9px;font-size:11.5px;color:var(--muted)}
+.tag{font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);border:1px solid var(--line2);border-radius:999px;padding:2px 8px;font-weight:600}
+.tag.t-now{color:var(--alert);border-color:rgba(217,138,116,.5)}
+.meta .due.over{color:var(--alert)}
+.item.done .tag,.item.done .meta{opacity:.6}
+.empty{padding:28px;text-align:center;color:var(--dim);border:1px dashed var(--line);border-radius:12px;font-size:13px}
+.more{display:block;margin:14px auto 0;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);padding:10px 16px;border:1px solid var(--line2);border-radius:999px}
 
-  /* Flow */
-  .eco-flow-title {
-    font-size: 0.75rem;
-    font-weight: 600;
-    margin-bottom: 0.75rem;
-    color: var(--muted);
-    text-transform: uppercase;
-    letter-spacing: 0.06em;
-  }
-  .eco-flow {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    gap: 0.35rem;
-    margin-bottom: 1.5rem;
-  }
-  .eco-flow-node {
-    padding: 0.4rem 0.7rem;
-    border-radius: 8px;
-    font-size: 0.68rem;
-    font-weight: 500;
-    border: 1px solid;
-    white-space: nowrap;
-  }
-  .eco-flow-arrow {
-    font-size: 0.8rem;
-    color: var(--muted);
-  }
-  .efn-ads { background: rgba(248,113,113,0.1); border-color: rgba(248,113,113,0.25); color: var(--red); }
-  .efn-land { background: rgba(251,191,36,0.1); border-color: rgba(251,191,36,0.25); color: var(--yellow); }
-  .efn-ghl { background: rgba(251,146,60,0.1); border-color: rgba(251,146,60,0.25); color: var(--orange); }
-  .efn-book { background: rgba(52,211,153,0.1); border-color: rgba(52,211,153,0.25); color: var(--green); }
-  .efn-event { background: rgba(167,139,250,0.1); border-color: rgba(167,139,250,0.25); color: var(--accent); }
-  .efn-upsell { background: rgba(96,165,250,0.1); border-color: rgba(96,165,250,0.25); color: var(--blue); }
-  .efn-nurture { background: rgba(167,139,250,0.08); border-color: rgba(167,139,250,0.2); color: var(--accent); }
+/* tabs */
+.tabs{display:flex;gap:4px;margin:42px 0 18px;border-bottom:1px solid var(--line)}
+.tab{flex:1;padding:12px 4px 11px;font-size:11.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--dim);font-weight:600;border-bottom:2px solid transparent;margin-bottom:-1px}
+.tab.on{color:var(--gold-soft);border-bottom-color:var(--gold)}
+.pane{display:none}
+.pane.on{display:block}
+h2.sec{font-family:var(--serif);font-weight:500;color:var(--fg);font-size:28px;line-height:1.1;margin-bottom:6px}
+h2.sec em{font-style:italic;color:var(--gold-soft)}
+.sub{font-size:13px;color:var(--muted);margin-bottom:18px}
 
-  /* Tech Stack */
-  .eco-stack {
-    display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
-    gap: 0.5rem;
-    margin-bottom: 1rem;
-  }
-  .eco-stack-item {
-    padding: 0.6rem 0.7rem;
-    border-radius: 8px;
-    background: rgba(255,255,255,0.02);
-    border: 1px solid var(--border);
-  }
-  .eco-stack-name { font-size: 0.72rem; font-weight: 600; margin-bottom: 0.15rem; }
-  .eco-stack-role { font-size: 0.6rem; color: var(--muted); line-height: 1.3; }
-  .eco-stack-dot { display: inline-block; width: 6px; height: 6px; border-radius: 50%; margin-right: 0.3rem; vertical-align: middle; }
+/* projects */
+.health{display:flex;align-items:center;gap:18px;padding:16px;border:1px solid var(--line);border-radius:12px;background:linear-gradient(180deg,#121110,#0a0a0a);margin-bottom:14px}
+.ring{position:relative;width:78px;height:78px;flex:none}
+.ring svg{transform:rotate(-90deg)}
+.ring b{position:absolute;inset:0;display:grid;place-items:center;font-family:var(--serif);font-size:26px;font-weight:500;color:var(--fg)}
+.hcounts{display:grid;grid-template-columns:repeat(2,auto);gap:4px 18px;font-size:12.5px;color:var(--body)}
+.hcounts span{display:flex;align-items:center;gap:7px}
+.dot{width:7px;height:7px;border-radius:50%;display:inline-block;flex:none}
+.h-healthy{background:var(--gold)}
+.h-building{background:var(--gold-soft);opacity:.55}
+.h-needs-attention{background:#e0b56a;box-shadow:0 0 0 2px rgba(224,181,106,.2)}
+.h-blocked{background:var(--alert)}
+.pgrid{display:grid;grid-template-columns:1fr;gap:10px}
+.proj{border:1px solid var(--line);border-radius:12px;padding:16px;background:linear-gradient(180deg,#0f0e0c,#0a0a0a)}
+.proj-top{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}
+.proj h3{font-family:var(--serif);font-weight:500;color:var(--fg);font-size:20px;line-height:1.2}
+.pill{flex:none;font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;font-weight:600;padding:3px 9px;border-radius:999px;border:1px solid var(--line2);color:var(--gold);display:inline-flex;align-items:center;gap:6px;margin-top:3px}
+.pill.blocked{color:var(--alert);border-color:rgba(217,138,116,.5)}
+.pill.needs-attention{color:#e0b56a;border-color:rgba(224,181,106,.45)}
+.pill.building{color:var(--gold-soft);border-color:var(--line)}
+.proj .now{color:var(--body);font-size:14px;margin-top:8px;line-height:1.5}
+.proj .desc{color:var(--dim);font-size:12.5px;margin-top:8px}
+.proj-foot{display:flex;justify-content:space-between;align-items:center;margin-top:12px;padding-top:10px;border-top:1px solid rgba(201,165,103,.1);font-size:11.5px;color:var(--dim)}
+.proj-foot a{color:var(--gold);text-decoration:none;letter-spacing:.04em}
 
-  /* Markets */
-  .eco-markets {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.35rem;
-  }
-  .eco-market {
-    padding: 0.25rem 0.55rem;
-    border-radius: 6px;
-    font-size: 0.62rem;
-    font-weight: 500;
-    background: rgba(255,255,255,0.03);
-    border: 1px solid var(--border);
-    color: var(--muted);
-  }
-  .eco-market.strong { border-color: var(--green); color: var(--green); background: rgba(52,211,153,0.06); }
-  .eco-market.home { border-color: var(--accent); color: var(--accent); background: rgba(167,139,250,0.06); }
+/* timeline */
+.tl{position:relative;padding-left:20px}
+.tl:before{content:"";position:absolute;left:4px;top:6px;bottom:6px;width:1px;background:var(--line2)}
+.tl-item{position:relative;padding:0 0 18px}
+.tl-item:before{content:"";position:absolute;left:-20px;top:6px;width:9px;height:9px;border-radius:50%;background:var(--bg);border:1.5px solid var(--gold)}
+.tl-item.first:before{background:var(--gold)}
+.tl-date{font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--dim)}
+.tl-proj{font-size:12px;color:var(--gold);font-weight:600;margin-top:2px}
+.tl-text{font-size:13.5px;color:var(--body);margin-top:3px;line-height:1.5}
 
-  .eco-sub-title {
-    font-size: 0.7rem;
-    font-weight: 600;
-    margin: 1.25rem 0 0.6rem;
-    color: var(--muted);
-    text-transform: uppercase;
-    letter-spacing: 0.06em;
-  }
+/* costs */
+.cost-head{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;flex-wrap:wrap}
+.cost-total b{font-family:var(--serif);font-size:44px;font-weight:500;color:var(--fg);line-height:1}
+.cost-total span{display:block;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim);margin-top:6px}
+.budget{margin:16px 0 6px}
+.budget .labels{display:flex;justify-content:space-between;font-size:11px;color:var(--dim);margin-bottom:6px}
+.budget .track{height:4px;background:rgba(201,165,103,.12);border-radius:4px;overflow:hidden}
+.budget .fill{height:100%;border-radius:4px}
+.alertline{margin-top:10px;font-size:12.5px;padding:8px 12px;border-radius:8px;border:1px solid rgba(217,138,116,.45);color:var(--alert);background:rgba(217,138,116,.07)}
+.svc{display:flex;justify-content:space-between;gap:14px;padding:12px 0;border-bottom:1px solid rgba(201,165,103,.09)}
+.svc:last-child{border-bottom:0}
+.svc-name{color:var(--fg);font-size:14px;font-weight:500}
+.svc-note{color:var(--dim);font-size:11.5px;margin-top:2px;line-height:1.4;overflow-wrap:anywhere}
+.svc-amt{text-align:right;flex:none}
+.svc-amt b{font-family:var(--serif);font-weight:500;color:var(--fg);font-size:17px}
+.svc-amt span{display:block;font-size:11px;color:var(--dim);margin-top:1px}
+.svc-amt .up{color:var(--alert)}.svc-amt .down{color:var(--ok)}
+.card{border:1px solid var(--line);border-radius:12px;padding:16px;background:linear-gradient(180deg,#0f0e0c,#0a0a0a);margin-top:14px}
+.bars{display:flex;align-items:flex-end;gap:3px;height:62px;margin-top:12px}
+.bars div{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;min-width:0}
+.bars i{display:block;width:100%;max-width:18px;border-radius:2px 2px 0 0;background:var(--gold)}
+.bars i.hi{background:var(--alert)}
+.bars small{font-size:9px;color:var(--dim);margin-top:4px}
 
-  /* ACTION ITEMS PANEL */
-  .action-panel {
-    background: var(--card);
-    border: 2px solid var(--orange);
-    border-radius: 16px;
-    padding: 1.5rem 1.75rem;
-    margin-bottom: 1.5rem;
-    box-shadow: 0 0 0 4px rgba(251,146,60,0.08);
-  }
-  .action-header {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    margin-bottom: 1rem;
-    cursor: pointer;
-    -webkit-tap-highlight-color: transparent;
-  }
-  .action-header-left { display: flex; align-items: center; gap: 0.5rem; }
-  .action-header-left::before { content: ''; width: 3px; height: 14px; background: var(--orange); border-radius: 2px; }
-  .action-header h2 { font-size: 0.9rem; font-weight: 700; }
-  .action-badge {
-    background: var(--orange);
-    color: #0a0a0f;
-    font-size: 0.65rem;
-    font-weight: 700;
-    padding: 0.15rem 0.5rem;
-    border-radius: 10px;
-    margin-left: 0.4rem;
-    text-transform: uppercase;
-    letter-spacing: 0.05em;
-  }
-  .action-arrow { font-size: 0.7rem; color: var(--muted); transition: transform 0.3s; }
-  .action-arrow.open { transform: rotate(180deg); }
-  .action-body { display: none; }
-  .action-body.open { display: block; }
+.foot{margin-top:40px;text-align:center;font-size:11px;color:var(--dim);letter-spacing:.04em}
+.foot .hair{margin-bottom:16px}
+.toast{position:fixed;left:50%;bottom:calc(22px + env(safe-area-inset-bottom));transform:translate(-50%,120px);background:var(--card2);border:1px solid var(--line2);color:var(--fg);font-size:13px;padding:10px 16px;border-radius:999px;transition:.3s;z-index:50;box-shadow:0 20px 50px rgba(0,0,0,.6)}
+.toast.show{transform:translate(-50%,0)}
 
-  .action-filters {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.4rem;
-    margin-bottom: 1rem;
-    padding-bottom: 0.85rem;
-    border-bottom: 1px solid var(--border);
-  }
-  .action-filter-btn {
-    background: var(--bg);
-    border: 1px solid var(--border);
-    color: var(--muted);
-    padding: 0.25rem 0.65rem;
-    border-radius: 6px;
-    font-size: 0.65rem;
-    font-family: inherit;
-    cursor: pointer;
-    text-transform: uppercase;
-    letter-spacing: 0.04em;
-    transition: all 0.2s;
-  }
-  .action-filter-btn:hover { border-color: var(--orange); color: var(--text); }
-  .action-filter-btn.active { background: var(--orange); color: #0a0a0f; border-color: var(--orange); font-weight: 700; }
-
-  .action-list { display: flex; flex-direction: column; gap: 0.5rem; }
-  .action-item {
-    display: flex;
-    gap: 0.75rem;
-    padding: 0.75rem 0.85rem;
-    border-radius: 8px;
-    border: 1px solid var(--border);
-    background: rgba(255,255,255,0.02);
-    transition: all 0.2s;
-  }
-  .action-item:hover { border-color: var(--orange); background: rgba(251,146,60,0.04); }
-  .action-item.done { opacity: 0.5; }
-  .action-item.done .action-title { text-decoration: line-through; }
-
-  .action-checkbox {
-    width: 20px;
-    height: 20px;
-    border-radius: 50%;
-    border: 2px solid var(--muted);
-    flex-shrink: 0;
-    margin-top: 2px;
-    cursor: pointer;
-    transition: all 0.2s;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    background: transparent;
-  }
-  .action-checkbox:hover { border-color: var(--green); }
-  .action-item.done .action-checkbox {
-    background: var(--green);
-    border-color: var(--green);
-  }
-  .action-item.done .action-checkbox::after {
-    content: '\2713';
-    color: #0a0a0f;
-    font-size: 0.65rem;
-    font-weight: 700;
-  }
-
-  .action-priority-dot {
-    width: 6px;
-    height: 6px;
-    border-radius: 50%;
-    margin-top: 9px;
-    flex-shrink: 0;
-  }
-  .ap-critical { background: var(--red); }
-  .ap-high { background: var(--yellow); }
-  .ap-medium { background: var(--blue); }
-  .ap-low { background: var(--muted); }
-
-  .action-content { flex: 1; min-width: 0; }
-  .action-title {
-    font-size: 0.78rem;
-    font-weight: 600;
-    line-height: 1.35;
-    margin-bottom: 0.2rem;
-  }
-  .action-desc {
-    font-size: 0.68rem;
-    color: var(--muted);
-    line-height: 1.4;
-    margin-bottom: 0.3rem;
-  }
-  .action-meta {
-    display: flex;
-    gap: 0.8rem;
-    flex-wrap: wrap;
-    font-size: 0.6rem;
-    color: var(--muted);
-  }
-  .action-meta-item { display: flex; align-items: center; gap: 0.25rem; }
-  .action-impact {
-    font-size: 0.6rem;
-    color: var(--green);
-    font-weight: 600;
-  }
-  .action-category-tag {
-    display: inline-block;
-    padding: 0.1rem 0.45rem;
-    border-radius: 4px;
-    font-size: 0.55rem;
-    font-weight: 600;
-    text-transform: uppercase;
-    letter-spacing: 0.05em;
-  }
-  .act-api-keys { background: rgba(248,113,113,0.15); color: var(--red); }
-  .act-deploy { background: rgba(96,165,250,0.15); color: var(--blue); }
-  .act-seo { background: rgba(52,211,153,0.15); color: var(--green); }
-  .act-ads { background: rgba(251,146,60,0.15); color: var(--orange); }
-  .act-optimization { background: rgba(167,139,250,0.15); color: var(--accent); }
-  .act-now { background: rgba(248,113,113,0.15); color: var(--red); }
-  .act-week { background: rgba(251,146,60,0.15); color: var(--orange); }
-  .act-money { background: rgba(52,211,153,0.15); color: var(--green); }
-  .act-decide { background: rgba(167,139,250,0.15); color: var(--accent); }
-  .act-content { background: rgba(96,165,250,0.15); color: var(--blue); }
-  .act-waiting, .act-ezra, .act-later, .act-done { background: rgba(148,163,184,0.15); color: var(--text-secondary, #94a3b8); }
-
-  .action-empty {
-    text-align: center;
-    padding: 2rem 1rem;
-    color: var(--muted);
-    font-size: 0.75rem;
-  }
-  .action-progress {
-    margin-top: 0.85rem;
-    padding-top: 0.85rem;
-    border-top: 1px solid var(--border);
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    font-size: 0.7rem;
-    color: var(--muted);
-  }
-  .action-progress-bar {
-    flex: 1;
-    height: 4px;
-    background: var(--border);
-    border-radius: 4px;
-    overflow: hidden;
-    margin: 0 0.75rem;
-  }
-  .action-progress-fill {
-    height: 100%;
-    background: var(--orange);
-    border-radius: 4px;
-    transition: width 0.5s;
-  }
-
-  /* PRIORITY LIST */
-  .priority-section {
-    background: var(--card);
-    border: 1px solid var(--border);
-    border-radius: 14px;
-    padding: 1.25rem 1.5rem;
-    margin-bottom: 1.5rem;
-  }
-  .priority-title {
-    font-size: 0.85rem;
-    font-weight: 600;
-    margin-bottom: 0.85rem;
-    display: flex;
-    align-items: center;
-    gap: 0.5rem;
-  }
-  .priority-title::before { content: ''; width: 3px; height: 14px; background: var(--orange); border-radius: 2px; }
-  .priority-list { display: flex; flex-direction: column; gap: 0.5rem; }
-  .priority-item {
-    display: flex;
-    align-items: center;
-    gap: 0.75rem;
-    font-size: 0.78rem;
-    padding: 0.6rem 0.75rem;
-    background: rgba(251,146,60,0.05);
-    border: 1px solid rgba(251,146,60,0.12);
-    border-radius: 8px;
-  }
-  .priority-rank {
-    width: 22px;
-    height: 22px;
-    border-radius: 50%;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-size: 0.65rem;
-    font-weight: 700;
-    flex-shrink: 0;
-  }
-  .rank-1 { background: rgba(248,113,113,0.2); color: var(--red); }
-  .rank-2 { background: rgba(251,191,36,0.2); color: var(--yellow); }
-  .rank-3 { background: rgba(251,146,60,0.2); color: var(--orange); }
-  .rank-4 { background: rgba(96,165,250,0.2); color: var(--blue); }
-  .rank-5 { background: rgba(167,139,250,0.2); color: var(--accent); }
-  .priority-text { flex: 1; line-height: 1.35; }
-  .priority-impact {
-    font-size: 0.65rem;
-    font-weight: 600;
-    color: var(--green);
-    white-space: nowrap;
-    flex-shrink: 0;
-  }
-
-  /* STATS */
-  .stats-bar {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
-    gap: 0.75rem;
-    margin-bottom: 1.5rem;
-  }
-  .stat {
-    background: var(--card);
-    border: 1px solid var(--border);
-    border-radius: 12px;
-    padding: 0.85rem 1rem;
-    text-align: center;
-  }
-  .stat-value { font-size: 1.6rem; font-weight: 700; line-height: 1; }
-  .stat-label { font-size: 0.7rem; color: var(--muted); margin-top: 0.3rem; text-transform: uppercase; letter-spacing: 0.05em; }
-
-  /* FILTERS */
-  .filter-bar { display: flex; gap: 0.5rem; margin-bottom: 1.5rem; flex-wrap: wrap; }
-  .filter-btn {
-    background: var(--card); border: 1px solid var(--border); color: var(--muted);
-    padding: 0.4rem 0.85rem; border-radius: 8px; font-size: 0.75rem;
-    cursor: pointer; transition: all 0.2s; font-family: inherit;
-  }
-  .filter-btn:hover { border-color: var(--accent); color: var(--text); }
-  .filter-btn.active { background: var(--accent); color: #0a0a0f; border-color: var(--accent); font-weight: 600; }
-
-  /* LAYOUT */
-  .main-layout { display: grid; grid-template-columns: 1fr 320px; gap: 1.5rem; align-items: start; }
-  .projects-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(360px, 1fr)); gap: 1rem; }
-
-  /* CARDS */
-  .project-card {
-    background: var(--card); border: 1px solid var(--border); border-radius: 14px;
-    padding: 1.35rem; transition: border-color 0.2s, box-shadow 0.3s;
-  }
-  .project-card:hover { border-color: var(--accent); }
-  .project-card.flash { animation: cardFlash 1.5s ease; }
-  @keyframes cardFlash { 0%{box-shadow:0 0 0 2px var(--accent)} 100%{box-shadow:none} }
-  .project-card.hidden { display: none; }
-  .card-top { display: flex; align-items: flex-start; justify-content: space-between; margin-bottom: 0.6rem; }
-  .card-top h2 { font-size: 0.95rem; font-weight: 600; line-height: 1.3; flex: 1; margin-right: 0.75rem; }
-  .badge {
-    font-size: 0.6rem; font-weight: 600; padding: 0.2rem 0.55rem; border-radius: 20px;
-    text-transform: uppercase; letter-spacing: 0.04em; white-space: nowrap; flex-shrink: 0;
-  }
-  .badge-healthy { background: rgba(52,211,153,0.15); color: var(--green); }
-  .badge-building { background: rgba(96,165,250,0.15); color: var(--blue); }
-  .badge-needs-attention { background: rgba(251,191,36,0.15); color: var(--yellow); }
-  .badge-blocked { background: rgba(248,113,113,0.15); color: var(--red); }
-  .badge-planned { background: rgba(113,113,122,0.15); color: var(--muted); }
-  .card-desc { font-size: 0.78rem; color: var(--muted); margin-bottom: 0.85rem; line-height: 1.4; }
-  .modules { display: flex; flex-direction: column; gap: 0.3rem; }
-  .module { display: flex; align-items: center; gap: 0.5rem; font-size: 0.76rem; padding: 0.3rem 0; }
-  .module-dot { width: 7px; height: 7px; border-radius: 50%; flex-shrink: 0; }
-  .dot-complete { background: var(--green); }
-  .dot-in-progress { background: var(--blue); }
-  .dot-planned { background: var(--muted); }
-  .dot-blocked { background: var(--red); }
-  .module-name { flex: 1; }
-  .module-note { font-size: 0.68rem; color: var(--muted); max-width: 170px; text-align: right; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-  .progress-bar { margin-top: 0.85rem; height: 4px; background: var(--border); border-radius: 4px; overflow: hidden; }
-  .progress-fill { height: 100%; border-radius: 4px; transition: width 0.6s ease; }
-  .fill-green { background: var(--green); }
-  .fill-blue { background: var(--blue); }
-  .fill-yellow { background: var(--yellow); }
-  .fill-red { background: var(--red); }
-  .fill-gray { background: var(--muted); }
-  .issues { margin-top: 0.65rem; display: flex; flex-direction: column; gap: 0.3rem; }
-  .issue { font-size: 0.7rem; padding: 0.35rem 0.6rem; border-radius: 6px; line-height: 1.3; }
-  .issue-critical { background: rgba(248,113,113,0.1); color: var(--red); }
-  .issue-warning { background: rgba(251,191,36,0.1); color: var(--yellow); }
-  .card-footer {
-    margin-top: 0.85rem; padding-top: 0.65rem; border-top: 1px solid var(--border);
-    display: flex; justify-content: space-between; align-items: center;
-    font-size: 0.68rem; color: var(--muted);
-  }
-
-  /* TIMELINE */
-  .timeline-panel {
-    background: var(--card); border: 1px solid var(--border); border-radius: 14px;
-    padding: 1.25rem; position: sticky; top: 2rem; max-height: calc(100vh - 4rem); overflow-y: auto;
-  }
-  .timeline-panel::-webkit-scrollbar { width: 4px; }
-  .timeline-panel::-webkit-scrollbar-thumb { background: var(--border); border-radius: 4px; }
-  .timeline-title { font-size: 0.85rem; font-weight: 600; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
-  .timeline-title::before { content: ''; width: 3px; height: 14px; background: var(--accent); border-radius: 2px; }
-  .tl-item { position: relative; padding-left: 1.25rem; padding-bottom: 1rem; border-left: 1px solid var(--border); margin-left: 4px; }
-  .tl-item:last-child { padding-bottom: 0; border-left-color: transparent; }
-  .tl-dot { position: absolute; left: -4.5px; top: 3px; width: 8px; height: 8px; border-radius: 50%; }
-  .tl-dot-launch { background: var(--green); }
-  .tl-dot-milestone { background: var(--accent); }
-  .tl-dot-decision { background: var(--blue); }
-  .tl-dot-fix { background: var(--yellow); }
-  .tl-dot-blocker { background: var(--red); }
-  .tl-date { font-size: 0.65rem; color: var(--muted); margin-bottom: 0.15rem; }
-  .tl-event { font-size: 0.75rem; line-height: 1.35; }
-
-  /* TOAST */
-  .toast {
-    position: fixed; top: 1.5rem; right: 1.5rem; background: var(--card);
-    border: 1px solid var(--accent); border-radius: 10px; padding: 0.85rem 1.15rem;
-    font-size: 0.8rem; z-index: 1000; transform: translateX(120%);
-    transition: transform 0.3s ease; max-width: 320px; box-shadow: 0 8px 30px rgba(0,0,0,0.4);
-  }
-  .toast.show { transform: translateX(0); }
-  .toast-title { font-weight: 600; margin-bottom: 0.2rem; color: var(--accent); font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.04em; }
-
-  .last-updated {
-    text-align: center; font-size: 0.72rem; color: var(--muted);
-    margin-top: 2rem; padding-top: 1.25rem; border-top: 1px solid var(--border);
-  }
-
-  @media (max-width: 860px) {
-    .main-layout { grid-template-columns: 1fr; }
-    .timeline-panel { position: static; max-height: none; order: -1; }
-    .projects-grid { grid-template-columns: 1fr; }
-    .stats-bar { grid-template-columns: repeat(3, 1fr); }
-    .hero-score { flex-direction: column; text-align: center; gap: 1.25rem; padding: 1.25rem; }
-    .score-ring { width: 100px; height: 100px; }
-    .score-number .value { font-size: 1.8rem; }
-    .score-breakdown { justify-items: center; }
-    .priority-item { font-size: 0.72rem; }
-    .cost-panel { padding: 1.1rem; }
-    .cost-header { flex-direction: column; gap: 0.75rem; }
-    .cost-total { text-align: left; }
-    .cost-svc-note { max-width: 140px; }
-    .eco-stack { grid-template-columns: repeat(2, 1fr); }
-    .eco-flow-node { font-size: 0.62rem; padding: 0.35rem 0.55rem; }
-    .eco-flow { gap: 0.25rem; }
-    .eco-flow-arrow { font-size: 0.65rem; }
-  }
-  @media (max-width: 480px) {
-    body { padding: 1rem; }
-    .stats-bar { grid-template-columns: repeat(2, 1fr); }
-    .score-breakdown { grid-template-columns: repeat(2, 1fr); }
-  }
+@media (min-width:760px){
+  .wrap{padding:0 32px 64px}
+  .top img{height:58px}
+  .hero{padding:44px 0 22px}
+  .chips{margin:0 -32px;padding:16px 32px 14px;flex-wrap:wrap;overflow:visible}
+  .pgrid{grid-template-columns:1fr 1fr}
+  .stat b{font-size:36px}
+}
 </style>
 </head>
 <body>
-  <div class="header">
-    <h1><span>Signature</span> Project Tracker</h1>
-    <div class="live-badge"><div class="live-dot"></div><span>Live</span></div>
-  </div>
-
-  <div id="gemini-status"></div>
-  <div id="hero-score"></div>
-  <div id="action-items-panel"></div>
-  <div id="cost-tracker"></div>
-  <div id="ecosystem-map"></div>
-  <div id="priority-section"></div>
-  <div class="stats-bar" id="stats-bar"></div>
-  <div class="filter-bar" id="filter-bar"></div>
-
-  <div class="main-layout">
-    <div class="projects-grid" id="projects-grid"></div>
-    <div class="timeline-panel">
-      <div class="timeline-title">Activity Timeline</div>
-      <div id="timeline-list"></div>
+<div class="wrap">
+  <header class="top">
+    <img src="logo.png" alt="Signature Branding &amp; Marketing">
+    <div class="top-meta">
+      <span class="eyebrow">Project Tracker</span>
+      <span class="live"><i></i><span id="updated">Live</span></span>
     </div>
-  </div>
+  </header>
+  <div class="hair"></div>
+  <div id="gemini-status"></div>
 
-  <div class="last-updated" id="last-updated"></div>
-  <div class="toast" id="toast"><div class="toast-title">Updated</div><div id="toast-msg"></div></div>
+  <section class="hero">
+    <div class="eyebrow" id="today"></div>
+    <h1>To-Do <em>List</em></h1>
+    <div class="stats" id="stats"></div>
+    <div class="prog" id="prog"></div>
+  </section>
+
+  <div class="chips" id="chips"></div>
+  <div class="list" id="list"></div>
+  <div id="list-more"></div>
+
+  <nav class="tabs" id="tabs">
+    <button class="tab on" data-tab="projects">Projects</button>
+    <button class="tab" data-tab="timeline">Timeline</button>
+    <button class="tab" data-tab="costs">Costs</button>
+  </nav>
+
+  <section class="pane on" id="pane-projects"></section>
+  <section class="pane" id="pane-timeline"></section>
+  <section class="pane" id="pane-costs"></section>
+
+  <footer class="foot"><div class="hair"></div><span id="foot"></span></footer>
+</div>
+<div class="toast" id="toast"></div>
 
 <script>
 const REFRESH_INTERVAL = 30000;
-let currentFilter = 'all';
-let prevHash = null;
+const DONE_KEY = 'signature_tracker_actions_done_v1';
+const CAT = { all:'All', now:'Do now', week:'This week', money:'Money', decide:'Your decisions', content:'Record', waiting:'Waiting on others', ezra:'Ezra', later:'Coming up', done:'Done' };
+const CAT_ORDER = ['all','now','week','money','decide','content','waiting','ezra','later','done'];
+const WHO = { you:'You', ezra:'Ezra', both:'You + Ezra' };
+const PRI = { critical:0, high:1, medium:2, low:3 };
+const HEALTH = { healthy:'Healthy', building:'Building', 'needs-attention':'Needs attention', blocked:'Blocked' };
+const HEALTH_SCORE = { healthy:100, building:75, 'needs-attention':50, blocked:20 };
+let filter = 'all', tab = 'projects', showAllDone = false, tlAll = false, prevHash = null;
 
-const hbMap = {'healthy':'badge-healthy','building':'badge-building','needs-attention':'badge-needs-attention','blocked':'badge-blocked','planned':'badge-planned'};
-const dMap = {'complete':'dot-complete','in-progress':'dot-in-progress','planned':'dot-planned','blocked':'dot-blocked'};
-const fMap = {'healthy':'fill-green','building':'fill-blue','needs-attention':'fill-yellow','blocked':'fill-red','planned':'fill-gray'};
-const tMap = {'launch':'tl-dot-launch','milestone':'tl-dot-milestone','decision':'tl-dot-decision','fix':'tl-dot-fix','blocker':'tl-dot-blocker'};
-const healthScore = {'healthy':100,'building':75,'needs-attention':50,'blocked':20,'planned':0};
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const safeUrl = u => /^https:\/\//.test(u || '') ? u : '';
+const todayStr = () => new Date().toLocaleDateString('en-CA');
+const fmtDue = d => { if (!d) return ''; const [y,m,dd] = d.split('-').map(Number); return new Date(y, m-1, dd).toLocaleDateString('en-US', { weekday:'short', month:'short', day:'numeric' }); };
+const ago = d => { if (!d) return ''; const days = Math.floor((new Date(todayStr()) - new Date(d)) / 86400000); return days <= 0 ? 'Today' : days === 1 ? 'Yesterday' : days < 31 ? days + ' days ago' : new Date(d + 'T00:00:00').toLocaleDateString('en-US', { month:'short', day:'numeric' }); };
+const loadDone = () => { try { return JSON.parse(localStorage.getItem(DONE_KEY) || '{}'); } catch { return {}; } };
+const saveDone = v => { try { localStorage.setItem(DONE_KEY, JSON.stringify(v)); } catch {} };
+const isDone = (i, done) => (i.id in done) ? !!done[i.id] : i.status === 'done';
+const isOver = i => i.due && (i.dueEnd || i.due) < todayStr();
+const CHECK = '<svg viewBox="0 0 12 12" fill="none" stroke="#0b0904" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 6.2l2.3 2.3 4.7-5"/></svg>';
 
-const filterDefs = [
-  {key:'all',label:'All'},
-  {key:'healthy',label:'Healthy',match:p=>p.health==='healthy'},
-  {key:'building',label:'Building',match:p=>p.health==='building'||p.status==='in-progress'},
-  {key:'needs-attention',label:'Attention',match:p=>p.health==='needs-attention'},
-  {key:'blocked',label:'Blocked',match:p=>p.health==='blocked'},
-  {key:'has-issues',label:'Issues',match:p=>p.issues&&p.issues.length>0}
-];
-
-function pct(m){if(!m||!m.length)return 0;return Math.round(m.filter(x=>x.status==='complete').length/m.length*100);}
-function ago(d){const days=Math.floor((new Date()-new Date(d))/86400000);if(days===0)return'Today';if(days===1)return'Yesterday';return days+'d ago';}
-function toast(m){const t=document.getElementById('toast');document.getElementById('toast-msg').textContent=m;t.classList.add('show');setTimeout(()=>t.classList.remove('show'),4000);}
-
-function calcEcosystemScore(projects) {
-  const scored = projects.filter(p => (p.weight || 0) > 0);
-  if (!scored.length) return 0;
-  let totalWeight = 0, weightedSum = 0;
-  let criticals = 0, warnings = 0;
-  scored.forEach(p => {
-    const w = p.weight || 1;
-    const hs = healthScore[p.health] || 0;
-    weightedSum += hs * w;
-    totalWeight += w;
-    (p.issues || []).forEach(i => { if(i.severity==='critical') criticals++; else warnings++; });
-  });
-  const base = totalWeight > 0 ? weightedSum / totalWeight : 0;
-  const penalty = (criticals * 3) + (warnings * 1);
-  return Math.max(0, Math.min(100, Math.round(base - penalty)));
+function toggle(id) {
+  const done = loadDone();
+  const item = (window._d.actionItems || []).find(i => i.id === id);
+  done[id] = !(item && isDone(item, done));
+  saveDone(done);
+  renderTodo(window._d);
 }
 
-function calcPriorities(projects) {
-  const scored = projects.filter(p => (p.weight || 0) > 0 && p.health !== 'healthy');
-  return scored.map(p => {
-    const w = p.weight || 1;
-    const current = healthScore[p.health] || 0;
-    const gain = ((100 - current) * w);
-    const issueCount = (p.issues || []).filter(i => i.severity === 'critical').length;
-    let action = '';
-    if (p.health === 'blocked') action = 'UNBLOCK: ' + (p.issues?.[0]?.text || 'Remove blocker');
-    else if (p.health === 'needs-attention') action = 'FIX: ' + (p.issues?.[0]?.text || 'Resolve issues & optimize');
-    else if (p.health === 'building') action = 'COMPLETE: Finish active modules to reach healthy';
-    return { id: p.id, name: p.name, health: p.health, gain, action, issueCount, weight: w };
-  }).sort((a, b) => {
-    if (a.issueCount !== b.issueCount) return b.issueCount - a.issueCount;
-    return b.gain - a.gain;
-  });
-}
+function renderTodo(d) {
+  const items = d.actionItems || [];
+  const done = loadDone();
+  const open = items.filter(i => !isDone(i, done));
+  const finished = items.length - open.length;
+  const overdue = open.filter(isOver).length;
+  document.getElementById('today').textContent = new Date().toLocaleDateString('en-US', { weekday:'long', month:'long', day:'numeric' });
+  document.getElementById('stats').innerHTML =
+    `<div class="stat"><b>${open.length}</b><span>Open</span></div>` +
+    `<div class="stat"><b class="${overdue ? 'warn' : ''}">${overdue}</b><span>Overdue</span></div>` +
+    `<div class="stat"><b class="gold">${finished}</b><span>Done</span></div>`;
+  const pct = items.length ? Math.round(finished / items.length * 100) : 0;
+  document.getElementById('prog').innerHTML = `<div class="track"><div class="fill" style="width:${pct}%"></div></div><span>${pct}% complete</span>`;
 
-function scoreColor(score) {
-  if (score >= 90) return 'var(--green)';
-  if (score >= 75) return 'var(--blue)';
-  if (score >= 60) return 'var(--yellow)';
-  return 'var(--red)';
-}
+  const count = c => c === 'all' ? items.length : c === 'done' ? finished : items.filter(i => i.category === c && !isDone(i, done)).length;
+  const cats = CAT_ORDER.filter(c => c === 'all' || items.some(i => i.category === c) || (c === 'done' && finished));
+  document.getElementById('chips').innerHTML = cats.map(c =>
+    `<button class="chip ${filter === c ? 'on' : ''}" data-f="${c}">${CAT[c] || esc(c)}<small>${count(c)}</small></button>`).join('');
 
-function renderHero(data) {
-  const projects = data.projects;
-  const score = calcEcosystemScore(projects);
-  const target = data.target || 95;
-  const color = scoreColor(score);
-  const circ = 2 * Math.PI * 52;
-  const offset = circ - (score / 100) * circ;
-
-  const scored = projects.filter(p => (p.weight || 0) > 0);
-  const counts = {
-    healthy: scored.filter(p => p.health === 'healthy').length,
-    building: scored.filter(p => p.health === 'building').length,
-    attention: scored.filter(p => p.health === 'needs-attention').length,
-    blocked: scored.filter(p => p.health === 'blocked').length
-  };
-
-  document.getElementById('hero-score').innerHTML = `
-    <div class="hero-score">
-      <div class="score-ring">
-        <svg width="100%" height="100%" viewBox="0 0 120 120">
-          <circle class="score-ring-bg" cx="60" cy="60" r="52"/>
-          <circle class="score-ring-fill" cx="60" cy="60" r="52"
-            stroke="${color}"
-            stroke-dasharray="${circ}"
-            stroke-dashoffset="${offset}"/>
-        </svg>
-        <div class="score-number">
-          <div class="value" style="color:${color}">${score}</div>
-          <div class="label">Health</div>
-        </div>
-      </div>
-      <div class="score-details">
-        <h2>Ecosystem Health Score</h2>
-        <div class="score-breakdown">
-          <div class="breakdown-item"><div class="bd-dot" style="background:var(--green)"></div><span class="bd-count">${counts.healthy}</span> Healthy</div>
-          <div class="breakdown-item"><div class="bd-dot" style="background:var(--blue)"></div><span class="bd-count">${counts.building}</span> Building</div>
-          <div class="breakdown-item"><div class="bd-dot" style="background:var(--yellow)"></div><span class="bd-count">${counts.attention}</span> Attention</div>
-          <div class="breakdown-item"><div class="bd-dot" style="background:var(--red)"></div><span class="bd-count">${counts.blocked}</span> Blocked</div>
-        </div>
-        <div class="target-bar">
-          <div class="target-label">Score ${score}</div>
-          <div class="target-track">
-            <div class="target-fill" style="width:${score}%;background:${color}"></div>
-            <div class="target-marker" style="left:${target}%"></div>
-          </div>
-          <div class="target-label">Target ${target}</div>
-        </div>
-      </div>
-    </div>`;
-}
-
-// ── Action Items Panel ─────────────────────
-
-let actionFilter = 'all';
-let actionsOpen = true;
-
-function getActionDoneKey() {
-  return 'signature_tracker_actions_done_v1';
-}
-function loadActionsDone() {
-  try { return JSON.parse(localStorage.getItem(getActionDoneKey()) || '{}'); }
-  catch { return {}; }
-}
-function saveActionsDone(done) {
-  try { localStorage.setItem(getActionDoneKey(), JSON.stringify(done)); } catch {}
-}
-function toggleActionDone(id) {
-  const done = loadActionsDone();
-  const item = ((window._d && window._d.actionItems) || []).find(i => i.id === id);
-  const cur = (id in done) ? !!done[id] : !!(item && item.status === 'done');
-  done[id] = !cur;
-  saveActionsDone(done);
-  renderActionItems(window._d);
-}
-
-function renderActionItems(data) {
-  const items = data.actionItems || [];
-  const done = loadActionsDone();
-  const total = items.length;
-  const isItemDone = (i) => (i.id in done) ? !!done[i.id] : i.status === 'done';
-  const completedCount = items.filter(isItemDone).length;
-  const pendingCount = total - completedCount;
-  const pct = total > 0 ? Math.round((completedCount / total) * 100) : 0;
-
-  const categories = ['all', ...Array.from(new Set(items.map(i => i.category)))];
-  const catLabels = {
-    'all': 'All',
-    'api-keys': 'API Keys',
-    'deploy': 'Deploy',
-    'seo': 'SEO',
-    'ads': 'Ads',
-    'optimization': 'Optimization',
-    'now': 'Do now',
-    'week': 'This week',
-    'money': 'Money',
-    'decide': 'Your decisions',
-    'content': 'Record',
-    'waiting': 'Waiting on others',
-    'ezra': 'Ezra',
-    'later': 'Coming up',
-    'done': 'Done',
-  };
-  const whoLabels = { 'you': 'You', 'ezra': 'Ezra', 'both': 'You + Ezra' };
-  const fmtDue = (d) => { if (!d) return ''; const [y,m,dd] = d.split('-').map(Number); return new Date(y, m-1, dd).toLocaleDateString('en-US', { weekday: 'short', month: 'numeric', day: 'numeric' }); };
-  const todayStr = new Date().toLocaleDateString('en-CA');
-
-  // Sort: critical > high > medium > low, pending before done
-  const priorityOrder = { 'critical': 0, 'high': 1, 'medium': 2, 'low': 3 };
-  const sorted = [...items].sort((a, b) => {
-    const aDone = isItemDone(a);
-    const bDone = isItemDone(b);
-    if (aDone !== bDone) return aDone ? 1 : -1;
-    const pa = priorityOrder[a.priority] ?? 99, pb = priorityOrder[b.priority] ?? 99;
+  let shown;
+  if (filter === 'all') shown = items;
+  else if (filter === 'done') shown = items.filter(i => isDone(i, done));
+  else shown = items.filter(i => i.category === filter);
+  shown = [...shown].sort((a, b) => {
+    const ad = isDone(a, done), bd = isDone(b, done);
+    if (ad !== bd) return ad ? 1 : -1;
+    if (ad && bd) return (b.due || '').localeCompare(a.due || '');
+    const pa = PRI[a.priority] ?? 9, pb = PRI[b.priority] ?? 9;
     if (pa !== pb) return pa - pb;
-    return (a.due || '9999') < (b.due || '9999') ? -1 : (a.due || '9999') > (b.due || '9999') ? 1 : 0;
+    return (a.due || '9999').localeCompare(b.due || '9999');
   });
-
-  const filtered = actionFilter === 'all' ? sorted : sorted.filter(i => i.category === actionFilter);
-
-  document.getElementById('action-items-panel').innerHTML = `
-    <div class="action-panel">
-      <div class="action-header" onclick="toggleActionsOpen()">
-        <div class="action-header-left">
-          <h2>To-Do List</h2>
-          <span class="action-badge">${pendingCount} pending</span>
-        </div>
-        <div class="action-arrow ${actionsOpen ? 'open' : ''}">\u25BC</div>
-      </div>
-      <div class="action-body ${actionsOpen ? 'open' : ''}">
-        <div class="action-filters">
-          ${categories.map(c => `
-            <button class="action-filter-btn ${actionFilter === c ? 'active' : ''}" onclick="setActionFilter('${c}')">
-              ${catLabels[c] || c} ${c === 'all' ? `(${total})` : `(${items.filter(i => i.category === c).length})`}
-            </button>
-          `).join('')}
-        </div>
-        <div class="action-list">
-          ${filtered.length === 0 ? `<div class="action-empty">All clear \u2014 no pending items in this category</div>` : filtered.map(item => {
-            const isDone = isItemDone(item);
-            const overdue = !isDone && item.due && (item.dueEnd || item.due) < todayStr;
-            return `
-              <div class="action-item ${isDone ? 'done' : ''}">
-                <div class="action-checkbox" onclick="toggleActionDone('${item.id}')"></div>
-                <div class="action-priority-dot ap-${item.priority}"></div>
-                <div class="action-content">
-                  <div class="action-title">${item.title}</div>
-                  <div class="action-desc">${item.description}</div>
-                  <div class="action-meta">
-                    <span class="action-category-tag act-${item.category}">${catLabels[item.category] || item.category}</span>
-                    ${item.due ? `<span class="action-meta-item"${overdue ? ' style="color:var(--red)"' : ''}>\u{1F4C5} ${fmtDue(item.due)}${item.dueEnd ? ' \u2013 ' + fmtDue(item.dueEnd) : ''}${item.time ? ' \u00B7 ' + item.time : ''}${overdue ? ' \u00B7 overdue' : ''}</span>` : ''}
-                    ${item.who ? `<span class="action-meta-item">\u{1F464} ${whoLabels[item.who] || item.who}</span>` : ''}
-                    ${item.estimatedTime ? `<span class="action-meta-item">\u23F1 ${item.estimatedTime}</span>` : ''}
-                    ${item.impact ? `<span class="action-impact">\u2191 ${item.impact}</span>` : ''}
-                  </div>
-                </div>
-              </div>
-            `;
-          }).join('')}
-        </div>
-        <div class="action-progress">
-          <span>${completedCount}/${total} complete</span>
-          <div class="action-progress-bar"><div class="action-progress-fill" style="width:${pct}%"></div></div>
-          <span>${pct}%</span>
-        </div>
-      </div>
-    </div>
-  `;
-}
-
-function setActionFilter(cat) {
-  actionFilter = cat;
-  renderActionItems(window._d);
-}
-
-function toggleActionsOpen() {
-  actionsOpen = !actionsOpen;
-  renderActionItems(window._d);
-}
-
-function renderPriorities(data) {
-  const priorities = calcPriorities(data.projects);
-  if (!priorities.length) {
-    document.getElementById('priority-section').innerHTML = '';
-    return;
+  let hidden = 0;
+  if (filter === 'all' && !showAllDone) {
+    const d0 = shown.filter(i => isDone(i, done));
+    if (d0.length > 5) { hidden = d0.length - 5; shown = shown.slice(0, shown.length - hidden); }
   }
-  const totalWeight = data.projects.filter(p=>(p.weight||0)>0).reduce((s,p)=>s+(p.weight||1),0);
-
-  document.getElementById('priority-section').innerHTML = `
-    <div class="priority-section">
-      <div class="priority-title">Priority Actions to Reach ${data.target || 95}</div>
-      <div class="priority-list">
-        ${priorities.slice(0, 5).map((p, i) => {
-          const pts = Math.round(((100 - (healthScore[p.health]||0)) * p.weight) / totalWeight);
-          return `<div class="priority-item">
-            <div class="priority-rank rank-${i+1}">${i+1}</div>
-            <div class="priority-text"><strong>${p.name}</strong><br>${p.action}</div>
-            <div class="priority-impact">+${pts} pts</div>
-          </div>`;
-        }).join('')}
-      </div>
-    </div>`;
+  document.getElementById('list').innerHTML = shown.length ? shown.map(i => {
+    const dn = isDone(i, done), over = !dn && isOver(i);
+    const due = i.due ? `<span class="due ${over ? 'over' : ''}">${fmtDue(i.due)}${i.dueEnd ? ' – ' + fmtDue(i.dueEnd) : ''}${i.time ? ' · ' + esc(i.time) : ''}${over ? ' · overdue' : ''}</span>` : '';
+    return `<div class="item p-${esc(i.priority)} ${dn ? 'done' : ''}">
+      <button class="check" data-id="${esc(i.id)}" aria-label="${dn ? 'Mark not done' : 'Mark done'}">${CHECK}</button>
+      <div class="item-body">
+        <div class="item-title">${esc(i.title)}</div>
+        ${i.description ? `<div class="item-desc">${esc(i.description)}</div>` : ''}
+        <div class="meta"><span class="tag t-${esc(i.category)}">${CAT[i.category] || esc(i.category)}</span>${due}${i.who ? `<span>${WHO[i.who] || esc(i.who)}</span>` : ''}</div>
+      </div></div>`;
+  }).join('') : `<div class="empty">All clear here.</div>`;
+  document.getElementById('list-more').innerHTML = hidden ? `<button class="more" id="more-done">Show ${hidden} more done</button>` : '';
 }
 
-function renderEcosystem() {
-  document.getElementById('ecosystem-map').innerHTML = `
-    <div class="eco-section">
-      <div class="eco-toggle" onclick="document.querySelector('.eco-body').classList.toggle('open');document.querySelector('.eco-arrow').classList.toggle('open');">
-        <div class="eco-toggle-left"><h2>Ecosystem & Offer Workflow</h2></div>
-        <div class="eco-arrow">\u25BC</div>
-      </div>
-      <div class="eco-body">
-
-        <div class="eco-umbrella">
-          <div class="eco-umbrella-name">Signature Branding & Marketing</div>
-          <div class="eco-umbrella-tagline">Builds the Brand. Powers the Growth. Automates the Success.</div>
-        </div>
-        <div class="eco-connector-v"></div>
-
-        <div class="eco-flow-title">Client Acquisition Flow</div>
-        <div class="eco-flow">
-          <div class="eco-flow-node efn-ads">Meta Ads</div>
-          <div class="eco-flow-arrow">\u2192</div>
-          <div class="eco-flow-node efn-land">Landing Page</div>
-          <div class="eco-flow-arrow">\u2192</div>
-          <div class="eco-flow-node efn-ghl">GHL Inbox Bot</div>
-          <div class="eco-flow-arrow">\u2192</div>
-          <div class="eco-flow-node efn-book">Books Session</div>
-          <div class="eco-flow-arrow">\u2192</div>
-          <div class="eco-flow-node efn-event">Headshot Event</div>
-          <div class="eco-flow-arrow">\u2192</div>
-          <div class="eco-flow-node efn-upsell">AI Upsell</div>
-          <div class="eco-flow-arrow">\u2192</div>
-          <div class="eco-flow-node efn-nurture">Nurture \u2192 GP</div>
-        </div>
-
-        <div class="eco-flow-title">Value Ladder (Revenue Engine)</div>
-        <div class="eco-ladder">
-          <div class="eco-ladder-step">
-            <div class="eco-ladder-bar" style="background:var(--green)"></div>
-            <div class="eco-ladder-content">
-              <div class="eco-ladder-name">Signature Headshot Event</div>
-              <div class="eco-ladder-price" style="color:var(--green)">$75</div>
-            </div>
-          </div>
-          <div class="eco-ladder-step">
-            <div class="eco-ladder-bar" style="background:var(--green)"></div>
-            <div class="eco-ladder-content">
-              <div class="eco-ladder-name">AI Branding Starter (10 images, 1 style)</div>
-              <div class="eco-ladder-price" style="color:var(--green)">$37</div>
-            </div>
-          </div>
-          <div class="eco-ladder-step">
-            <div class="eco-ladder-bar" style="background:var(--blue)"></div>
-            <div class="eco-ladder-content">
-              <div class="eco-ladder-name">AI Branding Full (20 images, 3 styles)</div>
-              <div class="eco-ladder-price" style="color:var(--blue)">$97</div>
-            </div>
-          </div>
-          <div class="eco-ladder-step">
-            <div class="eco-ladder-bar" style="background:var(--accent)"></div>
-            <div class="eco-ladder-content">
-              <div class="eco-ladder-name">Authority Accelerator Sprint (48hr)</div>
-              <div class="eco-ladder-price" style="color:var(--accent)">$297</div>
-            </div>
-          </div>
-          <div class="eco-ladder-step">
-            <div class="eco-ladder-bar" style="background:var(--yellow)"></div>
-            <div class="eco-ladder-content">
-              <div class="eco-ladder-name">Signature Growth Partner (monthly)</div>
-              <div class="eco-ladder-price" style="color:var(--yellow)">$500/mo</div>
-            </div>
-          </div>
-          <div class="eco-ladder-step">
-            <div class="eco-ladder-bar" style="background:var(--orange)"></div>
-            <div class="eco-ladder-content">
-              <div class="eco-ladder-name">SEO, Content, Paid Ads Retainer</div>
-              <div class="eco-ladder-price" style="color:var(--orange)">$3.5-7.5k/mo</div>
-            </div>
-          </div>
-          <div class="eco-ladder-step">
-            <div class="eco-ladder-bar" style="background:var(--red)"></div>
-            <div class="eco-ladder-content">
-              <div class="eco-ladder-name">SignatureFunnels.ai (Platform)</div>
-              <div class="eco-ladder-price" style="color:var(--red)">$1,997 + $97/mo</div>
-            </div>
-          </div>
-        </div>
-
-        <div class="eco-flow-title">Ecosystem Flywheel</div>
-        <div class="eco-flow">
-          <div class="eco-flow-node efn-event">Headshot Client</div>
-          <div class="eco-flow-arrow">\u2192</div>
-          <div class="eco-flow-node efn-upsell">AI Upgrade (50%)</div>
-          <div class="eco-flow-arrow">\u2192</div>
-          <div class="eco-flow-node efn-nurture">Email Nurture</div>
-          <div class="eco-flow-arrow">\u2192</div>
-          <div class="eco-flow-node efn-book">Sprint / GP</div>
-          <div class="eco-flow-arrow">\u2192</div>
-          <div class="eco-flow-node efn-ghl">Rewards Referral</div>
-          <div class="eco-flow-arrow">\u21BB</div>
-        </div>
-
-        <div class="eco-sub-title">Tech Stack</div>
-        <div class="eco-stack">
-          <div class="eco-stack-item">
-            <div class="eco-stack-name"><span class="eco-stack-dot" style="background:var(--accent)"></span>Lovable</div>
-            <div class="eco-stack-role">Frontend: React + Vite + Tailwind + Shadcn</div>
-          </div>
-          <div class="eco-stack-item">
-            <div class="eco-stack-name"><span class="eco-stack-dot" style="background:var(--green)"></span>Supabase</div>
-            <div class="eco-stack-role">Backend: Edge Functions, DB, Auth, Storage</div>
-          </div>
-          <div class="eco-stack-item">
-            <div class="eco-stack-name"><span class="eco-stack-dot" style="background:var(--orange)"></span>GoHighLevel</div>
-            <div class="eco-stack-role">CRM: Inbox bot, pipelines, sequences</div>
-          </div>
-          <div class="eco-stack-item">
-            <div class="eco-stack-name"><span class="eco-stack-dot" style="background:var(--blue)"></span>Square</div>
-            <div class="eco-stack-role">Payments: Headshots, AI, GP monthly</div>
-          </div>
-          <div class="eco-stack-item">
-            <div class="eco-stack-name"><span class="eco-stack-dot" style="background:var(--yellow)"></span>Stripe</div>
-            <div class="eco-stack-role">Platform payments (new, $0 rev)</div>
-          </div>
-          <div class="eco-stack-item">
-            <div class="eco-stack-name"><span class="eco-stack-dot" style="background:var(--red)"></span>Meta Ads</div>
-            <div class="eco-stack-role">Paid acquisition: FB + IG campaigns</div>
-          </div>
-          <div class="eco-stack-item">
-            <div class="eco-stack-name"><span class="eco-stack-dot" style="background:var(--accent)"></span>Claude (Anthropic)</div>
-            <div class="eco-stack-role">AI Ops: Automation, content, code</div>
-          </div>
-          <div class="eco-stack-item">
-            <div class="eco-stack-name"><span class="eco-stack-dot" style="background:var(--muted)"></span>Nano Banana</div>
-            <div class="eco-stack-role">AI image generation for branding</div>
-          </div>
-        </div>
-
-        <div class="eco-sub-title">Active Markets</div>
-        <div class="eco-markets">
-          <div class="eco-market home">Winter Haven, FL (HQ)</div>
-          <div class="eco-market strong">Atlanta, GA (Strongest)</div>
-          <div class="eco-market">Orlando, FL</div>
-          <div class="eco-market">Tampa, FL</div>
-          <div class="eco-market">Fort Lauderdale, FL</div>
-          <div class="eco-market">Palm Beach, FL</div>
-        </div>
-
-        <div class="eco-sub-title">Revenue Snapshot</div>
-        <div class="eco-flow" style="gap:0.5rem">
-          <div class="eco-flow-node efn-book" style="flex:1;text-align:center">100-200 sessions/mo</div>
-          <div class="eco-flow-node efn-upsell" style="flex:1;text-align:center">50% AI add-on rate</div>
-          <div class="eco-flow-node efn-nurture" style="flex:1;text-align:center">6 GP clients @ $500/mo</div>
-          <div class="eco-flow-node efn-event" style="flex:1;text-align:center">3,000+ total clients</div>
-        </div>
-
-        <div class="eco-sub-title">System Architecture</div>
-        <svg viewBox="0 0 800 620" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:800px;margin:0 auto;display:block;border-radius:12px;background:rgba(0,0,0,0.3)">
-          <defs>
-            <marker id="ah" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#71717a"/></marker>
-            <marker id="ahg" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#34d399"/></marker>
-            <marker id="ahp" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#a78bfa"/></marker>
-            <linearGradient id="glow" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#a78bfa" stop-opacity="0.15"/><stop offset="100%" stop-color="#a78bfa" stop-opacity="0"/></linearGradient>
-          </defs>
-
-          <!-- Background glow -->
-          <ellipse cx="400" cy="50" rx="250" ry="40" fill="url(#glow)"/>
-
-          <!-- UMBRELLA BRAND -->
-          <rect x="200" y="20" width="400" height="48" rx="12" fill="#1e1e2e" stroke="#a78bfa" stroke-width="1.5"/>
-          <text x="400" y="42" text-anchor="middle" fill="#a78bfa" font-size="13" font-weight="700" font-family="-apple-system,system-ui,sans-serif">SIGNATURE BRANDING &amp; MARKETING</text>
-          <text x="400" y="58" text-anchor="middle" fill="#71717a" font-size="8" font-family="-apple-system,system-ui,sans-serif">Builds the Brand. Powers the Growth. Automates the Success.</text>
-
-          <!-- Connector down from umbrella -->
-          <line x1="400" y1="68" x2="400" y2="95" stroke="#71717a" stroke-width="1" stroke-dasharray="4,3"/>
-
-          <!-- ACQUISITION LAYER -->
-          <text x="48" y="100" fill="#71717a" font-size="8" font-weight="600" font-family="-apple-system,system-ui,sans-serif" letter-spacing="1.5">ACQUISITION</text>
-          <rect x="48" y="108" width="110" height="38" rx="8" fill="rgba(248,113,113,0.08)" stroke="rgba(248,113,113,0.3)" stroke-width="1"/>
-          <text x="103" y="123" text-anchor="middle" fill="#f87171" font-size="9" font-weight="600" font-family="-apple-system,system-ui,sans-serif">Meta Ads</text>
-          <text x="103" y="138" text-anchor="middle" fill="#71717a" font-size="7" font-family="-apple-system,system-ui,sans-serif">$3-5k/mo spend</text>
-
-          <line x1="158" y1="127" x2="188" y2="127" stroke="#71717a" stroke-width="1" marker-end="url(#ah)"/>
-
-          <rect x="190" y="108" width="110" height="38" rx="8" fill="rgba(251,191,36,0.08)" stroke="rgba(251,191,36,0.3)" stroke-width="1"/>
-          <text x="245" y="123" text-anchor="middle" fill="#fbbf24" font-size="9" font-weight="600" font-family="-apple-system,system-ui,sans-serif">Landing Pages</text>
-          <text x="245" y="138" text-anchor="middle" fill="#71717a" font-size="7" font-family="-apple-system,system-ui,sans-serif">SEO + Event pages</text>
-
-          <line x1="300" y1="127" x2="330" y2="127" stroke="#71717a" stroke-width="1" marker-end="url(#ah)"/>
-
-          <rect x="332" y="108" width="120" height="38" rx="8" fill="rgba(251,146,60,0.08)" stroke="rgba(251,146,60,0.3)" stroke-width="1"/>
-          <text x="392" y="123" text-anchor="middle" fill="#fb923c" font-size="9" font-weight="600" font-family="-apple-system,system-ui,sans-serif">GHL Inbox Bot</text>
-          <text x="392" y="138" text-anchor="middle" fill="#71717a" font-size="7" font-family="-apple-system,system-ui,sans-serif">Auto-books sessions</text>
-
-          <line x1="452" y1="127" x2="482" y2="127" stroke="#71717a" stroke-width="1" marker-end="url(#ah)"/>
-
-          <rect x="484" y="108" width="120" height="38" rx="8" fill="rgba(52,211,153,0.08)" stroke="rgba(52,211,153,0.3)" stroke-width="1"/>
-          <text x="544" y="123" text-anchor="middle" fill="#34d399" font-size="9" font-weight="600" font-family="-apple-system,system-ui,sans-serif">Square Booking</text>
-          <text x="544" y="138" text-anchor="middle" fill="#71717a" font-size="7" font-family="-apple-system,system-ui,sans-serif">Payment collected</text>
-
-          <line x1="604" y1="127" x2="634" y2="127" stroke="#71717a" stroke-width="1" marker-end="url(#ah)"/>
-
-          <rect x="636" y="108" width="120" height="38" rx="8" fill="rgba(167,139,250,0.08)" stroke="rgba(167,139,250,0.3)" stroke-width="1"/>
-          <text x="696" y="123" text-anchor="middle" fill="#a78bfa" font-size="9" font-weight="600" font-family="-apple-system,system-ui,sans-serif">Headshot Event</text>
-          <text x="696" y="138" text-anchor="middle" fill="#71717a" font-size="7" font-family="-apple-system,system-ui,sans-serif">$75 session</text>
-
-          <!-- Down to conversion layer -->
-          <line x1="696" y1="146" x2="696" y2="178" stroke="#34d399" stroke-width="1.5" marker-end="url(#ahg)"/>
-
-          <!-- CONVERSION LAYER -->
-          <text x="48" y="195" fill="#71717a" font-size="8" font-weight="600" font-family="-apple-system,system-ui,sans-serif" letter-spacing="1.5">CONVERSION</text>
-
-          <rect x="560" y="182" width="145" height="42" rx="8" fill="rgba(96,165,250,0.08)" stroke="rgba(96,165,250,0.3)" stroke-width="1"/>
-          <text x="632" y="199" text-anchor="middle" fill="#60a5fa" font-size="9" font-weight="600" font-family="-apple-system,system-ui,sans-serif">AI Upsell (50% rate)</text>
-          <text x="632" y="214" text-anchor="middle" fill="#71717a" font-size="7" font-family="-apple-system,system-ui,sans-serif">$37 Starter / $97 Full</text>
-
-          <line x1="560" y1="203" x2="515" y2="203" stroke="#71717a" stroke-width="1" marker-end="url(#ah)"/>
-
-          <rect x="350" y="182" width="163" height="42" rx="8" fill="rgba(167,139,250,0.08)" stroke="rgba(167,139,250,0.3)" stroke-width="1"/>
-          <text x="431" y="199" text-anchor="middle" fill="#a78bfa" font-size="9" font-weight="600" font-family="-apple-system,system-ui,sans-serif">Authority Sprint</text>
-          <text x="431" y="214" text-anchor="middle" fill="#71717a" font-size="7" font-family="-apple-system,system-ui,sans-serif">$297 brand messaging (48hr)</text>
-
-          <line x1="350" y1="203" x2="315" y2="203" stroke="#71717a" stroke-width="1" marker-end="url(#ah)"/>
-
-          <rect x="130" y="182" width="183" height="42" rx="8" fill="rgba(251,191,36,0.08)" stroke="rgba(251,191,36,0.3)" stroke-width="1.5"/>
-          <text x="221" y="199" text-anchor="middle" fill="#fbbf24" font-size="9" font-weight="700" font-family="-apple-system,system-ui,sans-serif">Growth Partner</text>
-          <text x="221" y="214" text-anchor="middle" fill="#71717a" font-size="7" font-family="-apple-system,system-ui,sans-serif">$500/mo managed marketing</text>
-
-          <!-- Down to automation layer -->
-          <line x1="221" y1="224" x2="221" y2="268" stroke="#a78bfa" stroke-width="1.5" marker-end="url(#ahp)"/>
-
-          <!-- AUTOMATION LAYER -->
-          <text x="48" y="285" fill="#71717a" font-size="8" font-weight="600" font-family="-apple-system,system-ui,sans-serif" letter-spacing="1.5">AUTOMATION</text>
-          <rect x="48" y="293" width="704" height="95" rx="10" fill="rgba(167,139,250,0.04)" stroke="rgba(167,139,250,0.15)" stroke-width="1" stroke-dasharray="6,4"/>
-
-          <!-- Automation boxes inside -->
-          <rect x="68" y="308" width="140" height="65" rx="8" fill="rgba(52,211,153,0.06)" stroke="rgba(52,211,153,0.25)" stroke-width="1"/>
-          <text x="138" y="327" text-anchor="middle" fill="#34d399" font-size="9" font-weight="600" font-family="-apple-system,system-ui,sans-serif">Square Sync</text>
-          <text x="138" y="341" text-anchor="middle" fill="#71717a" font-size="7" font-family="-apple-system,system-ui,sans-serif">Revenue tracking</text>
-          <text x="138" y="353" text-anchor="middle" fill="#71717a" font-size="7" font-family="-apple-system,system-ui,sans-serif">every 15 min</text>
-          <circle cx="82" cy="362" r="4" fill="#34d399"/>
-          <text x="92" y="365" fill="#34d399" font-size="6" font-family="-apple-system,system-ui,sans-serif">LIVE</text>
-
-          <line x1="208" y1="340" x2="238" y2="340" stroke="#71717a" stroke-width="1" marker-end="url(#ah)"/>
-
-          <rect x="240" y="308" width="140" height="65" rx="8" fill="rgba(96,165,250,0.06)" stroke="rgba(96,165,250,0.25)" stroke-width="1"/>
-          <text x="310" y="327" text-anchor="middle" fill="#60a5fa" font-size="9" font-weight="600" font-family="-apple-system,system-ui,sans-serif">GP Pipeline</text>
-          <text x="310" y="341" text-anchor="middle" fill="#71717a" font-size="7" font-family="-apple-system,system-ui,sans-serif">166 deliverables</text>
-          <text x="310" y="353" text-anchor="middle" fill="#71717a" font-size="7" font-family="-apple-system,system-ui,sans-serif">daily @ 7 AM</text>
-          <circle cx="254" cy="362" r="4" fill="#34d399"/>
-          <text x="264" y="365" fill="#34d399" font-size="6" font-family="-apple-system,system-ui,sans-serif">LIVE</text>
-
-          <line x1="380" y1="340" x2="410" y2="340" stroke="#71717a" stroke-width="1" marker-end="url(#ah)"/>
-
-          <rect x="412" y="308" width="150" height="65" rx="8" fill="rgba(167,139,250,0.06)" stroke="rgba(167,139,250,0.25)" stroke-width="1"/>
-          <text x="487" y="327" text-anchor="middle" fill="#a78bfa" font-size="9" font-weight="600" font-family="-apple-system,system-ui,sans-serif">Content Pipeline</text>
-          <text x="487" y="341" text-anchor="middle" fill="#71717a" font-size="7" font-family="-apple-system,system-ui,sans-serif">140 items / 6 clients</text>
-          <text x="487" y="353" text-anchor="middle" fill="#71717a" font-size="7" font-family="-apple-system,system-ui,sans-serif">weekly Sun 10 PM</text>
-          <circle cx="426" cy="362" r="4" fill="#34d399"/>
-          <text x="436" y="365" fill="#34d399" font-size="6" font-family="-apple-system,system-ui,sans-serif">LIVE</text>
-
-          <line x1="562" y1="340" x2="592" y2="340" stroke="#71717a" stroke-width="1" marker-end="url(#ah)"/>
-
-          <rect x="594" y="308" width="140" height="65" rx="8" fill="rgba(251,191,36,0.06)" stroke="rgba(251,191,36,0.25)" stroke-width="1"/>
-          <text x="664" y="327" text-anchor="middle" fill="#fbbf24" font-size="9" font-weight="600" font-family="-apple-system,system-ui,sans-serif">Email Nurture</text>
-          <text x="664" y="341" text-anchor="middle" fill="#71717a" font-size="7" font-family="-apple-system,system-ui,sans-serif">Signup funnels</text>
-          <text x="664" y="353" text-anchor="middle" fill="#71717a" font-size="7" font-family="-apple-system,system-ui,sans-serif">drip sequences</text>
-          <circle cx="608" cy="362" r="4" fill="#34d399"/>
-          <text x="618" y="365" fill="#34d399" font-size="6" font-family="-apple-system,system-ui,sans-serif">LIVE</text>
-
-          <!-- Down to growth layer -->
-          <line x1="400" y1="388" x2="400" y2="418" stroke="#a78bfa" stroke-width="1.5" marker-end="url(#ahp)"/>
-
-          <!-- GROWTH / REWARDS LAYER -->
-          <text x="48" y="435" fill="#71717a" font-size="8" font-weight="600" font-family="-apple-system,system-ui,sans-serif" letter-spacing="1.5">GROWTH ENGINE</text>
-
-          <rect x="100" y="443" width="185" height="50" rx="8" fill="rgba(52,211,153,0.06)" stroke="rgba(52,211,153,0.25)" stroke-width="1"/>
-          <text x="192" y="462" text-anchor="middle" fill="#34d399" font-size="9" font-weight="600" font-family="-apple-system,system-ui,sans-serif">Signature Rewards</text>
-          <text x="192" y="479" text-anchor="middle" fill="#71717a" font-size="7" font-family="-apple-system,system-ui,sans-serif">Referrals + $ credits + ambassadors</text>
-          <circle cx="114" cy="482" r="4" fill="#60a5fa"/>
-          <text x="124" y="485" fill="#60a5fa" font-size="6" font-family="-apple-system,system-ui,sans-serif">BUILDING</text>
-
-          <rect x="310" y="443" width="185" height="50" rx="8" fill="rgba(167,139,250,0.06)" stroke="rgba(167,139,250,0.25)" stroke-width="1"/>
-          <text x="402" y="462" text-anchor="middle" fill="#a78bfa" font-size="9" font-weight="600" font-family="-apple-system,system-ui,sans-serif">Signature Verified</text>
-          <text x="402" y="479" text-anchor="middle" fill="#71717a" font-size="7" font-family="-apple-system,system-ui,sans-serif">Photographer marketplace</text>
-          <circle cx="324" cy="482" r="4" fill="#71717a"/>
-          <text x="334" y="485" fill="#71717a" font-size="6" font-family="-apple-system,system-ui,sans-serif">PLANNED</text>
-
-          <rect x="520" y="443" width="185" height="50" rx="8" fill="rgba(251,146,60,0.06)" stroke="rgba(251,146,60,0.25)" stroke-width="1"/>
-          <text x="612" y="462" text-anchor="middle" fill="#fb923c" font-size="9" font-weight="600" font-family="-apple-system,system-ui,sans-serif">SignatureFunnels.ai</text>
-          <text x="612" y="479" text-anchor="middle" fill="#71717a" font-size="7" font-family="-apple-system,system-ui,sans-serif">$1,997 + $97/mo platform</text>
-          <circle cx="534" cy="482" r="4" fill="#71717a"/>
-          <text x="544" y="485" fill="#71717a" font-size="6" font-family="-apple-system,system-ui,sans-serif">PLANNED</text>
-
-          <!-- FLYWHEEL LOOP -->
-          <text x="48" y="525" fill="#71717a" font-size="8" font-weight="600" font-family="-apple-system,system-ui,sans-serif" letter-spacing="1.5">FLYWHEEL</text>
-
-          <!-- Loop path -->
-          <path d="M 130 555 L 260 555" stroke="#34d399" stroke-width="1.5" fill="none" marker-end="url(#ahg)"/>
-          <path d="M 340 555 L 470 555" stroke="#60a5fa" stroke-width="1.5" fill="none" marker-end="url(#ah)"/>
-          <path d="M 555 555 L 680 555" stroke="#a78bfa" stroke-width="1.5" fill="none" marker-end="url(#ahp)"/>
-
-          <!-- Flywheel return arrow -->
-          <path d="M 750 555 Q 780 555 780 575 Q 780 595 400 600 Q 60 595 60 575 Q 60 555 90 555" stroke="#fb923c" stroke-width="1.5" fill="none" stroke-dasharray="5,3" marker-end="url(#ah)"/>
-          <text x="400" y="614" text-anchor="middle" fill="#fb923c" font-size="7" font-weight="600" font-family="-apple-system,system-ui,sans-serif" letter-spacing="1">REFERRAL LOOP BACK</text>
-
-          <!-- Flywheel nodes -->
-          <rect x="60" y="538" width="70" height="34" rx="7" fill="rgba(167,139,250,0.1)" stroke="rgba(167,139,250,0.3)" stroke-width="1"/>
-          <text x="95" y="559" text-anchor="middle" fill="#a78bfa" font-size="8" font-weight="600" font-family="-apple-system,system-ui,sans-serif">Client</text>
-
-          <rect x="262" y="538" width="78" height="34" rx="7" fill="rgba(52,211,153,0.1)" stroke="rgba(52,211,153,0.3)" stroke-width="1"/>
-          <text x="301" y="559" text-anchor="middle" fill="#34d399" font-size="8" font-weight="600" font-family="-apple-system,system-ui,sans-serif">AI Upsell</text>
-
-          <rect x="472" y="538" width="82" height="34" rx="7" fill="rgba(96,165,250,0.1)" stroke="rgba(96,165,250,0.3)" stroke-width="1"/>
-          <text x="513" y="559" text-anchor="middle" fill="#60a5fa" font-size="8" font-weight="600" font-family="-apple-system,system-ui,sans-serif">Nurture</text>
-
-          <rect x="682" y="538" width="68" height="34" rx="7" fill="rgba(251,146,60,0.1)" stroke="rgba(251,146,60,0.3)" stroke-width="1"/>
-          <text x="716" y="559" text-anchor="middle" fill="#fb923c" font-size="8" font-weight="600" font-family="-apple-system,system-ui,sans-serif">Refer</text>
-        </svg>
-
-      </div>
-    </div>`;
+function renderProjects(d) {
+  const P = d.projects || [];
+  const score = P.length ? Math.round(P.reduce((s, p) => s + (HEALTH_SCORE[p.health] ?? 60), 0) / P.length) : 0;
+  const n = h => P.filter(p => p.health === h).length;
+  const C = 2 * Math.PI * 34, off = C * (1 - score / 100);
+  const order = { blocked:0, 'needs-attention':1, building:2, healthy:3 };
+  const sorted = [...P].sort((a, b) => (order[a.health] ?? 4) - (order[b.health] ?? 4) || (b.lastActivity || '').localeCompare(a.lastActivity || ''));
+  document.getElementById('pane-projects').innerHTML = `
+    <h2 class="sec">Where things <em>stand</em></h2>
+    <p class="sub">${P.length} projects, as of ${fmtDue((d.lastUpdated || '').slice(0, 10)) || 'today'}.</p>
+    <div class="health">
+      <div class="ring"><svg width="78" height="78"><circle cx="39" cy="39" r="34" fill="none" stroke="rgba(201,165,103,.14)" stroke-width="4"/><circle cx="39" cy="39" r="34" fill="none" stroke="url(#g)" stroke-width="4" stroke-linecap="round" stroke-dasharray="${C}" stroke-dashoffset="${off}"/><defs><linearGradient id="g"><stop offset="0" stop-color="#c79e4d"/><stop offset="1" stop-color="#e6cf9a"/></linearGradient></defs></svg><b>${score}</b></div>
+      <div><div class="eyebrow" style="margin-bottom:8px">Overall health</div><div class="hcounts">
+        <span><i class="dot h-healthy"></i>${n('healthy')} Healthy</span><span><i class="dot h-building"></i>${n('building')} Building</span>
+        <span><i class="dot h-needs-attention"></i>${n('needs-attention')} Attention</span><span><i class="dot h-blocked"></i>${n('blocked')} Blocked</span>
+      </div></div>
+    </div>
+    <div class="pgrid">${sorted.map(p => {
+      const link = safeUrl(p.link);
+      return `<article class="proj">
+        <div class="proj-top"><h3>${esc(p.name)}</h3><span class="pill ${esc(p.health)}"><i class="dot h-${esc(p.health)}"></i>${HEALTH[p.health] || esc(p.health)}</span></div>
+        ${p.now ? `<p class="now">${esc(p.now)}</p>` : ''}
+        ${p.description ? `<p class="desc">${esc(p.description)}</p>` : ''}
+        <div class="proj-foot"><span>${ago(p.lastActivity)}</span>${link ? `<a href="${esc(link)}" target="_blank" rel="noopener">${esc(link.replace(/^https:\/\//, '').replace(/\/$/, ''))} ↗</a>` : ''}</div>
+      </article>`; }).join('')}</div>`;
 }
 
-function renderCosts(data) {
-  const c = data.costs;
-  if (!c) { document.getElementById('cost-tracker').innerHTML = ''; return; }
-  const total = c.services.reduce((s, v) => s + v.monthToDate, 0);
-  const lastTotal = c.services.reduce((s, v) => s + v.lastMonth, 0);
-  const budget = c.monthlyBudget || 500;
-  const pctUsed = Math.min(100, Math.round((total / budget) * 100));
-  const budgetColor = pctUsed >= 90 ? 'var(--red)' : pctUsed >= (c.alertThreshold || 80) ? 'var(--yellow)' : 'var(--green)';
-  const overBudget = total > budget;
-  const alertPct = c.alertThreshold || 80;
-  const showAlert = pctUsed >= alertPct;
-
-  const iconMap = {brain:'\u{1F9E0}',database:'\u{1F5C4}',image:'\u{1F5BC}',message:'\u{1F4AC}',dollar:'\u{1F4B3}',code:'\u{1F4BB}',megaphone:'\u{1F4E3}'};
-  const trendArrow = {up:'\u2191 Up',down:'\u2193 Down',stable:'\u2192 Stable'};
-  const trendClass = {up:'trend-up',down:'trend-down',stable:'trend-stable'};
-
-  const sorted = [...c.services].sort((a, b) => b.monthToDate - a.monthToDate);
-  const daily = c.daily || [];
-  const maxDaily = Math.max(...daily.map(d => d.total), 1);
-
-  document.getElementById('cost-tracker').innerHTML = `
-    <div class="cost-panel">
-      <div class="cost-header">
-        <div class="cost-header-left"><h2>API & Service Costs</h2></div>
-        <div class="cost-total">
-          <div class="amount" style="color:${budgetColor}">$${total.toFixed(2)}</div>
-          <div class="sub">${c.currentMonth} MTD &middot; Budget $${budget}</div>
-        </div>
-      </div>
-      <div class="cost-budget-bar">
-        <div class="cost-budget-labels">
-          <span>$0</span>
-          <span>${pctUsed}% of $${budget} budget</span>
-          <span>$${budget}</span>
-        </div>
-        <div class="cost-budget-track">
-          <div class="cost-budget-fill" style="width:${pctUsed}%;background:${budgetColor}"></div>
-        </div>
-        ${showAlert ? '<div class="cost-budget-alert show" style="background:rgba('+(overBudget?'248,113,113':'251,191,36')+',0.1);color:'+(overBudget?'var(--red)':'var(--yellow)')+'">'+(overBudget?'Over budget by $'+(total-budget).toFixed(2)+' \u2014 review spend':'Approaching budget limit \u2014 '+pctUsed+'% used with '+(30-new Date().getDate())+' days remaining')+'</div>' : ''}
-      </div>
-      <div class="cost-services">
-        ${sorted.map(s => {
-          const change = s.lastMonth > 0 ? Math.round(((s.monthToDate - s.lastMonth) / s.lastMonth) * 100) : 0;
-          return '<div class="cost-service">'+
-            '<div class="cost-svc-icon svc-'+s.category+'">'+(iconMap[s.icon]||'\u{1F4A1}')+'</div>'+
-            '<div class="cost-svc-info"><div class="cost-svc-name">'+s.name+'</div><div class="cost-svc-note">'+s.note+'</div></div>'+
-            '<div class="cost-svc-amount"><div class="cost-svc-mtd">$'+s.monthToDate.toFixed(2)+'</div>'+
-            '<div class="cost-svc-trend '+trendClass[s.trend]+'">'+(trendArrow[s.trend]||'')+
-            (change!==0?' '+(change>0?'+':'')+change+'%':'')+'</div></div></div>';
-        }).join('')}
-      </div>
-      <div class="cost-chart">
-        <div class="cost-chart-title">Daily Spend (${c.currentMonth})</div>
-        <div class="cost-bars">
-          ${daily.map(d => {
-            const h = Math.max(2, Math.round((d.total / maxDaily) * 46));
-            const day = new Date(d.date+'T00:00:00').getDate();
-            const barColor = d.total > (budget/30)*1.5 ? 'var(--yellow)' : 'var(--accent)';
-            return '<div class="cost-bar-col"><div class="cost-bar" style="height:'+h+'px;background:'+barColor+'"></div><div class="cost-bar-label">'+day+'</div></div>';
-          }).join('')}
-        </div>
-      </div>
-    </div>`;
+function renderTimeline(d) {
+  const tl = [...(d.timeline || [])].sort((a, b) => (b.date || '').localeCompare(a.date || ''));
+  const shown = tlAll ? tl : tl.slice(0, 25);
+  document.getElementById('pane-timeline').innerHTML = `
+    <h2 class="sec">The <em>record</em></h2>
+    <p class="sub">What shipped, newest first.</p>
+    <div class="tl">${shown.map((t, k) => `<div class="tl-item ${k === 0 ? 'first' : ''}">
+      <div class="tl-date">${t.date ? new Date(t.date + 'T00:00:00').toLocaleDateString('en-US', { month:'short', day:'numeric', year:'numeric' }) : ''}</div>
+      ${t.project ? `<div class="tl-proj">${esc(t.project)}</div>` : ''}
+      <div class="tl-text">${esc(t.entry || t.event || '')}</div></div>`).join('')}</div>
+    ${!tlAll && tl.length > 25 ? `<button class="more" id="tl-more">Show all ${tl.length}</button>` : ''}`;
 }
 
-function renderFilters(){
-  document.getElementById('filter-bar').innerHTML=filterDefs.map(f=>
-    '<button class="filter-btn'+(currentFilter===f.key?' active':'')+'" data-filter="'+f.key+'">'+f.label+'</button>'
-  ).join('');
-  document.querySelectorAll('.filter-btn').forEach(btn=>{
-    btn.addEventListener('click',()=>{currentFilter=btn.dataset.filter;renderFilters();applyFilter();});
-  });
-}
-function applyFilter(){
-  document.querySelectorAll('.project-card').forEach(card=>{
-    if(currentFilter==='all'){card.classList.remove('hidden');return;}
-    const fd=filterDefs.find(f=>f.key===currentFilter);
-    const p=window._d?.projects.find(x=>x.id===card.dataset.id);
-    if(p&&fd?.match)card.classList.toggle('hidden',!fd.match(p));
-    else card.classList.remove('hidden');
-  });
-}
-
-function render(data){
-  window._d=data;
-  const P=data.projects;
-
-  renderHero(data);
-  renderActionItems(data);
-  renderCosts(data);
-  renderEcosystem();
-  renderPriorities(data);
-
-  const total=P.length,act=P.filter(p=>p.status==='active').length,bld=P.filter(p=>p.status==='in-progress'||p.health==='building').length;
-  const blk=P.filter(p=>p.health==='blocked').length,att=P.filter(p=>p.health==='needs-attention').length;
-  const tM=P.reduce((s,p)=>s+(p.modules?.length||0),0),dM=P.reduce((s,p)=>s+(p.modules?.filter(m=>m.status==='complete').length||0),0);
-
-  document.getElementById('stats-bar').innerHTML=
-    '<div class="stat"><div class="stat-value">'+total+'</div><div class="stat-label">Total</div></div>'+
-    '<div class="stat"><div class="stat-value" style="color:var(--green)">'+act+'</div><div class="stat-label">Active</div></div>'+
-    '<div class="stat"><div class="stat-value" style="color:var(--blue)">'+bld+'</div><div class="stat-label">Building</div></div>'+
-    '<div class="stat"><div class="stat-value" style="color:var(--yellow)">'+att+'</div><div class="stat-label">Attention</div></div>'+
-    '<div class="stat"><div class="stat-value" style="color:var(--red)">'+blk+'</div><div class="stat-label">Blocked</div></div>'+
-    '<div class="stat"><div class="stat-value" style="color:var(--accent)">'+dM+'/'+tM+'</div><div class="stat-label">Modules</div></div>';
-
-  document.getElementById('projects-grid').innerHTML=P.map(p=>{
-    const pc=pct(p.modules);
-    return '<div class="project-card" data-id="'+p.id+'">'+
-      '<div class="card-top"><h2>'+p.name+'</h2><span class="badge '+(hbMap[p.health]||'badge-planned')+'">'+(p.health||'').replace(/-/g,' ')+'</span></div>'+
-      '<div class="card-desc">'+p.description+'</div>'+
-      '<div class="modules">'+(p.modules||[]).map(m=>
-        '<div class="module"><div class="module-dot '+(dMap[m.status]||'dot-planned')+'"></div><div class="module-name">'+m.name+'</div><div class="module-note" title="'+(m.note||'')+'">'+(m.note||'')+'</div></div>'
-      ).join('')+'</div>'+
-      '<div class="progress-bar"><div class="progress-fill '+(fMap[p.health]||'fill-gray')+'" style="width:'+pc+'%"></div></div>'+
-      ((p.issues||[]).length?'<div class="issues">'+p.issues.map(i=>'<div class="issue issue-'+i.severity+'">'+i.text+'</div>').join('')+'</div>':'')+
-      '<div class="card-footer"><span>'+pc+'% complete</span><span>'+ago(p.lastActivity)+'</span></div></div>';
-  }).join('');
-
-  const tl=(data.timeline||[]).sort((a,b)=>new Date(b.date)-new Date(a.date));
-  document.getElementById('timeline-list').innerHTML=tl.map(t=>
-    '<div class="tl-item"><div class="tl-dot '+(tMap[t.type]||'tl-dot-milestone')+'"></div>'+
-    '<div class="tl-date">'+new Date(t.date+'T00:00:00').toLocaleDateString('en-US',{month:'short',day:'numeric'})+'</div>'+
-    '<div class="tl-event">'+t.event+'</div></div>'
-  ).join('');
-
-  const u=new Date(data.lastUpdated);
-  document.getElementById('last-updated').textContent='Updated by '+data.updatedBy+' \u2014 '+u.toLocaleString();
-  applyFilter();
+function renderCosts(d) {
+  const c = d.costs, el = document.getElementById('pane-costs');
+  if (!c || !c.services) { el.innerHTML = '<p class="sub">No cost data yet.</p>'; return; }
+  const total = c.services.reduce((s, v) => s + (v.monthToDate || 0), 0);
+  const budget = c.monthlyBudget || 500, alertPct = c.alertThreshold || 80;
+  const pct = Math.min(100, Math.round(total / budget * 100));
+  const over = total > budget;
+  const barColor = pct >= alertPct ? 'var(--alert)' : 'linear-gradient(90deg,var(--gold-deep),var(--gold-soft))';
+  const month = c.currentMonth ? new Date(c.currentMonth + '-01T00:00:00').toLocaleDateString('en-US', { month:'long', year:'numeric' }) : '';
+  const sorted = [...c.services].sort((a, b) => (b.monthToDate || 0) - (a.monthToDate || 0));
+  const daily = (c.daily || []).filter(x => x.date && x.date.startsWith(c.currentMonth || ''));
+  const maxD = Math.max(...daily.map(x => x.total || 0), 1);
+  el.innerHTML = `
+    <h2 class="sec">What it <em>costs</em></h2>
+    <p class="sub">The tech stack, month to date${c.lastSynced ? ' · synced ' + esc(c.lastSynced) : ''}.</p>
+    <div class="card" style="margin-top:0">
+      <div class="cost-head"><div class="cost-total"><b>$${total.toFixed(2)}</b><span>${esc(month)} so far</span></div>
+      <div class="eyebrow">Budget $${budget}</div></div>
+      <div class="budget"><div class="labels"><span>${pct}% used</span><span>$${budget}</span></div>
+      <div class="track"><div class="fill" style="width:${pct}%;background:${barColor}"></div></div></div>
+      ${pct >= alertPct ? `<div class="alertline">${over ? 'Over budget by $' + (total - budget).toFixed(2) + '. Worth a review.' : 'Approaching the budget: ' + pct + '% used.'}</div>` : ''}
+    </div>
+    <div class="card">${sorted.map(s => {
+      const ch = s.lastMonth > 0 ? Math.round((s.monthToDate - s.lastMonth) / s.lastMonth * 100) : 0;
+      const trend = s.trend === 'up' ? `<span class="up">↑ ${ch ? (ch > 0 ? '+' : '') + ch + '%' : 'Up'}</span>` : s.trend === 'down' ? `<span class="down">↓ ${ch ? ch + '%' : 'Down'}</span>` : '<span>Steady</span>';
+      return `<div class="svc"><div style="min-width:0"><div class="svc-name">${esc(s.name)}</div>${s.note ? `<div class="svc-note">${esc(s.note)}</div>` : ''}</div>
+        <div class="svc-amt"><b>$${(s.monthToDate || 0).toFixed(2)}</b>${trend}</div></div>`; }).join('')}</div>
+    ${daily.length ? `<div class="card"><div class="eyebrow">Daily spend</div><div class="bars">${daily.map(x => {
+      const h = Math.max(3, Math.round((x.total || 0) / maxD * 46));
+      return `<div><i class="${(x.total || 0) > budget / 30 * 1.5 ? 'hi' : ''}" style="height:${h}px"></i><small>${new Date(x.date + 'T00:00:00').getDate()}</small></div>`; }).join('')}</div></div>` : ''}`;
 }
 
-async function load(){
-  try{
-    const r=await fetch('projects.json?'+Date.now());
-    const d=await r.json();
-    const h=JSON.stringify(d);
-    if(prevHash&&h!==prevHash){toast('Dashboard updated');setTimeout(()=>{document.querySelectorAll('.project-card').forEach(c=>{c.classList.add('flash');setTimeout(()=>c.classList.remove('flash'),1500);});},100);}
-    prevHash=h;
-    render(d);
-  }catch(e){console.error('Load failed:',e);}
+function render(d) {
+  window._d = d;
+  renderTodo(d); renderProjects(d); renderTimeline(d); renderCosts(d);
+  const u = new Date(d.lastUpdated);
+  document.getElementById('updated').textContent = 'Updated ' + (isNaN(u) ? '' : u.toLocaleString('en-US', { month:'short', day:'numeric', hour:'numeric', minute:'2-digit' }));
+  document.getElementById('foot').textContent = 'Signature Branding & Marketing · updated by ' + (d.updatedBy || 'Claude');
 }
-renderFilters();
+
+document.addEventListener('click', e => {
+  const t = e.target.closest('button'); if (!t) return;
+  if (t.classList.contains('check')) toggle(t.dataset.id);
+  else if (t.classList.contains('chip')) { filter = t.dataset.f; renderTodo(window._d); }
+  else if (t.id === 'more-done') { showAllDone = true; renderTodo(window._d); }
+  else if (t.id === 'tl-more') { tlAll = true; renderTimeline(window._d); }
+  else if (t.classList.contains('tab')) {
+    tab = t.dataset.tab;
+    document.querySelectorAll('.tab').forEach(b => b.classList.toggle('on', b === t));
+    document.querySelectorAll('.pane').forEach(p => p.classList.toggle('on', p.id === 'pane-' + tab));
+  }
+});
+
+function toast(m) { const t = document.getElementById('toast'); t.textContent = m; t.classList.add('show'); setTimeout(() => t.classList.remove('show'), 3500); }
+
+async function load() {
+  try {
+    const r = await fetch('projects.json?' + Date.now());
+    const d = await r.json();
+    const h = JSON.stringify(d);
+    if (prevHash && h !== prevHash) toast('Tracker updated');
+    if (h !== prevHash) render(d);
+    prevHash = h;
+  } catch (e) { console.error('Load failed:', e); }
+}
 load();
-setInterval(load,REFRESH_INTERVAL);
+setInterval(load, REFRESH_INTERVAL);
 
-// ── Gemini API credits / usage (live from Supabase edge function) ──
-const GEMINI_STATUS_URL='https://stsowpflccehekknumkb.supabase.co/functions/v1/gemini-usage-status?k=sig-ops-2026';
-async function loadGemini(){
-  const el=document.getElementById('gemini-status');
-  try{
-    const r=await fetch(GEMINI_STATUS_URL,{cache:'no-store'});
-    if(!r.ok)throw new Error('http '+r.status);
-    const d=await r.json();
-    const ok=d.credits_ok===true;
-    const unknown=d.credits_ok===null||d.credits_ok===undefined;
-    const dot=unknown?'#888':(ok?'#3fb950':'#f85149');
-    const label=unknown?'Gemini status unknown':(ok?'Gemini API healthy':'GEMINI CREDITS DEPLETED — generations stalled');
-    const usage=(typeof d.images_today==='number')
-      ? ` &nbsp;·&nbsp; ${d.images_today} images today (~$${(d.est_spend_today??0).toFixed(2)}) &nbsp;·&nbsp; ${d.images_month} this month (~$${(d.est_spend_month??0).toFixed(2)})`
-      : '';
-    const cta=(!ok&&!unknown)?' &nbsp;→&nbsp; <a href="https://aistudio.google.com" target="_blank" style="color:#f85149;font-weight:600;">top up credits</a>':'';
-    el.innerHTML=`<div style="display:flex;align-items:center;gap:.5rem;flex-wrap:wrap;margin:0 0 .75rem;padding:.55rem .9rem;border-radius:8px;font-size:.8rem;
-      background:${ok?'rgba(63,185,80,.08)':(unknown?'rgba(136,136,136,.08)':'rgba(248,81,73,.12)')};
-      border:1px solid ${ok?'rgba(63,185,80,.3)':(unknown?'rgba(136,136,136,.25)':'rgba(248,81,73,.5)')};">
-      <span style="width:8px;height:8px;border-radius:50%;background:${dot};box-shadow:0 0 6px ${dot};"></span>
-      <strong>${label}</strong><span style="opacity:.75">${usage}</span>${cta}
-    </div>`;
-  }catch(e){
-    el.innerHTML='<div style="margin:0 0 .75rem;padding:.55rem .9rem;border-radius:8px;font-size:.8rem;background:rgba(136,136,136,.08);border:1px solid rgba(136,136,136,.25);opacity:.7;">Gemini status unavailable (endpoint not reachable)</div>';
+// Gemini credits / usage (live from the app's status function)
+const GEMINI_STATUS_URL = 'https://stsowpflccehekknumkb.supabase.co/functions/v1/gemini-usage-status?k=sig-ops-2026';
+async function loadGemini() {
+  const el = document.getElementById('gemini-status');
+  try {
+    const r = await fetch(GEMINI_STATUS_URL, { cache:'no-store' });
+    if (!r.ok) throw new Error('http ' + r.status);
+    const d = await r.json();
+    const ok = d.credits_ok === true, unknown = d.credits_ok === null || d.credits_ok === undefined;
+    const label = unknown ? 'Gemini status unknown' : ok ? 'Image engine healthy' : 'Gemini credits depleted: image orders are stalled';
+    const usage = typeof d.images_today === 'number'
+      ? `<span>${d.images_today} images today (~$${(d.est_spend_today ?? 0).toFixed(2)}) · ${d.images_month} this month (~$${(d.est_spend_month ?? 0).toFixed(2)})</span>` : '';
+    const dot = unknown ? 'var(--dim)' : ok ? 'var(--gold)' : 'var(--alert)';
+    el.innerHTML = `<div class="strip ${!ok && !unknown ? 'bad' : ''}" style="margin-top:12px"><i style="background:${dot};box-shadow:0 0 6px ${dot}"></i><b>${label}</b>${usage}${!ok && !unknown ? ' <a href="https://aistudio.google.com" target="_blank" rel="noopener">Top up credits</a>' : ''}</div>`;
+  } catch (e) {
+    el.innerHTML = '<div class="strip" style="margin-top:12px"><i style="background:var(--dim)"></i>Image engine status unavailable</div>';
   }
 }
 loadGemini();
-setInterval(loadGemini,5*60*1000);
+setInterval(loadGemini, 5 * 60 * 1000);
 </script>
 </body>
 </html>

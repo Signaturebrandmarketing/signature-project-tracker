@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-10T22:53:25.472870Z",
+  "lastUpdated": "2026-12-10T22:56:54.025116Z",
   "updatedBy": "Claude",
   "target": 95,
   "actionItems": [
@@ -1203,1199 +1203,142 @@
   },
   "projects": [
     {
-      "id": "signature-agent-os",
-      "name": "Signature Agent OS (signatureagentos.com — pending build)",
-      "status": "active",
-      "health": "strategy-locked-execution-pending",
-      "weight": 3,
-      "description": "NEW vertical-focused offering launched 2026-05-28. AI Operations System for independent insurance agents in FL+GA. Parallel to Signature Branding System (which serves personal brands). Shared back-end app, separate marketing site at signatureagentos.com. 4-tier service ladder: Activation $1,497/$297mo → Launch $3,500/$597mo → Engine $11K/$1,997mo → Operating Partner $35K+/$7,500+mo. Annie McCrimmon (TMG Agency Atlanta) is prototype dual-offer client. Year 2-3 target: ~$966K ARR.",
-      "modules": [
-        {
-          "name": "Strategic Positioning",
-          "status": "complete",
-          "note": "Insurance vertical locked. FL+GA dual-anchor. Brand Consultant + Systems Engineer identity. 3-platform ecosystem narrative."
-        },
-        {
-          "name": "Service Packages (4 tiers)",
-          "status": "complete",
-          "note": "Insurance-native deliverables, pricing, sales angles, objection killers all written."
-        },
-        {
-          "name": "Marketing Site (signatureagentos.com)",
-          "status": "pending",
-          "note": "Master Lovable prompt ready. Need to buy domain + build."
-        },
-        {
-          "name": "VSL + Ad Creative",
-          "status": "scripts-complete-production-pending",
-          "note": "VSL script (4 lengths) + 5 FB ad creatives written. ElevenLabs voice clone + visuals pending."
-        },
-        {
-          "name": "Outbound System (Apollo+Instantly)",
-          "status": "strategy-complete-execution-pending",
-          "note": "500 prospect FL+GA strategy + 5-touch sequences + LinkedIn parallel + reply playbook all ready. Need Apollo pull + Instantly warmup."
-        },
-        {
-          "name": "Podcast Strategy",
-          "status": "kit-ready-pitches-pending",
-          "note": "Master pitch + 5 angles + 25 target shows ready. Need to build media kit PDF + send first 10 pitches."
-        },
-        {
-          "name": "Delivery Automation (Master Stack)",
-          "status": "blueprint-complete-build-pending",
-          "note": "130hr Master Automation Stack defined (Master GHL Snapshot 40hr, Prompt Library 20hr, Content Templates 30hr, Onboarding Pipeline 15hr, Brand Kit Extractor SMB mode 5hr Dex, Self-Service Intake 20hr)."
-        },
-        {
-          "name": "Product App SMB Module",
-          "status": "spec-complete-build-pending",
-          "note": "Dex briefing document at ~/Desktop/Signature-Agent-OS-Dex-Briefing.md. 7-phase build over 4 weeks (18-24 hr). Phase 1: schema migration."
-        },
-        {
-          "name": "Annie McCrimmon Prototype",
-          "status": "brand-kit-live-reactivation-pending",
-          "note": "Brand kit 86% complete + GP-synced. Reactivation email + Loom script ready. Phase 2 (AI automation layer) pending activation."
-        }
-      ],
-      "lastActivity": "2026-05-28"
-    },
-    {
-      "id": "signature-branding-app",
-      "name": "Signature Branding App (signaturebranding.app)",
+      "id": "liveloop",
+      "name": "Signature LiveLoop™",
       "status": "active",
       "health": "healthy",
-      "weight": 3,
-      "description": "AI-powered branding platform — main Lovable app. Recent: fulfillment silent-fail fix (150-image validation + awaited chain fetch + rate-limit retry), gender-specific wardrobe overrides (StyleRoot.wardrobeFemale / wardrobeMale), Square payment sync with GHL cross-sync on AI purchases + headshot completions.",
-      "modules": [
-        {
-          "name": "Creative Studio",
-          "status": "complete",
-          "note": "Effects panel, gradients, 3 new shapes, text rotation, stock photos — Canva-level"
-        },
-        {
-          "name": "Templates System",
-          "status": "complete",
-          "note": "70+ variants with visual previewer — expand to see all styles before selecting"
-        },
-        {
-          "name": "AI Image Generation",
-          "status": "complete",
-          "note": "Working"
-        },
-        {
-          "name": "Growth Partner Dashboard",
-          "status": "complete",
-          "note": "6 enrollments, auto-managed"
-        },
-        {
-          "name": "Authority Sprint",
-          "status": "complete",
-          "note": "Working"
-        },
-        {
-          "name": "Headshot Session Mgmt",
-          "status": "complete",
-          "note": "Working"
-        },
-        {
-          "name": "Email/Nurture System",
-          "status": "complete",
-          "note": "Fixed 4/3, direct signup funnel"
-        },
-        {
-          "name": "Brand Kit Editor",
-          "status": "complete",
-          "note": "Working"
-        }
-      ],
-      "lastActivity": "2026-04-21"
+      "now": "Live with paying clients. The client progress board and stuck alerts went live 12/10; Stacy is starting setup. The content series records 12/16–17.",
+      "description": "Editorial personal branding for high-end brands: images, video, voice, posts and captions, every week.",
+      "lastActivity": "2026-12-10",
+      "link": "https://signaturebranding.app/liveloop"
     },
     {
-      "id": "orchestration-layer",
-      "name": "Orchestration Layer (Automation Engine)",
+      "id": "ai-branding",
+      "name": "AI Branding & Signature Styles",
       "status": "active",
       "health": "healthy",
-      "weight": 3,
-      "description": "Three automation layers connecting the system. Recent: daily-ops-report agent (8 AM launchd), Anthropic cost sync daily 7 AM (returns $0 correctly — Claude Max is flat subscription), Gemini self-instrumented cost tracking queued for build.",
-      "modules": [
-        {
-          "name": "Square Revenue Sync",
-          "status": "complete",
-          "note": "130 payments, $15,443 synced, runs every 15 min"
-        },
-        {
-          "name": "GP Pipeline Engine",
-          "status": "complete",
-          "note": "Runs daily 7 AM, 166 deliverables, 6 clients"
-        },
-        {
-          "name": "Content Pipeline",
-          "status": "complete",
-          "note": "Runs weekly Sun 10 PM, 140 items across 6 clients"
-        }
-      ],
-      "lastActivity": "2026-04-20"
+      "now": "New pricing live since 12/1. The AI Branding email goes to headshot clients in 4 waves, 12/11–12/24.",
+      "description": "Editorial AI image collections in Signature and Platinum styles.",
+      "lastActivity": "2026-12-10",
+      "link": "https://signaturebranding.app/styles"
     },
     {
-      "id": "daily-ops-agent",
-      "name": "Daily Ops Report Agent",
+      "id": "ambassadors",
+      "name": "Signature Ambassadors",
       "status": "active",
       "health": "healthy",
-      "weight": 1,
-      "description": "Edge function + launchd job — daily business health report at 8 AM. Reports to ~/Desktop/signature-ops/. Anthropic cost sync runs 7 AM before it. Transactional email templates audited 2026-04-27 — 6 broken CTA links across 5 templates (content-calendar-ready, agent-assigned, cs-agent-reply, onboarding-completed, client-status-change, cs-escalation-alert) corrected; legacy redirect aliases added for in-flight emails.",
-      "modules": [
-        {
-          "name": "Edge Function",
-          "status": "complete",
-          "note": "16 data points queried"
-        },
-        {
-          "name": "launchd Scheduler",
-          "status": "complete",
-          "note": "Runs daily 8 AM"
-        },
-        {
-          "name": "Report Generation",
-          "status": "complete",
-          "note": "Saves to ~/Desktop/signature-ops/reports/"
-        }
-      ],
-      "lastActivity": "2026-04-27",
-      "issues": []
+      "now": "Announcements running: Latecie 12/11–12/15, Tameji 12/21, Ensali 12/22. Peggy is finishing setup; Yadira's date is your call.",
+      "description": "Clients who share Signature and earn on every referral, with their own page and collection.",
+      "lastActivity": "2026-12-10",
+      "link": ""
     },
     {
-      "id": "rewards-ecosystem",
-      "name": "Signature Rewards & Affiliate Program",
-      "status": "complete",
-      "health": "healthy",
-      "weight": 3,
-      "description": "Client rewards + ambassador program — 7-function ecosystem hub. v1 SHIPPED 2026-04-22. Full frontend + backend verified end-to-end on production Supabase. Launch email scheduled. Remaining post-launch work (Stripe wiring, cross-domain attribution) tracked separately.",
-      "modules": [
-        {
-          "name": "Database Schema (8 migrations)",
-          "status": "complete",
-          "note": "All phases live on stsowpflccehekknumkb (2026-04-21). Verified: reward_tiers (8 rows), ambassador_profiles, marketplace_*, preferred_partners, networking_events, fundraising_*, barter_*."
-        },
-        {
-          "name": "Edge Functions (8 total)",
-          "status": "complete",
-          "note": "Deployed + verified: rewards-record-referral-click, rewards-process-conversion, rewards-submit-action, ambassador-apply, ambassador-approve, ambassador-request-payout, partner-apply, event-checkin, marketplace-create-booking, marketplace-provider-approve."
-        },
-        {
-          "name": "RLS Policies",
-          "status": "complete",
-          "note": "Anon + authenticated read on reference + approved content; scoped writes on user-owned rows. All 7 modules policy-audited."
-        },
-        {
-          "name": "DB Triggers + RPCs",
-          "status": "complete",
-          "note": "credit_donation_reward (fundraising), complete_barter_trade (dual-confirm barter), trigger_update_campaign_totals, handle_new_user (auto referral_code + referral_links on signup)."
-        },
-        {
-          "name": "Client Portal (/app)",
-          "status": "complete",
-          "note": "Dashboard, referrals, ledger, submit-action, marketplace-bookings, my-tickets, my-trades, profile, rewards earning guide. Mobile tab bar."
-        },
-        {
-          "name": "Ambassador Program",
-          "status": "complete",
-          "note": "Apply → admin approve → dashboard → request payout flow verified. Stripe Connect payouts deferred to post-launch (manual admin for now)."
-        },
-        {
-          "name": "Provider Marketplace",
-          "status": "complete",
-          "note": "Public /marketplace, provider detail, booking flow, provider portal, admin management. 12 service categories seeded."
-        },
-        {
-          "name": "Preferred Partners",
-          "status": "complete",
-          "note": "Public directory, 16 categories + 3 tiers seeded, apply flow + admin approve/reject/suspend verified end-to-end."
-        },
-        {
-          "name": "Networking Events",
-          "status": "complete",
-          "note": "Public /events, tiered pricing, ticket purchase (dev-stubbed), QR code on tickets, admin scanner + event-checkin RPC, reward credit on attendance. 2 dev events seeded."
-        },
-        {
-          "name": "Fundraising",
-          "status": "complete",
-          "note": "Org-scoped campaigns, /fundraising browse, donate flow with auto-trigger for raised_cents + reward credit. $20 balance flow verified."
-        },
-        {
-          "name": "Bartering",
-          "status": "complete",
-          "note": "Listings browse, propose → accept → dual-confirm → $5 each via complete_barter_trade RPC. End-to-end verified 2026-04-21."
-        },
-        {
-          "name": "Admin Command Center",
-          "status": "complete",
-          "note": "/admin dashboard (6 stat cards + Recharts line + stacked bar + activity feed), /admin/rewards (tiers editor, manual credit/debit, approvals queue), module-specific admin pages."
-        },
-        {
-          "name": "Global Polish",
-          "status": "complete",
-          "note": "DataTable primitive (sort/paginate/CSV export) used across admin, EmptyState, SEO meta, branded 404, sitemap.xml, ErrorBoundary, mobile tab bar, custom donation input fix."
-        },
-        {
-          "name": "Health Console (/admin/health)",
-          "status": "complete",
-          "note": "Dev-gated. 4 consistency checks with Run + Fix buttons: missing referral_codes, ambassador role mismatches, provider role mismatches, reward_balance ≠ ledger sum (with recompute action)."
-        },
-        {
-          "name": "/ref/:code smart redirect (Option C)",
-          "status": "in-progress",
-          "note": "Spec delivered to Lovable. Customizable destinations via ?to= (headshot default / ai / gp / authority / platinum / event). Cookie on .signaturebranding.app; cross-domain via ?ref= URL param."
-        },
-        {
-          "name": "Cross-domain attribution",
-          "status": "planned",
-          "note": "Squarespace code injection on signatureheadshotevent.com and headshots-branding.com — read ?ref, set local cookie, pass to Square checkout metadata. Each domain has own cookie (apex isolation)."
-        },
-        {
-          "name": "Stripe Payment Wiring",
-          "status": "planned",
-          "note": "Event tickets, partner subscriptions, fundraising donations all currently stubbed to 'confirmed' in dev mode. Replace with real Stripe Checkout + webhooks before first paid transaction."
-        },
-        {
-          "name": "Launch Comms",
-          "status": "in-progress",
-          "note": "Launch email scheduled. Soft launch to top 30 → wide send to remaining 32."
-        },
-        {
-          "name": "Legal + Domain",
-          "status": "planned",
-          "note": "Privacy policy, terms of service, rewards program terms. Decide rewards-app domain (signaturebranding.app recommended)."
-        }
-      ],
-      "lastActivity": "2026-04-22",
-      "issues": []
-    },
-    {
-      "id": "ghl-conversational-ai",
-      "name": "GHL Conversational AI (Booking Bot)",
+      "id": "headshots",
+      "name": "Headshot Events · Kenneth Lamor",
       "status": "active",
       "health": "needs-attention",
-      "weight": 3,
-      "description": "GoHighLevel inbox bot — auto-books headshot sessions from inbound leads",
-      "modules": [
-        {
-          "name": "Inbox Bot",
-          "status": "complete",
-          "note": "Working but underperforming"
-        },
-        {
-          "name": "Script Optimization",
-          "status": "in-progress",
-          "note": "Needs better objection handling"
-        },
-        {
-          "name": "Follow-up Sequences",
-          "status": "in-progress",
-          "note": "Needs improvement"
-        }
-      ],
-      "lastActivity": "2026-04-04",
-      "issues": [
-        {
-          "severity": "warning",
-          "text": "Booking rate below target — scripts need optimization"
-        }
-      ]
+      "now": "Kenneth Lamor headshot posts run through 12/31. January’s events (30 sessions) still need to be mapped out.",
+      "description": "Kenneth Lamor headshots and the events that bring in new clients.",
+      "lastActivity": "2026-12-10",
+      "link": "https://kennethlamor.com"
     },
     {
-      "id": "crm-integration",
-      "name": "GHL CRM Integration",
-      "status": "active",
-      "health": "healthy",
-      "weight": 2,
-      "description": "Two GHL sub-accounts (GP + H&B) with full bidirectional + cross-sync. Auto-tags contacts on purchases/sessions, auto-flags AI Full/Premium buyers as GP prospects. API keys live in Supabase; both edge functions deployed.",
-      "modules": [
-        {
-          "name": "API Key Setup",
-          "status": "complete",
-          "note": "GHL_API_KEY (GP) + GHL_BRANDING_API_KEY (H&B) + webhook secrets all live in Supabase"
-        },
-        {
-          "name": "GP Webhook (inbound)",
-          "status": "complete",
-          "note": "Receives contact/appointment events, syncs to enrollments, logs to gp_webhook_events"
-        },
-        {
-          "name": "H&B Webhook (inbound)",
-          "status": "complete",
-          "note": "Receives headshot bookings, auto-creates Supabase profile + session, invite email"
-        },
-        {
-          "name": "GP Outbound Sync",
-          "status": "complete",
-          "note": "gp-ghl-sync manages enrollment lifecycle tags in GP GHL"
-        },
-        {
-          "name": "H&B Outbound Sync",
-          "status": "complete",
-          "note": "NEW headshot-ghl-sync: tags by purchase tier, session completion, milestone. Cross-syncs qualifying buyers to GP prospect pipeline."
-        },
-        {
-          "name": "Square → H&B wiring",
-          "status": "complete",
-          "note": "square-payment-sync now fires headshot-ghl-sync on AI purchases + headshot sessions"
-        },
-        {
-          "name": "Profile Dedup",
-          "status": "complete",
-          "note": "Both webhooks already dedupe profiles by email (no duplicates across sub-accounts)"
-        },
-        {
-          "name": "Auto GP Prospect Flagging",
-          "status": "complete",
-          "note": "AI Full/Premium buyers auto-upserted to GP with tag gp-prospect-warm"
-        }
-      ],
-      "lastActivity": "2026-04-21",
-      "issues": [
-        {
-          "severity": "info",
-          "text": "Pending Lovable redeploy of headshot-ghl-sync + square-payment-sync to make auto-tag/cross-sync fully live"
-        }
-      ]
-    },
-    {
-      "id": "revenue-optimization",
-      "name": "Revenue & Ad Optimization",
-      "status": "in-progress",
-      "health": "needs-attention",
-      "weight": 3,
-      "description": "Optimize revenue + ad spend, connect Stripe revenue, improve ROI. NEW CONTEXT 2026-04-27: 3-person VA team (Dex/Mae/Eric) confirmed and loyal — capacity ceiling concerns retired. Path to $1.5M+ ARR in 12 months mathematically achievable with team deployment against new LiveLoop + restructured GP product lines.",
-      "modules": [
-        {
-          "name": "Square Integration",
-          "status": "complete",
-          "note": "Synced, 130 payments tracked"
-        },
-        {
-          "name": "Stripe Revenue Flow",
-          "status": "blocked",
-          "note": "$0 in Stripe — no customers yet"
-        },
-        {
-          "name": "Ad Spend Optimization",
-          "status": "in-progress",
-          "note": "$3-5k/mo, known weakness"
-        },
-        {
-          "name": "SEO Strategy",
-          "status": "in-progress",
-          "note": "Known weakness, needs work"
-        }
-      ],
-      "lastActivity": "2026-04-27"
-    },
-    {
-      "id": "ai-branding-image-library",
-      "name": "AI Branding Image Library Expansion",
+      "id": "masterclass",
+      "name": "Personal Brand Masterclass",
       "status": "in-progress",
       "health": "building",
-      "weight": 2,
-      "description": "Expand AI image generation styles, templates, and library — safely scale output quality and variety",
-      "modules": [
-        {
-          "name": "Current Style Audit",
-          "status": "in-progress",
-          "note": "Review existing 3 styles"
-        },
-        {
-          "name": "New Style Development",
-          "status": "planned",
-          "note": "Add diverse professional styles"
-        },
-        {
-          "name": "Template Library Growth",
-          "status": "planned",
-          "note": "Industry-specific templates"
-        },
-        {
-          "name": "Quality Safeguards",
-          "status": "planned",
-          "note": "Consistency checks, brand alignment"
-        },
-        {
-          "name": "Batch Generation Pipeline",
-          "status": "planned",
-          "note": "Scale output safely"
-        }
-      ],
-      "lastActivity": "2026-04-15"
-    },
-    {
-      "id": "seo-strategy",
-      "name": "SEO Strategy & Implementation",
-      "status": "active",
-      "health": "healthy",
-      "weight": 3,
-      "description": "Organic search strategy for signatureheadshotevent.com + signaturebranding.app — reduce dependency on paid ads",
-      "modules": [
-        {
-          "name": "Keyword Research",
-          "status": "complete",
-          "note": "Done for beauty — hairstylist/salon/esthetician/nail tech clusters"
-        },
-        {
-          "name": "On-Page SEO",
-          "status": "complete",
-          "note": "Meta tags, OG, Twitter Card, keywords, canonicals upgraded sitewide"
-        },
-        {
-          "name": "Technical SEO",
-          "status": "complete",
-          "note": "Preconnect hints, noscript fallback, theme color, robots.txt hardened"
-        },
-        {
-          "name": "Schema Markup",
-          "status": "complete",
-          "note": "Service, LocalBusiness, VideoObject, FAQPage, Breadcrumbs, AggregateRating"
-        },
-        {
-          "name": "PPC Landing Pages",
-          "status": "complete",
-          "note": "4 beauty sub-variants: salon-owners, hairstylists, estheticians, nail-techs"
-        },
-        {
-          "name": "Sitemap Rebuild",
-          "status": "complete",
-          "note": "21 industries + image/video extensions + beauty priority 1.0"
-        },
-        {
-          "name": "Location Pages",
-          "status": "complete",
-          "note": "8 locations (Winter Haven, Atlanta, Tampa, Orlando, etc.)"
-        },
-        {
-          "name": "Content Strategy",
-          "status": "complete",
-          "note": "Blog infrastructure + 8 cornerstone articles live covering all industry and local clusters"
-        },
-        {
-          "name": "Local SEO / GMB Kit",
-          "status": "complete",
-          "note": "Full content kit for 8 markets in seo-kit/gmb-content-kit.md — ready to paste into GMB"
-        },
-        {
-          "name": "Backlink Strategy Kit",
-          "status": "complete",
-          "note": "Directory list + 4 outreach templates + PR pitches in seo-kit/backlink-strategy.md"
-        },
-        {
-          "name": "Location × Industry Combo Pages",
-          "status": "complete",
-          "note": "200 ultra-long-tail SEO pages live (8 cities × 25 industries) — /headshots/:city/:industry. Combined Service+LocalBusiness+FAQPage+BreadcrumbList schemas. Each targets queries like 'real estate headshots Atlanta', 'wedding planner Lake Wales'. Doubled SEO surface area to 231 indexable pages."
-        },
-        {
-          "name": "Open Graph Images Sitewide",
-          "status": "complete",
-          "note": "/og-default.jpg fallback + per-page custom OG. SEOHead component auto-resolves with relative→absolute URL conversion. All 231 pages now have proper social preview cards (FB/LinkedIn/Twitter/iMessage/Slack)."
-        },
-        {
-          "name": "Sitemap Submission (GSC + Bing)",
-          "status": "complete",
-          "note": "Submitted to Google Search Console (Domain property, DNS verified) — 252 URLs discovered. Submitted to Bing Webmaster Tools — Lake Wales URL manually indexed, sitemap processing. Top 10 priority URLs manually indexed in GSC for 24-48 hr indexing."
-        },
-        {
-          "name": "Squarespace SEO (headshots-branding.com)",
-          "status": "complete",
-          "note": "Full execution 2026-05-06. Homepage SEO + 7 existing pages SEO + Global Settings + 3 new location pages (Lake Wales, Winter Haven, Lakeland) + Locations dropdown navigation + bidirectional cross-linking + signaturebranding.app cross-domain links. Past-due payment also resolved during walkthrough."
-        },
-        {
-          "name": "Lake Wales Google Business Profile",
-          "status": "complete",
-          "note": "Full optimization 2026-05-06. Booking links (signatureheadshotevent.com preferred + headshots-branding.com), 6 priced services pending review ($75-$1,500 range + $297 sprint), service area expanded to 19+ markets covering Polk County + Tampa + Orlando, first Google Update posted with image + Book CTA. Profile already had 5.0★ with 455 reviews and 30+ photos."
-        }
-      ],
-      "lastActivity": "2026-05-06"
-    },
-    {
-      "id": "campaign-system",
-      "name": "Autonomous Sales & Marketing Campaign System",
-      "status": "active",
-      "health": "healthy",
-      "weight": 3,
-      "description": "Full autonomous campaign engine — 3 engines (acquisition, ascension, retention), 8 product campaigns, 7 niche playbooks, automated email sequences",
-      "modules": [
-        {
-          "name": "Campaign Engine (Edge Function)",
-          "status": "complete",
-          "note": "Live — evaluates segments, auto-enrolls, sends sequences, detects conversions"
-        },
-        {
-          "name": "Database Tables (5)",
-          "status": "complete",
-          "note": "campaign_sequences, enrollments, events, segments, niche_tags"
-        },
-        {
-          "name": "Email Sequences (32 emails)",
-          "status": "complete",
-          "note": "8 campaigns seeded: headshot, AI starter/full, sprint, GP, rewards, re-engagement, funnels"
-        },
-        {
-          "name": "Auto-Enrollment Segments (5)",
-          "status": "complete",
-          "note": "headshot-no-ai, ai-starter-no-full, ai-buyer-no-sprint, sprint-no-gp, inactive-90-days"
-        },
-        {
-          "name": "Ad Copy Library (50+ variants)",
-          "status": "complete",
-          "note": "FB/IG, Google, LinkedIn — 7 niches, 4 files"
-        },
-        {
-          "name": "30-Day Social Calendar",
-          "status": "complete",
-          "note": "Daily Instagram + 3x/week LinkedIn, full captions + hashtags"
-        },
-        {
-          "name": "Niche Playbooks (7)",
-          "status": "complete",
-          "note": "Real estate, coaches, attorneys, healthcare, corporate, authors, insurance"
-        },
-        {
-          "name": "Daily Campaign Agent",
-          "status": "complete",
-          "note": "Scheduled 9:03 AM daily — runs campaign engine"
-        },
-        {
-          "name": "Weekly Content Agent",
-          "status": "complete",
-          "note": "Scheduled Sunday 8 PM — generates social + ad copy"
-        },
-        {
-          "name": "Weekly Optimizer Agent",
-          "status": "complete",
-          "note": "Scheduled Monday 7:07 AM — analyzes performance"
-        },
-        {
-          "name": "First Enrollments",
-          "status": "complete",
-          "note": "48 clients enrolled in reactivation-winback campaign"
-        },
-        {
-          "name": "GHL SMS Integration",
-          "status": "planned",
-          "note": "Connect campaign engine to GHL for SMS delivery"
-        },
-        {
-          "name": "Campaign Dashboard UI",
-          "status": "planned",
-          "note": "Admin panel component for campaign metrics"
-        },
-        {
-          "name": "A/B Testing Framework",
-          "status": "planned",
-          "note": "Subject line and ad copy testing"
-        }
-      ],
-      "lastActivity": "2026-04-12"
-    },
-    {
-      "id": "client-phyllis-inman",
-      "name": "Client · Phyllis Inman (Growth Partner) — Purposefully Eating",
-      "status": "active",
-      "health": "healthy",
-      "weight": 3,
-      "description": "Full brand + product ecosystem buildout for GP client Phyllis Inman. Wellness coaching brand — 'Purposefully Eating' (consumer-facing) under Inman Institute LLC. Positioning: mindset-first, non-restrictive, family-centered mindful eating for women 30–50. Brand palette revised from photography (cream/sage/terracotta/walnut, gold accent only). Live at signaturebrandmarketing.github.io/signature-project-tracker/clients/phyllis/",
-      "modules": [
-        {
-          "name": "Strategy & Product Ladder",
-          "status": "complete",
-          "note": "Product ladder (7 tiers), 90-day launch plan, 1-year growth roadmap. At 1k subs, projected ~$14,450 / 6mo; at 2k subs w/ trilogy, ~$6k/mo passive backend revenue."
-        },
-        {
-          "name": "Brand Kit (Supabase)",
-          "status": "complete",
-          "note": "Updated primary_color #E8DCC8 cream (was gold), secondary_colors populated w/ sage/terracotta/walnut/charcoal/gold. Plan bumped to pro + creative addon. signup_source: growth_partner_fulfillment."
-        },
-        {
-          "name": "Brand Identity System",
-          "status": "complete",
-          "note": "Logomark (plate + sprig), primary wordmark, horizontal lockup, Inman Institute parent mark, P monogram. 7 SVG files w/ usage guide, clear-space rules, Do/Don'ts. Live at /identity.html"
-        },
-        {
-          "name": "Lead Magnet · The Peaceful Plate",
-          "status": "complete",
-          "note": "14-page designed ebook + PDF. Real photography integrated, 10 custom SVG illustrations. Print-ready w/ Download PDF + Print buttons. Live."
-        },
-        {
-          "name": "Ebook 01 · The Mindful Family Kitchen ($37)",
-          "status": "complete",
-          "note": "42-page paid ebook · 15 chapters across 5 parts (framework, system, scripts, 30 meals w/ 5 hero recipes, whole-food/organic swaps + Dirty Dozen guide). Gumroad listing + launch email ready."
-        },
-        {
-          "name": "Ebook 02 · Eating Through Emotions ($37)",
-          "status": "complete",
-          "note": "29-page paid ebook · 18 chapters · 5-tool kit, H.A.L.T.O.B.S. framework, 20 non-food alternatives, clinical escalation guide. Gumroad listing ready."
-        },
-        {
-          "name": "Ebook 03 · Raising Intuitive Eaters ($37)",
-          "status": "complete",
-          "note": "34-page paid ebook · 18 chapters · Ages 3–16 playbooks, 20+ scripts, 30-day non-coercive picky eating reset. Trilogy bundle spec ($79, saves $32)."
-        },
-        {
-          "name": "Flagship Sales Page",
-          "status": "complete",
-          "note": "12-section conversion-optimized designed HTML for $297 course. Real photography, logomark integrated, 2-tier pricing ($197 Core / $397 Family), accordion FAQ, 30-day guarantee. Deploy-ready for Kajabi or Squarespace."
-        },
-        {
-          "name": "Course Content · Modules 1–2",
-          "status": "complete",
-          "note": "9 of 27 lesson scripts written (Module 1: 5 lessons on foundation; Module 2: 4 lessons on the 3 shifts). Each script ready-to-film with recording guidance, workbook references, and pull quotes. Build tracker live at /course-content/"
-        },
-        {
-          "name": "Course Content · Modules 3–6",
-          "status": "planned",
-          "note": "18 remaining lesson scripts: Module 3 Body's Wisdom (4), Module 4 Family Table (5), Module 5 Mindful Kitchen (5), Module 6 Purposeful Plate Plan (5). ~20k words total."
-        },
-        {
-          "name": "The Peaceful Plate Workbook",
-          "status": "planned",
-          "note": "80-page designed PDF · every exercise, reflection, assessment from the course. Next in queue after Module 3–6 scripts."
-        },
-        {
-          "name": "Bonus · Meditation Library",
-          "status": "planned",
-          "note": "8 guided audio scripts (10–15 min each) for Phyllis to record. $47 value bonus inside course."
-        },
-        {
-          "name": "Bonus · Emergency Scripts PDF",
-          "status": "planned",
-          "note": "~15-page designed PDF · wallet-card-ready scripts for family/relative/coworker food moments. $17 value bonus."
-        },
-        {
-          "name": "Content Topic Library",
-          "status": "complete",
-          "note": "900+ topic bullets across 27 flagship lessons, 7-Day Reset, sales VSL, 24 Reels, 12 Q&A themes, 48 weekly emails, 30 IG captions, student story prompts, 24 blog posts. Live at /topics.html"
-        },
-        {
-          "name": "Social Content Library (written)",
-          "status": "complete",
-          "note": "30 IG captions (month 1) + 24 Reel scripts + 48 weekly email topics + 30 more IG captions (month 2). All written in Phyllis's voice, tied to the 5 brand pillars."
-        },
-        {
-          "name": "POD Product Catalog",
-          "status": "complete",
-          "note": "12-SKU spec (journal, planner, conversation cards, tees, sweatshirts, mugs, tote, tea towels, digital printables). Margin math + Printful integration plan included."
-        },
-        {
-          "name": "Client Dashboard",
-          "status": "complete",
-          "note": "Interactive dashboard w/ revenue calculator, product stack, content contributions (checklist + recommendations + topic bullets), 90-day roadmap. LocalStorage progress persistence. Live at /clients/phyllis/"
-        },
-        {
-          "name": "Photography",
-          "status": "pending",
-          "note": "2 brand portraits in use (banner + garden). Recommended quarterly photographer sessions for lifestyle + product shots. Budget $400–800 per 3-hour session."
-        },
-        {
-          "name": "30 Instagram Graphics",
-          "status": "planned",
-          "note": "Designed post templates (HTML) for all 30 month-1 captions. Last visual design deliverable."
-        }
-      ],
-      "lastActivity": "2026-04-22",
-      "issues": []
-    },
-    {
-      "id": "future-state",
-      "name": "Future State (Design Phase)",
-      "status": "planned",
-      "health": "planned",
-      "weight": 0,
-      "description": "Client Vault, Video Generation, Multi-Agent System",
-      "modules": [
-        {
-          "name": "Client Vault",
-          "status": "planned",
-          "note": "Design phase"
-        },
-        {
-          "name": "AI Video Generation",
-          "status": "planned",
-          "note": "Talking avatars, voice cloning"
-        },
-        {
-          "name": "Automation Dashboards",
-          "status": "planned",
-          "note": "Design phase"
-        },
-        {
-          "name": "Multi-Agent System",
-          "status": "planned",
-          "note": "Brand Strategist, Content Gen, Funnel Builder, CRM, SEO, Analytics"
-        }
-      ],
-      "lastActivity": "2026-04-05"
-    },
-    {
-      "id": "gp-content-engine",
-      "name": "Growth Partner Content Engine",
-      "status": "active",
-      "health": "healthy",
-      "weight": 3,
-      "description": "Autonomous content generation + publishing engine for GP clients. Phases 1-7 complete. Phase 5 (GHL publishing pipeline) shipped 2026-04-27 with direct GHL API, per-enrollment PIT, HMAC webhook verification, 3-attempt exponential backoff to DLQ, and real engagement sync.",
-      "modules": [
-        {
-          "name": "Schema & Auto-Generation (Phase 1)",
-          "status": "complete"
-        },
-        {
-          "name": "gp-auto-content edge function (Phase 2)",
-          "status": "complete"
-        },
-        {
-          "name": "Client Review UX (Phase 3)",
-          "status": "complete"
-        },
-        {
-          "name": "Notifications: in-app + 9am ET digest (Phase 4)",
-          "status": "complete"
-        },
-        {
-          "name": "GHL Publishing Pipeline (Phase 5)",
-          "status": "complete",
-          "note": "gp-publish-content (direct GHL API, per-enrollment PIT, GHL Media Library upload, 3-attempt backoff to DLQ); gp-publish-webhook (HMAC-SHA256 verified); gp-publish-retry-worker (pgmq drainer, needs minute-cron); gp_publish_dlq table with admin-only RLS."
-        },
-        {
-          "name": "Performance Feedback Loop (Phase 6)",
-          "status": "complete",
-          "note": "gp-sync-engagement now pulls real GHL post metrics. Top-performers prompt injection gated behind GP_USE_TOP_PERFORMERS env flag (still off). Flip to true after 2 weeks of real data."
-        },
-        {
-          "name": "Admin Health & Alerting (Phase 7)",
-          "status": "complete"
-        },
-        {
-          "name": "Schema lockdown",
-          "status": "complete",
-          "note": "external_post_refs JSONB, media_refs JSONB, status enum CHECK constraint (8 values). All verified live 2026-04-27."
-        },
-        {
-          "name": "Multi-tenant security audit",
-          "status": "complete",
-          "note": "gp-client-content-action verified Pattern B ownership check (lines 67-83). No IDOR vulnerability."
-        }
-      ],
-      "lastActivity": "2026-04-27",
-      "issues": []
-    },
-    {
-      "id": "signature-clothing-line",
-      "name": "Signature Clothing Line",
-      "status": "active",
-      "health": "published-mockup-upgrade-pending",
-      "weight": 3,
-      "description": "\"Make your own Signature\" mix & match apparel line. Lovable storefront with live-preview color Builder (2 design slots + garment color), curated collections (Black & Red flagship), Stripe checkout scaffold, auto print-file generation (3000px DTF-grade PNG) + printer email pipeline. Fulfillment: Winter Haven DTF printer. Launched build 2026-07-07; runs in scaffold mode pending Stripe/Resend/owner keys.",
-      "modules": [
-        {
-          "name": "Layer masters extracted from original art",
-          "status": "complete"
-        },
-        {
-          "name": "Phase 1: Landing + Signature Builder + collections + cart",
-          "status": "complete"
-        },
-        {
-          "name": "Phase 2: Orders DB, print-file compositor, emails, /admin",
-          "status": "complete"
-        },
-        {
-          "name": "Go-live keys (OWNER_EMAIL, Stripe, Resend) + printer email",
-          "status": "pending"
-        },
-        {
-          "name": "Publish + domain + cross-link with signaturebranding.app",
-          "status": "pending"
-        },
-        {
-          "name": "Launch drop marketing",
-          "status": "pending"
-        },
-        {
-          "name": "AI Builder + Live Preview + 3D (2026-07-11)",
-          "status": "live",
-          "note": "'Design with AI' conversational builder + rotating reveal + sticky preview + tee 3D. PUBLISHED at signature-build-your-own.lovable.app. Realistic garment-mockup POC proven (Voice/Visual upgrade). Backlog: clean cutout (image credits), mobile UX, landing clarity."
-        }
-      ],
-      "lastActivity": "2026-07-11",
-      "nextSteps": [
-        "Launch campaign prep (Oct-Nov pre-holiday drop)",
-        "Optional: one live $34.99 order + refund to prove paid-order webhook end-to-end",
-        "Phase 2: AI virtual try-on"
-      ]
-    },
-    {
-      "id": "signature-branding-academy",
-      "name": "Signature Branding Academy + Signature DNA",
-      "status": "active",
-      "health": "healthy",
-      "weight": 4,
-      "description": "Organic launch of the Academy (DIY education rung) via Ken's face-led personal brand. Public /academy landing page LIVE on signaturebranding.app (2026-07-09): founder story, 6-module curriculum preview, Enroll Free -> free account (access-code paywall removed). Method named Signature DNA(TM) ('Digital DNA' rejected — live trademark in branding services). Free Signature DNA Kit PUBLISHED: github.com/Signaturebrandmarketing/signature-dna (12 files — AI interview script + 8 brand-context templates, CC BY-NC-SA). Academy page links the kit. Strategy: Jared Rhodenizer model adapted; monetize via existing ladder ($37 app -> LiveLoop -> Agent OS), no new membership.",
-      "modules": [
-        {
-          "name": "Strategy locked (gating, monetization, Skool parked)",
-          "status": "complete"
-        },
-        {
-          "name": "Public /academy landing page + free-account access (deployed + verified)",
-          "status": "complete"
-        },
-        {
-          "name": "Free Signature Brand Kit drafted (12 files)",
-          "status": "complete"
-        },
-        {
-          "name": "Method named: Signature DNA(TM) (trademark-checked vs 'Digital DNA')",
-          "status": "complete"
-        },
-        {
-          "name": "Academy landing updated + redeployed with kit link",
-          "status": "complete"
-        },
-        {
-          "name": "Signature DNA Kit published to public GitHub repo",
-          "status": "complete"
-        },
-        {
-          "name": "Long-form anchor article/video (founder story -> kit)",
-          "status": "pending"
-        },
-        {
-          "name": "First-person content shipping weekly via LiveLoop + IG strategist account",
-          "status": "pending"
-        },
-        {
-          "name": "GHL newsletter + DIY/DFY branching sequence",
-          "status": "pending"
-        },
-        {
-          "name": "Academy lesson content — Module 1 (Brand Foundation) drafted, review pending; Modules 2-6 pending",
-          "status": "pending"
-        },
-        {
-          "name": "Anchor article + 5-post derivative pack drafted, review pending",
-          "status": "complete"
-        },
-        {
-          "name": "Signature Voice DNA (product idea, 2026-07-11)",
-          "status": "idea-prototyped",
-          "note": "Capture the SUBSTANCE of a voice (words/tone/rhythm/pauses) across ANY medium so AI produces authentically — the layer ElevenLabs (sound) doesn't do. Already prototyped on Ken. Intake = app voice recorder → Scribe → voice profile → brand kit. Targets speakers/authors/coaches/pastors."
-        }
-      ],
-      "lastActivity": "2026-07-11"
-    },
-    {
-      "id": "the-vision-site",
-      "name": "The Vision — 8 Streams (Kenneth Bridgett)",
-      "status": "complete",
-      "health": "live",
-      "weight": 1,
-      "description": "Cinematic interactive site visualizing Ken's 8-stream master plan flowing from God — hero, the Why, interactive 'Living Map' (tap each stream), toiletry-bag metaphor, Deut 8:18 + Eph 3:20, the hand-drawn chart, and a daily-affirmation close. Ken's daily motivation pull-up.",
-      "url": "https://signaturebrandmarketing.github.io/the-vision/",
-      "lastActivity": "2026-07-10"
-    },
-    {
-      "id": "personal-brand-content-agent",
-      "name": "Kenneth Lamor Bridgett — Personal Brand Content Agent + Voice",
-      "status": "active",
-      "health": "voice-dialed-activation-pending",
-      "weight": 2,
-      "description": "Ken's own content engine (built one for every client, now himself). Agent def + ~18 prompt plays + one-liner bank. His authentic voice captured across 3 layers (color / methodical-teacher rhythm / pause-shape) from Faith transcripts + his rewrites. Chief-gift = SPEAKER. 32-piece quote-card content library + captions produced. Ties to 'Signature Voice DNA' product idea. Activate: paste into a claude.ai Project + upload PRODUCT_MEMORY.md.",
-      "lastActivity": "2026-07-11"
-    },
-    {
-      "id": "good-hands-hauling",
-      "name": "Good Hands Hauling (new venture — Winter Haven)",
-      "status": "active",
-      "health": "brand-locked-launch-pending",
-      "weight": 2,
-      "description": "NEW company launched 2026-08-09: junk removal, debris hauling & construction cleanup in Winter Haven/Polk County (moving deliberately excluded). Customer service as the core differentiator. Service Shield logo chosen (3 options built). Full launch package at ~/Desktop/good-hands-hauling/: brand board + logo system (SVG/PNG), Commercial/Residential services menu + graphic, 30-day low-cost campaign (~$550-800), REO/bank contract playbook + capability statement PDF, landfill & pricing research w/ GHH price card ($99 single item → $549 full load; REO $40-50/cyd direct). goodhandshauling.com + winterhavenjunkremoval.com verified available.",
-      "modules": [
-        {
-          "name": "Brand identity (Service Shield)",
-          "status": "complete",
-          "note": "Logo chosen by Ken 8/9; navy/orange system; board v2.0 rendered"
-        },
-        {
-          "name": "Services menu (Commercial/Residential)",
-          "status": "complete",
-          "note": "services-menu.md + branded services board graphic"
-        },
-        {
-          "name": "Marketing campaign",
-          "status": "complete",
-          "note": "30-day plan, reviews-first strategy, copy bank, GHL automations spec"
-        },
-        {
-          "name": "B2B/REO contract playbook",
-          "status": "complete",
-          "note": "10 nationals + local direct lanes + construction debris; capability-statement.pdf"
-        },
-        {
-          "name": "Pricing & disposal research",
-          "status": "complete",
-          "note": "North Central Landfill $46/ton (+5%/yr Oct), industry pricing, GHH price card v1"
-        },
-        {
-          "name": "Company formation",
-          "status": "pending",
-          "note": "LLC/EIN/insurance/domain/phone — Ken's day-one checklist in README"
-        },
-        {
-          "name": "Website build",
-          "status": "pending",
-          "note": "services grid modeled on 352haulingcrew.com reference"
-        }
-      ],
-      "lastActivity": "2026-08-09"
-    },
-    {
-      "id": "signature-funnels",
-      "name": "Signature Funnels (signaturebrandmarketing.com/funnels)",
-      "status": "active",
-      "health": "healthy",
-      "weight": 5,
-      "description": "The rung between the $75 headshot and Growth Partner. Capture / Convert / Nurture, from $129/mo + setup, installed in a week. Margin verified at all three tiers (44-60% worst case incl. support time). Ambassador rate card fits: 25% setup / 15% monthly.",
-      "modules": [
-        {
-          "name": "Landing page + hero video (46s)",
-          "status": "complete"
-        },
-        {
-          "name": "Three plans, no overage table",
-          "status": "complete"
-        },
-        {
-          "name": "Ad set — 4:5, 1:1, 9:16",
-          "status": "complete"
-        },
-        {
-          "name": "Assessment routing points here",
-          "status": "complete"
-        },
-        {
-          "name": "\"Sliver of attention\" email campaign (3 emails)",
-          "status": "complete",
-          "note": "Written 9/23. Hold the send until week of Oct 6 — the Square list took sends 9/18 and 9/22."
-        },
-        {
-          "name": "First paying install",
-          "status": "pending"
-        }
-      ],
-      "lastActivity": "2026-09-23"
+      "now": "Thu 1/14 at 12 PM ET. Invites are scheduled for 1/5–1/7; wording review 12/30; ads are your call.",
+      "description": "“Your Signature Can’t Be Copied”: a complimentary live Zoom that leads to the Brand Assessment.",
+      "lastActivity": "2026-12-10",
+      "link": "https://kennethlamor.com/masterclass/"
     },
     {
       "id": "growth-partner",
-      "name": "Growth Partner (signaturebrandmarketing.com/growth-partner)",
+      "name": "Growth Partner · Award Care",
       "status": "active",
-      "health": "healthy",
-      "weight": 4,
-      "description": "The full-spectrum offer. By application, no price on the page. Phase 1 is the person — positioning before anything gets designed. $4,500 + $1,500/mo, floor $3,000 + $1,200.",
-      "modules": [
-        {
-          "name": "Landing page — live 9/22",
-          "status": "complete"
-        },
-        {
-          "name": "49s hero video + 9:16 social cut",
-          "status": "complete"
-        },
-        {
-          "name": "\"Is the phone ringing?\" separation from Funnels",
-          "status": "complete",
-          "note": "One question sorts a prospect. Mirrored on the Funnels page FAQ and the Products dropdown."
-        },
-        {
-          "name": "First application",
-          "status": "pending"
-        }
-      ],
-      "lastActivity": "2026-09-23"
+      "health": "needs-attention",
+      "now": "15 Hard Hat Tour reels delivered 12/8; return shoots 12/15 and 12/22. The pilot agreement waits on Sunbiz.",
+      "description": "Done-for-you marketing for senior care communities. The next prospect list is ready.",
+      "lastActivity": "2026-12-08",
+      "link": ""
     },
     {
-      "id": "assessment-engine",
-      "name": "AI Readiness Assessment — the one door",
-      "status": "active",
-      "health": "healthy",
-      "weight": 5,
-      "description": "Everything routes here. 12 questions (10 scored + 2 routing), score out of 100, three gaps, and a product recommendation that sorts the taker into Funnels / Growth Partner / Branding System / Agent OS on its own. Live and producing real leads.",
-      "modules": [
-        {
-          "name": "v1.0 — 10 questions, wired to GHL, proven end to end",
-          "status": "complete"
-        },
-        {
-          "name": "v1.1 — 12 questions, routing rewritten around \"is the phone ringing?\"",
-          "status": "complete",
-          "note": "Shipped 9/22. Score stays out of 100 on the same 10 pillar questions so existing takers stay comparable. 6 routing cases verified headlessly + a full click-through."
-        },
-        {
-          "name": "GHL custom fields for ar_volume / ar_blocker / ar_recommended",
-          "status": "pending",
-          "note": "Payload already sends them; readable copy rides along in ar_answers until the fields exist. Blocked on the GHL card."
-        },
-        {
-          "name": "SMS reply gated on consent",
-          "status": "pending",
-          "note": "BLOCKED — the Signature location has no phone number. Needs card → LC number → A2P (1-2 wks)."
-        }
-      ],
-      "lastActivity": "2026-09-23"
+      "id": "agent-os",
+      "name": "Signature Agent OS",
+      "status": "in-progress",
+      "health": "building",
+      "now": "Outbound email to agencies and IMOs is running, and replies alert you. Next: call Elaine on 1/4.",
+      "description": "An AI front desk and sales system for insurance agencies and small businesses.",
+      "lastActivity": "2026-11-20",
+      "link": ""
     },
     {
-      "id": "content-engine-9-surfaces",
-      "name": "Content Engine — 9 connected accounts",
+      "id": "certified",
+      "name": "Certified Photographers",
       "status": "active",
-      "health": "healthy",
-      "weight": 5,
-      "description": "Zero to a running content machine in four days. Nine accounts connected in GHL Social Planner with ~120 posts scheduled into November, each surface written natively rather than cross-posted. Runs without Ken.",
-      "modules": [
-        {
-          "name": "4 launch surfaces — 40 posts",
-          "status": "complete"
-        },
-        {
-          "name": "GBP x2 + YouTube — 10 posts",
-          "status": "complete"
-        },
-        {
-          "name": "Instagram (renamed from What If Multimedia) — 13 posts",
-          "status": "complete",
-          "note": "Links are dead on IG, so every CTA is \"link in bio\"; bio points at the assessment. Rename post leads Sept 25 with Ken on camera."
-        },
-        {
-          "name": "LinkedIn — photography page — 12 posts",
-          "status": "complete",
-          "note": "Page was connected and receiving nothing. Headshots + behind-the-scenes, Wed/Fri."
-        },
-        {
-          "name": "Token-expiry monitor",
-          "status": "complete",
-          "note": "Daily 9:19am. Meta tokens die on a 59-day clock and LinkedIn on 37, silently — that is what killed LiveLoop in August. Watches post OUTCOMES, not token age."
-        },
-        {
-          "name": "Pick 8 client reels for the October Tuesday slot",
-          "status": "pending"
-        }
-      ],
-      "lastActivity": "2026-09-23"
+      "health": "building",
+      "now": "Live since 11/1: photographers apply, then you approve. Waiting on Keldrick’s application.",
+      "description": "Photographers who shoot Signature headshots in their market, including LiveLoop members’ included sessions.",
+      "lastActivity": "2026-11-30",
+      "link": "https://signaturebrandmarketing.com/certified/"
     },
     {
-      "id": "kinetic-vo-ads",
-      "name": "Kinetic VO ad system",
+      "id": "funnels",
+      "name": "Signature Funnels",
       "status": "active",
       "health": "healthy",
-      "weight": 4,
-      "description": "Voiceover-driven kinetic-text ads for cold traffic — the volume layer that runs alongside Ken on camera (the trust layer). Toolkit at ~/Desktop/kinetic/: one card per line, *word* marks the emphasis, alignment auto-times every card. ~10 minutes per video.",
-      "modules": [
-        {
-          "name": "Generic AI doesn't work for life insurance (72s)",
-          "status": "complete"
-        },
-        {
-          "name": "Is the phone ringing? (66s)",
-          "status": "complete"
-        },
-        {
-          "name": "What a missed call costs (59s)",
-          "status": "complete"
-        },
-        {
-          "name": "Could you leave for two weeks? (51s)",
-          "status": "complete"
-        },
-        {
-          "name": "It's not a marketing problem (50s)",
-          "status": "complete"
-        },
-        {
-          "name": "You already send us people (58s)",
-          "status": "complete"
-        },
-        {
-          "name": "A sliver of attention",
-          "status": "in-progress",
-          "note": "Ken's 9/23 angle: content buys you two seconds — what you built to catch it is the whole game. Script written, not yet produced."
-        }
-      ],
-      "lastActivity": "2026-09-23"
+      "now": "Three plans live in the app since 10/28. No open work.",
+      "description": "Websites, booking and follow-up for small businesses.",
+      "lastActivity": "2026-10-28",
+      "link": "https://signaturebrandmarketing.com/funnels/"
     },
     {
-      "id": "ken-on-camera",
-      "name": "Ken on camera — the trust layer",
+      "id": "wic",
+      "name": "Wisdom Is Currency",
       "status": "active",
       "health": "healthy",
-      "weight": 4,
-      "description": "Ken, 9/23: \"organically I'm being pulled from behind the vision to in front of the camera to sell it.\" Measurable — both videos he recorded off briefs beat the briefs. Systems earn consideration; a person earns trust.",
-      "modules": [
-        {
-          "name": "Elevator pitch, general + life-insurance versions",
-          "status": "complete"
-        },
-        {
-          "name": "Rename announcement (80s) — leads Instagram Sept 25",
-          "status": "complete"
-        },
-        {
-          "name": "\"Say what you do in one sentence\" tip (72s)",
-          "status": "complete",
-          "note": "Ken rebuilt the brief into a usable tip with an AI-attention angle. Better than what was asked for."
-        },
-        {
-          "name": "Agent OS — \"generic AI doesn't work\" 90s + 30s cut",
-          "status": "pending",
-          "note": "Scripted, on the Thursday 9/24 8am list. The 30s is an EDIT of the 90s take — one recording, two videos."
-        },
-        {
-          "name": "Behind-the-scenes library catalogued",
-          "status": "complete",
-          "note": "81 files, 7.7GB, 42 already portrait. Three cut and wired into the LinkedIn posts."
-        }
-      ],
-      "lastActivity": "2026-09-23"
+      "now": "The cohort, the government contracting series and the WIC LiveLoop are running. Book pre-orders send their own thank-you.",
+      "description": "Ken’s cohort, community and book.",
+      "lastActivity": "2026-12-08",
+      "link": "https://wisdomiscurrency.com"
     },
     {
-      "id": "email-consolidation",
-      "name": "Email consolidation → Google Workspace",
+      "id": "app",
+      "name": "Signature Branding App",
       "status": "active",
-      "health": "at-risk",
-      "weight": 3,
-      "description": "Four domains on three mail vendors. Kenneth Lamor and What If Multimedia are on Microsoft 365 (resold via GoDaddy), not GoDaddy mail — so cancelling deletes the mailbox. Domain aliases make every old address land in one inbox at no extra cost.",
-      "modules": [
-        {
-          "name": "DNS audit — all 9 domains mapped",
-          "status": "complete"
-        },
-        {
-          "name": "signatureagentos.com alias (step zero, no mail to lose)",
-          "status": "pending"
-        },
-        {
-          "name": "whatifmultimedia.com",
-          "status": "pending"
-        },
-        {
-          "name": "headshotevent + printshop",
-          "status": "pending"
-        },
-        {
-          "name": "klsignaturephotography.com — LAST, 60 references, years of history",
-          "status": "pending"
-        },
-        {
-          "name": "DMARC on every consolidated domain",
-          "status": "pending",
-          "note": "RISK: klsignaturephotography.com and whatifmultimedia.com have NO DMARC at all today. That address is on everything Ken sends."
-        }
-      ],
-      "lastActivity": "2026-09-23"
+      "health": "healthy",
+      "now": "This week: Creative Studio retired, a checkout failure alert, texting consent on every form, and likeness agreement 2.1.",
+      "description": "signaturebranding.app: checkout, galleries, LiveLoop and the ambassador system.",
+      "lastActivity": "2026-12-10",
+      "link": "https://signaturebranding.app"
+    },
+    {
+      "id": "company",
+      "name": "Company & Compliance",
+      "status": "active",
+      "health": "blocked",
+      "now": "The Sunbiz reinstatement is blocking the Award Care agreement, client avatar videos, story-video sign-ups and the new texting number.",
+      "description": "Business registration, legal agreements and texting approval.",
+      "lastActivity": "2026-12-10",
+      "link": ""
+    },
+    {
+      "id": "community-nights",
+      "name": "Community Nights",
+      "status": "active",
+      "health": "needs-attention",
+      "now": "Waiting on LaShay’s signature and W-9 before the first event.",
+      "description": "Complimentary apartment-community events run with ambassadors.",
+      "lastActivity": "2026-11-13",
+      "link": ""
     }
   ],
   "timeline": [
+    {
+      "date": "2026-12-10",
+      "project": "Project Tracker",
+      "entry": "Redesigned in Signature’s black-and-gold editorial look, with the To-Do List up top. Projects now reflect the business as of 12/10 (13 current; the spring–September list is archived offline)."
+    },
     {
       "date": "2026-12-10",
       "project": "Project Tracker",
