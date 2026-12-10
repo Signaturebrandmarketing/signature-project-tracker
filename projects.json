@@ -984,10 +984,10 @@
         "name": "GoHighLevel Agency",
         "icon": "layers",
         "monthToDate": 297.0,
-        "lastMonth": 97.0,
+        "lastMonth": 297.0,
         "dailyAvg": 9.9,
-        "trend": "up",
-        "note": "Agency plan $297/mo (Ken, 12/10/26; was $97) · updated 2026-12-10",
+        "trend": "stable",
+        "note": "Agency plan $297/mo (since ~10/28 per the 11/24 cost review; confirmed by Ken 12/10) · updated 2026-12-10",
         "category": "infra"
       },
       {
