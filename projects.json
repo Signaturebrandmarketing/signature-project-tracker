@@ -1194,6 +1194,19 @@
       "time": "",
       "status": "pending",
       "src_section": "decide"
+    },
+    {
+      "id": "ip-trademark-review",
+      "title": "Trademark & IP review",
+      "description": "A focused hour to review the brand protection plan and next steps.",
+      "category": "decide",
+      "priority": "medium",
+      "who": "you",
+      "due": "2026-12-21",
+      "dueEnd": "",
+      "time": "10:00 AM",
+      "status": "pending",
+      "src_section": "decide"
     }
   ],
   "costs": {
