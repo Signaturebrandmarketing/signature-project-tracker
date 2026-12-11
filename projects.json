@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-11T12:05:03.757193Z",
+  "lastUpdated": "2026-12-11T17:05:48.704911Z",
   "updatedBy": "Claude (tracker-sync)",
   "target": 95,
   "actionItems": [
@@ -314,6 +314,32 @@
       "time": "Later today",
       "status": "pending",
       "src_section": "week"
+    },
+    {
+      "id": "ip-trademark-review",
+      "title": "Trademark & IP review",
+      "description": "A focused hour to review the brand protection plan and next steps.",
+      "category": "decide",
+      "priority": "medium",
+      "who": "you",
+      "due": "2026-12-21",
+      "dueEnd": "",
+      "time": "10:00 AM",
+      "status": "pending",
+      "src_section": "decide"
+    },
+    {
+      "id": "jessica-dna-next",
+      "title": "Jessica: DNA answers are text now; two calls for Ken",
+      "description": "Submit her DNA for her? Ask her to redo the short 'What to avoid' answer?",
+      "category": "decide",
+      "priority": "medium",
+      "who": "you",
+      "due": "2026-12-14",
+      "dueEnd": "",
+      "time": "",
+      "status": "pending",
+      "src_section": "decide"
     },
     {
       "id": "keldrick",
@@ -1110,6 +1136,20 @@
       "src_section": ""
     },
     {
+      "id": "liveloop-auto-nudges",
+      "title": "LiveLoop: automatic 9 AM client nudges + automatic transcription",
+      "description": "Live 12/11. Stuck clients get one nudge email at 9 AM ET, Monday to Friday, at most one every 3 days, up to 3. Recordings turn into text on their own every hour.",
+      "category": "done",
+      "priority": "medium",
+      "who": "ezra",
+      "due": "2026-12-11",
+      "dueEnd": "",
+      "time": "",
+      "status": "done",
+      "doneAt": "2026-12-11T15:30:00+00:00",
+      "src_section": ""
+    },
+    {
       "id": "done-1210-agreement",
       "title": "Likeness agreement 2.1 live (attorney's 9.2 wording)",
       "description": "",
@@ -1119,7 +1159,9 @@
       "due": "2026-12-10",
       "dueEnd": "",
       "time": "",
-      "status": "done"
+      "status": "done",
+      "doneAt": "2026-12-10T22:00:00+00:00",
+      "src_section": ""
     },
     {
       "id": "done-1210-sms",
@@ -1131,7 +1173,9 @@
       "due": "2026-12-10",
       "dueEnd": "",
       "time": "",
-      "status": "done"
+      "status": "done",
+      "doneAt": "2026-12-10T22:00:00+00:00",
+      "src_section": ""
     },
     {
       "id": "done-1210-mc-build",
@@ -1143,7 +1187,9 @@
       "due": "2026-12-10",
       "dueEnd": "",
       "time": "",
-      "status": "done"
+      "status": "done",
+      "doneAt": "2026-12-10T22:00:00+00:00",
+      "src_section": ""
     },
     {
       "id": "done-1210-checkout-alert",
@@ -1155,7 +1201,9 @@
       "due": "2026-12-10",
       "dueEnd": "",
       "time": "",
-      "status": "done"
+      "status": "done",
+      "doneAt": "2026-12-10T22:00:00+00:00",
+      "src_section": ""
     },
     {
       "id": "done-1210-stacy-note",
@@ -1167,46 +1215,9 @@
       "due": "2026-12-10",
       "dueEnd": "",
       "time": "",
-      "status": "done"
-    },
-    {
-      "id": "liveloop-auto-nudges",
-      "title": "LiveLoop: automatic 9 AM client nudges + automatic transcription",
-      "description": "Live 12/11. Stuck clients get one nudge email at 9 AM ET, Monday to Friday, at most one every 3 days, up to 3. Recordings turn into text on their own every hour.",
-      "category": "done",
-      "priority": "medium",
-      "who": "ezra",
-      "due": "",
-      "dueEnd": "",
-      "time": "",
       "status": "done",
-      "src_section": "week"
-    },
-    {
-      "id": "jessica-dna-next",
-      "title": "Jessica: DNA answers are text now; two calls for Ken",
-      "description": "Submit her DNA for her? Ask her to redo the short 'What to avoid' answer?",
-      "category": "decide",
-      "priority": "medium",
-      "who": "you",
-      "due": "2026-12-14",
-      "dueEnd": "",
-      "time": "",
-      "status": "pending",
-      "src_section": "decide"
-    },
-    {
-      "id": "ip-trademark-review",
-      "title": "Trademark & IP review",
-      "description": "A focused hour to review the brand protection plan and next steps.",
-      "category": "decide",
-      "priority": "medium",
-      "who": "you",
-      "due": "2026-12-21",
-      "dueEnd": "",
-      "time": "10:00 AM",
-      "status": "pending",
-      "src_section": "decide"
+      "doneAt": "2026-12-10T22:00:00+00:00",
+      "src_section": ""
     }
   ],
   "costs": {
