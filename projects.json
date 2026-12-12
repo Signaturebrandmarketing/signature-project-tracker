@@ -1039,7 +1039,7 @@
     },
     {
       "id": "hse-next-phases",
-      "title": "Headshot rebuild: next phases (kiosk, inbox + comments, tracking, after the event)",
+      "title": "Headshot rebuild: next phases (inbox + comments, tracking, after the event)",
       "description": "Phase 2 (check-in kiosk in the app) done 12/12. Next: Facebook/Instagram inbox + comment replies, pixel + UTMs, after-event follow-up. Ken picks the order.",
       "category": "decide",
       "priority": "medium",
@@ -1484,7 +1484,7 @@
       "name": "Headshot Events · Kenneth Lamor",
       "status": "active",
       "health": "needs-attention",
-      "now": "Our own booking is LIVE on signatureheadshotevent.com (12/12): any number of sessions, deposit or pay in full, one checkout, all in our GHL. January events are open: Sat 1/2 Winter Haven, Sat 1/9 Orlando, Sat 1/23 Tampa (45 sessions). Kenneth Lamor headshot posts run through 12/31.",
+      "now": "Our own booking is LIVE on signatureheadshotevent.com (12/12): any number of sessions, deposit or pay in full, one checkout, all in our GHL. The event check-in kiosk is LIVE in the app (check-in, add AI, card QR or Square app payments), and reminder emails go out the day before and the morning of. January events are open: Sat 1/2 Winter Haven, Sat 1/9 Orlando, Sat 1/23 Tampa (45 sessions). Kenneth Lamor headshot posts run through 12/31.",
       "description": "Kenneth Lamor headshots and the events that bring in new clients.",
       "lastActivity": "2026-12-12",
       "link": "https://kennethlamor.com"
