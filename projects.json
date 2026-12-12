@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-12T19:52:39.322390Z",
+  "lastUpdated": "2026-12-12T21:41:11.939490Z",
   "updatedBy": "Claude (tracker-sync)",
   "target": 95,
   "actionItems": [
@@ -926,34 +926,6 @@
       "src_section": ""
     },
     {
-      "id": "mc-decide-1209",
-      "title": "Masterclass moved to Thu 1/14",
-      "description": "",
-      "category": "done",
-      "priority": "low",
-      "who": "you",
-      "due": "2026-12-09",
-      "dueEnd": "",
-      "time": "",
-      "status": "done",
-      "doneAt": "2026-12-09T21:10:00+00:00",
-      "src_section": ""
-    },
-    {
-      "id": "mc-relink-1119",
-      "title": "Masterclass emails re-linked to updated templates",
-      "description": "",
-      "category": "done",
-      "priority": "low",
-      "who": "",
-      "due": "2026-12-09",
-      "dueEnd": "",
-      "time": "",
-      "status": "done",
-      "doneAt": "2026-12-09T21:10:00+00:00",
-      "src_section": ""
-    },
-    {
       "id": "natonia-followup",
       "title": "Natonia followed up (next: week of 1/11)",
       "description": "",
@@ -1055,19 +1027,20 @@
       "id": "hse-reminders-0102",
       "title": "Headshot events: reminder emails before the first event (Sat 1/2)",
       "description": "Day before + morning of, one per order, with the balance due for deposit orders.",
-      "category": "ezra",
+      "category": "done",
       "priority": "low",
-      "src_section": "ezra",
-      "status": "pending",
       "who": "ezra",
-      "due": "2026-12-28",
+      "due": "2026-12-12",
       "dueEnd": "",
-      "time": ""
+      "time": "",
+      "status": "done",
+      "doneAt": "2026-12-12T21:40:00+00:00",
+      "src_section": "ezra"
     },
     {
       "id": "hse-next-phases",
       "title": "Headshot rebuild: next phases (kiosk, inbox + comments, tracking, after the event)",
-      "description": "Check-in kiosk in the app, Facebook/Instagram inbox + comment replies, pixel + UTMs, after-event follow-up. Ken picks the order.",
+      "description": "Phase 2 (check-in kiosk in the app) done 12/12. Next: Facebook/Instagram inbox + comment replies, pixel + UTMs, after-event follow-up. Ken picks the order.",
       "category": "decide",
       "priority": "medium",
       "src_section": "decide",
@@ -1080,7 +1053,7 @@
     {
       "id": "hse-old-domain-records",
       "title": "headshots-branding.com: old partner email + site records",
-      "description": "Email and one subdomain still point at the old partner's system. Remove or repoint.",
+      "description": "Email, one subdomain and the old kiosk still point at the old partner's system. Remove or repoint.",
       "category": "decide",
       "priority": "medium",
       "src_section": "decide",
@@ -1100,6 +1073,33 @@
       "status": "pending",
       "who": "ezra",
       "due": "2027-12-01",
+      "dueEnd": "",
+      "time": ""
+    },
+    {
+      "id": "done-hse-kiosk-1212",
+      "title": "Event check-in kiosk LIVE in the app",
+      "description": "Check-in, add AI, pay by card QR or the Square app (live test passed), or record cash. Stays current when left open.",
+      "category": "done",
+      "priority": "low",
+      "who": "both",
+      "due": "2026-12-12",
+      "dueEnd": "",
+      "time": "",
+      "status": "done",
+      "doneAt": "2026-12-12T21:40:00+00:00",
+      "src_section": "week"
+    },
+    {
+      "id": "hse-square-refund-1212",
+      "title": "Refund the Square test payment in the Square app",
+      "description": "The kiosk test from 12/12: Transactions → the test payment → Issue Refund.",
+      "category": "now",
+      "priority": "critical",
+      "src_section": "today",
+      "status": "pending",
+      "who": "you",
+      "due": "2026-12-12",
       "dueEnd": "",
       "time": ""
     },
