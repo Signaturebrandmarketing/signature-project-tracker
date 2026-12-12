@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-12T12:05:04.686226Z",
+  "lastUpdated": "2026-12-12T17:05:20.778773Z",
   "updatedBy": "Claude (tracker-sync)",
   "target": 95,
   "actionItems": [
@@ -84,7 +84,7 @@
     {
       "id": "c-series-ep1",
       "title": "Content series Ep1: \"Who it's for\"",
-      "description": "60\u201390 sec to camera.",
+      "description": "60–90 sec to camera.",
       "category": "content",
       "priority": "high",
       "who": "you",
@@ -188,7 +188,7 @@
     {
       "id": "d-mc-0114-invite-ads",
       "title": "Masterclass 1/21: ads start after Christmas",
-      "description": "Class is Thu 1/21. Ads about 12/28\u20131/20, ad video due Mon 12/21. Invite emails go 1/12\u20131/14; last call 1/18\u20131/20.",
+      "description": "Class is Thu 1/21. Ads about 12/28–1/20, ad video due Mon 12/21. Invite emails go 1/12–1/14; last call 1/18–1/20.",
       "category": "decide",
       "priority": "high",
       "who": "you",
@@ -214,7 +214,7 @@
     {
       "id": "d-sunbiz",
       "title": "Reinstate Whatif Multimedia Productions on Sunbiz",
-      "description": "The one thing blocking the Award Care agreement, client avatar videos, story-video sign-ups and the texting number. sunbiz.org \u2192 Reinstatement.",
+      "description": "The one thing blocking the Award Care agreement, client avatar videos, story-video sign-ups and the texting number. sunbiz.org → Reinstatement.",
       "category": "now",
       "priority": "critical",
       "who": "you",
@@ -356,7 +356,7 @@
     },
     {
       "id": "kl-headshots-mar-apr",
-      "title": "New headshot photos for the Mar\u2013Apr Kenneth Lamor posts",
+      "title": "New headshot photos for the Mar–Apr Kenneth Lamor posts",
       "description": "8+ new headshots (with client OK) in the Headshot Examples folder.",
       "category": "later",
       "priority": "low",
@@ -552,7 +552,7 @@
     {
       "id": "mc-lastcall-0110",
       "title": "Sun 1/17: tag + schedule masterclass last call",
-      "description": "Sends Mon 1/18\u2013Wed 1/20 to people who haven't registered.",
+      "description": "Sends Mon 1/18–Wed 1/20 to people who haven't registered.",
       "category": "later",
       "priority": "medium",
       "who": "ezra",
@@ -566,14 +566,14 @@
       "id": "mc-wording-review",
       "title": "Review the masterclass + follow-up email wording",
       "description": "One page with all the messages on Wed 12/30. Changes are easy through Mon 1/11. Nothing reaches a real person before this.",
-      "category": "decide",
+      "category": "later",
       "priority": "high",
       "who": "both",
       "due": "2026-12-30",
       "dueEnd": "",
       "time": "11 AM",
       "status": "pending",
-      "src_section": "decide"
+      "src_section": "later"
     },
     {
       "id": "o-anna",
@@ -616,7 +616,7 @@
     },
     {
       "id": "o-jennifer",
-      "title": "Jennifer's 3\u20135 referral names",
+      "title": "Jennifer's 3–5 referral names",
       "description": "",
       "category": "waiting",
       "priority": "low",
@@ -682,7 +682,7 @@
     {
       "id": "sms-number-a2p",
       "title": "Texting number (863) + approval",
-      "description": "Consent checkbox is live (12/10). Next: Sunbiz \u2192 buy the number \u2192 you enter the legal name/EIN in GHL Trust Center \u2192 Ezra submits \u2192 1\u20136 weeks.",
+      "description": "Consent checkbox is live (12/10). Next: Sunbiz → buy the number → you enter the legal name/EIN in GHL Trust Center → Ezra submits → 1–6 weeks.",
       "category": "decide",
       "priority": "medium",
       "who": "both",
@@ -827,17 +827,17 @@
       "src_section": ""
     },
     {
-      "id": "done-book-1208",
-      "title": "Repeated book thank-you emails fixed; apologies sent",
-      "description": "",
+      "id": "done-chi-ife-1211",
+      "title": "Chi-Ife = face of Afro-Luxe: card live, packet sent, announcement scheduled",
+      "description": "Afro-Luxe card + full-screen photo live; promo videos color-fixed; her packet delivered; announcement set for Tue 12/15.",
       "category": "done",
       "priority": "low",
       "who": "ezra",
-      "due": "2026-12-08",
+      "due": "2026-12-11",
       "dueEnd": "",
       "time": "",
       "status": "done",
-      "doneAt": "2026-12-09T02:13:00+00:00",
+      "doneAt": "2026-12-11T21:30:00+00:00",
       "src_section": ""
     },
     {
@@ -898,7 +898,7 @@
     },
     {
       "id": "l-kl-refill",
-      "title": "16 Kenneth Lamor headshot posts scheduled (Jan\u2013Feb)",
+      "title": "16 Kenneth Lamor headshot posts scheduled (Jan–Feb)",
       "description": "",
       "category": "done",
       "priority": "medium",
@@ -908,6 +908,34 @@
       "time": "",
       "status": "done",
       "doneAt": "2026-12-10T22:30:00+00:00",
+      "src_section": ""
+    },
+    {
+      "id": "l-toni-email",
+      "title": "Toni's client announcement email sent",
+      "description": "",
+      "category": "done",
+      "priority": "low",
+      "who": "",
+      "due": "2026-12-09",
+      "dueEnd": "",
+      "time": "",
+      "status": "done",
+      "doneAt": "2026-12-09T17:34:03+00:00",
+      "src_section": ""
+    },
+    {
+      "id": "liveloop-auto-nudges",
+      "title": "LiveLoop: automatic 9 AM client nudges + automatic transcription",
+      "description": "Live 12/11. Stuck clients get one nudge email at 9 AM ET, Monday to Friday, at most one every 3 days, up to 3. Recordings turn into text on their own every hour.",
+      "category": "done",
+      "priority": "medium",
+      "who": "ezra",
+      "due": "2026-12-11",
+      "dueEnd": "",
+      "time": "",
+      "status": "done",
+      "doneAt": "2026-12-11T15:30:00+00:00",
       "src_section": ""
     },
     {
@@ -967,20 +995,6 @@
       "src_section": ""
     },
     {
-      "id": "picker-paid-addons",
-      "title": "Style picker offers paid add-ons",
-      "description": "",
-      "category": "done",
-      "priority": "low",
-      "who": "ezra",
-      "due": "2026-12-08",
-      "dueEnd": "",
-      "time": "",
-      "status": "done",
-      "doneAt": "2026-12-09T02:55:00+00:00",
-      "src_section": ""
-    },
-    {
       "id": "shanita-ghl",
       "title": "Shanita's social accounts connected in LiveLoop",
       "description": "",
@@ -1037,20 +1051,6 @@
       "src_section": ""
     },
     {
-      "id": "l-toni-email",
-      "title": "Toni's client announcement email sent",
-      "description": "",
-      "category": "done",
-      "priority": "low",
-      "who": "",
-      "due": "2026-12-09",
-      "dueEnd": "",
-      "time": "",
-      "status": "done",
-      "doneAt": "2026-12-09T17:34:03+00:00",
-      "src_section": ""
-    },
-    {
       "id": "yt-phone-verify",
       "title": "YouTube phone verified; long-form video live",
       "description": "",
@@ -1062,34 +1062,6 @@
       "time": "",
       "status": "done",
       "doneAt": "2026-12-10T21:50:00+00:00",
-      "src_section": ""
-    },
-    {
-      "id": "liveloop-auto-nudges",
-      "title": "LiveLoop: automatic 9 AM client nudges + automatic transcription",
-      "description": "Live 12/11. Stuck clients get one nudge email at 9 AM ET, Monday to Friday, at most one every 3 days, up to 3. Recordings turn into text on their own every hour.",
-      "category": "done",
-      "priority": "medium",
-      "who": "ezra",
-      "due": "2026-12-11",
-      "dueEnd": "",
-      "time": "",
-      "status": "done",
-      "doneAt": "2026-12-11T15:30:00+00:00",
-      "src_section": ""
-    },
-    {
-      "id": "done-chi-ife-1211",
-      "title": "Chi-Ife = face of Afro-Luxe: card live, packet sent, announcement scheduled",
-      "description": "Afro-Luxe card + full-screen photo live; promo videos color-fixed; her packet delivered; announcement set for Tue 12/15.",
-      "category": "done",
-      "priority": "low",
-      "who": "ezra",
-      "due": "2026-12-11",
-      "dueEnd": "",
-      "time": "",
-      "status": "done",
-      "doneAt": "2026-12-11T21:30:00+00:00",
       "src_section": ""
     },
     {
@@ -1122,7 +1094,7 @@
     },
     {
       "id": "done-1210-mc-build",
-      "title": "Masterclass invites scheduled (1/5\u20131/7) + follow-up sequences built",
+      "title": "Masterclass invites scheduled (1/5–1/7) + follow-up sequences built",
       "description": "Held for your 12/30 wording review.",
       "category": "done",
       "priority": "medium",
@@ -1176,7 +1148,7 @@
         "lastMonth": 100.0,
         "dailyAvg": 3.33,
         "trend": "stable",
-        "note": "Flat $100/mo subscription for Claude Code. Corrected from $200 on 9/14/26 (Ken). \u00b7 synced 2026-12-12 07:05",
+        "note": "Flat $100/mo subscription for Claude Code. Corrected from $200 on 9/14/26 (Ken). · synced 2026-12-12 07:05",
         "category": "ai"
       },
       {
@@ -1187,7 +1159,7 @@
         "lastMonth": 22,
         "dailyAvg": 0.73,
         "trend": "stable",
-        "note": "Creator plan \u00b7 31,260/165,649 chars (19%) \u00b7 overage OFF \u00b7 synced 2026-12-12 07:05",
+        "note": "Creator plan · 31,260/165,649 chars (19%) · overage OFF · synced 2026-12-12 07:05",
         "category": "ai"
       },
       {
@@ -1198,7 +1170,7 @@
         "lastMonth": 17.29,
         "dailyAvg": 0.05,
         "trend": "stable",
-        "note": "5 numbers \u00b7 balance $4.88 \u00b7 last month $17.29 \u00b7 synced 2026-12-12 07:05",
+        "note": "5 numbers · balance $4.88 · last month $17.29 · synced 2026-12-12 07:05",
         "category": "infra",
         "balance": 4.88
       },
@@ -1210,7 +1182,7 @@
         "lastMonth": 297.0,
         "dailyAvg": 9.9,
         "trend": "stable",
-        "note": "Agency plan $297/mo (since ~10/28 per the 11/24 cost review; confirmed by Ken 12/10) \u00b7 synced 2026-12-12 07:05",
+        "note": "Agency plan $297/mo (since ~10/28 per the 11/24 cost review; confirmed by Ken 12/10) · synced 2026-12-12 07:05",
         "category": "infra"
       },
       {
@@ -1221,29 +1193,29 @@
         "lastMonth": 14.4,
         "dailyAvg": 0.48,
         "trend": "stable",
-        "note": "signaturebrandmarketing.com \u00b7 card \u20220978 declined Aug 9 + Sep 1 \u00b7 confirm paid \u00b7 synced 2026-12-12 07:05",
+        "note": "signaturebrandmarketing.com · card •0978 declined Aug 9 + Sep 1 · confirm paid · synced 2026-12-12 07:05",
         "category": "infra"
       },
       {
         "id": "instantly-mailboxes",
-        "name": "Instantly \u2014 mailboxes + domain",
+        "name": "Instantly — mailboxes + domain",
         "icon": "send",
         "monthToDate": 15.0,
         "lastMonth": 15.0,
         "dailyAvg": 0.5,
         "trend": "stable",
-        "note": "3 sending accounts \u00d7 $5 (domain $15 one-time 9/8). The Instantly PLAN is billed elsewhere \u2014 unconfirmed. \u00b7 synced 2026-12-12 07:05",
+        "note": "3 sending accounts × $5 (domain $15 one-time 9/8). The Instantly PLAN is billed elsewhere — unconfirmed. · synced 2026-12-12 07:05",
         "category": "outbound"
       },
       {
         "id": "instantly-plan",
-        "name": "Instantly \u2014 Growth plan",
+        "name": "Instantly — Growth plan",
         "icon": "send",
         "monthToDate": 37.0,
         "lastMonth": 37.0,
         "dailyAvg": 1.23,
         "trend": "stable",
-        "note": "$37/mo (Ken, 9/14) \u00b7 cold email sending + warmup \u00b7 likely card \u20220978 \u00b7 synced 2026-12-12 07:05",
+        "note": "$37/mo (Ken, 9/14) · cold email sending + warmup · likely card •0978 · synced 2026-12-12 07:05",
         "category": "outbound"
       },
       {
@@ -1254,7 +1226,7 @@
         "lastMonth": 20.0,
         "dailyAvg": 0.67,
         "trend": "stable",
-        "note": "$20/mo (Ken, 9/14) \u00b7 the app's transactional email since July \u00b7 synced 2026-12-12 07:05",
+        "note": "$20/mo (Ken, 9/14) · the app's transactional email since July · synced 2026-12-12 07:05",
         "category": "infra"
       },
       {
@@ -1265,7 +1237,7 @@
         "lastMonth": 50.0,
         "dailyAvg": 1.67,
         "trend": "stable",
-        "note": "$50/mo (Ken, 9/14) \u00b7 max mode \u00b7 whatifproductions1@gmail \u00b7 Rewards program may be a 2nd account (unconfirmed) \u00b7 synced 2026-12-12 07:05",
+        "note": "$50/mo (Ken, 9/14) · max mode · whatifproductions1@gmail · Rewards program may be a 2nd account (unconfirmed) · synced 2026-12-12 07:05",
         "category": "infra"
       },
       {
@@ -1276,7 +1248,7 @@
         "lastMonth": 29.0,
         "dailyAvg": 0.97,
         "trend": "stable",
-        "note": "Plus plan (price unconfirmed) \u00b7 image/video/voice generation \u00b7 synced 2026-12-12 07:05",
+        "note": "Plus plan (price unconfirmed) · image/video/voice generation · synced 2026-12-12 07:05",
         "category": "ai"
       },
       {
@@ -1287,7 +1259,7 @@
         "lastMonth": 25.0,
         "dailyAvg": 0.83,
         "trend": "stable",
-        "note": "Pro plan \u2014 edge functions, pg_cron, storage (from April tracker, unverified) \u00b7 synced 2026-12-12 07:05",
+        "note": "Pro plan — edge functions, pg_cron, storage (from April tracker, unverified) · synced 2026-12-12 07:05",
         "category": "infra"
       },
       {
@@ -1298,7 +1270,7 @@
         "lastMonth": 100.0,
         "dailyAvg": 3.33,
         "trend": "stable",
-        "note": "PREPAID, usage-driven (Ken, 9/14) \u2014 mostly app image generation. $100 is a placeholder for the top-up cadence; real number = Google Cloud billing console. \u00b7 synced 2026-12-12 07:05",
+        "note": "PREPAID, usage-driven (Ken, 9/14) — mostly app image generation. $100 is a placeholder for the top-up cadence; real number = Google Cloud billing console. · synced 2026-12-12 07:05",
         "category": "ai"
       },
       {
@@ -1309,7 +1281,7 @@
         "lastMonth": 10.99,
         "dailyAvg": 0.37,
         "trend": "stable",
-        "note": "$10.99/mo (Ken, 9/14) \u00b7 portrait client galleries \u00b7 synced 2026-12-12 07:05",
+        "note": "$10.99/mo (Ken, 9/14) · portrait client galleries · synced 2026-12-12 07:05",
         "category": "creative"
       },
       {
@@ -1320,7 +1292,7 @@
         "lastMonth": 20.0,
         "dailyAvg": 0.67,
         "trend": "stable",
-        "note": "$20/mo (Ken, 9/14) \u00b7 Photoshop \u00b7 synced 2026-12-12 07:05",
+        "note": "$20/mo (Ken, 9/14) · Photoshop · synced 2026-12-12 07:05",
         "category": "creative"
       },
       {
@@ -1331,7 +1303,7 @@
         "lastMonth": 10.59,
         "dailyAvg": 0.35,
         "trend": "stable",
-        "note": "$10.59/mo (Ken, 9/14) \u00b7 automation scenarios \u00b7 synced 2026-12-12 07:05",
+        "note": "$10.59/mo (Ken, 9/14) · automation scenarios · synced 2026-12-12 07:05",
         "category": "infra"
       },
       {
@@ -1342,7 +1314,7 @@
         "lastMonth": 2.0,
         "dailyAvg": 0.07,
         "trend": "stable",
-        "note": "Usage-based, added 10/26/26 (Ken): signature-render, our own video render server for voice reels (replaces Rendi). ~0.5\u00a2 per reel: ~$1\u20132/mo now, ~$35/mo at 1,000 clients. No monthly fee. Card on the Fly account; 2FA on. $2 is a placeholder until real usage shows. \u00b7 synced 2026-12-12 07:05",
+        "note": "Usage-based, added 10/26/26 (Ken): signature-render, our own video render server for voice reels (replaces Rendi). ~0.5¢ per reel: ~$1–2/mo now, ~$35/mo at 1,000 clients. No monthly fee. Card on the Fly account; 2FA on. $2 is a placeholder until real usage shows. · synced 2026-12-12 07:05",
         "category": "infra"
       },
       {
@@ -1353,7 +1325,7 @@
         "lastMonth": 71.0,
         "dailyAvg": 0.0,
         "trend": "stable",
-        "note": "OFF since Aug ($71 total in Aug). Catching up on past balance. Was $1,250\u20133,800/mo in April. \u00b7 synced 2026-12-12 07:05",
+        "note": "OFF since Aug ($71 total in Aug). Catching up on past balance. Was $1,250–3,800/mo in April. · synced 2026-12-12 07:05",
         "category": "ads"
       },
       {
@@ -1364,7 +1336,7 @@
         "lastMonth": 31.5,
         "dailyAvg": 1.42,
         "trend": "down",
-        "note": "Nano Banana \u2014 headshot AI styles + branding images",
+        "note": "Nano Banana — headshot AI styles + branding images",
         "category": "ai"
       },
       {
@@ -1375,7 +1347,7 @@
         "lastMonth": 118.5,
         "dailyAvg": 4.28,
         "trend": "down",
-        "note": "2.6% + $0.10 per transaction \u2014 headshots + AI upgrades",
+        "note": "2.6% + $0.10 per transaction — headshots + AI upgrades",
         "category": "payments"
       }
     ],
@@ -1434,16 +1406,16 @@
       "status": "active",
       "health": "healthy",
       "now": "Everything is set up. The push is starting now.",
-      "description": "\u201cMake your own Signature\u201d: mix-and-match apparel with a live design builder, curated collections and local print fulfillment in Winter Haven.",
+      "description": "“Make your own Signature”: mix-and-match apparel with a live design builder, curated collections and local print fulfillment in Winter Haven.",
       "lastActivity": "2026-12-10",
       "link": "https://sig-nuh-ture.com"
     },
     {
       "id": "liveloop",
-      "name": "Signature LiveLoop\u2122",
+      "name": "Signature LiveLoop™",
       "status": "active",
       "health": "healthy",
-      "now": "Live with paying clients. The client progress board and stuck alerts went live 12/10; Stacy is starting setup. The content series records 12/16\u201317.",
+      "now": "Live with paying clients. The client progress board and stuck alerts went live 12/10; Stacy is starting setup. The content series records 12/16–17.",
       "description": "Editorial personal branding for high-end brands: images, video, voice, posts and captions, every week.",
       "lastActivity": "2026-12-10",
       "link": "https://signaturebranding.app/liveloop"
@@ -1453,7 +1425,7 @@
       "name": "AI Branding & Signature Styles",
       "status": "active",
       "health": "healthy",
-      "now": "New pricing live since 12/1. The AI Branding email goes to headshot clients in 4 waves, 12/11\u201312/24.",
+      "now": "New pricing live since 12/1. The AI Branding email goes to headshot clients in 4 waves, 12/11–12/24.",
       "description": "Editorial AI image collections in Signature and Platinum styles.",
       "lastActivity": "2026-12-10",
       "link": "https://signaturebranding.app/styles"
@@ -1463,17 +1435,17 @@
       "name": "Signature Ambassadors",
       "status": "active",
       "health": "healthy",
-      "now": "Announcements running: Latecie 12/11\u201312/15, Tameji 12/21, Ensali 12/22. Peggy is finishing setup; Yadira's date is your call.",
+      "now": "Announcements running: Latecie 12/11–12/15, Tameji 12/21, Ensali 12/22. Peggy is finishing setup; Yadira's date is your call.",
       "description": "Clients who share Signature and earn on every referral, with their own page and collection.",
       "lastActivity": "2026-12-10",
       "link": ""
     },
     {
       "id": "headshots",
-      "name": "Headshot Events \u00b7 Kenneth Lamor",
+      "name": "Headshot Events · Kenneth Lamor",
       "status": "active",
       "health": "needs-attention",
-      "now": "Kenneth Lamor headshot posts run through 12/31. January\u2019s events (30 sessions) still need to be mapped out.",
+      "now": "Kenneth Lamor headshot posts run through 12/31. January’s events (30 sessions) still need to be mapped out.",
       "description": "Kenneth Lamor headshots and the events that bring in new clients.",
       "lastActivity": "2026-12-10",
       "link": "https://kennethlamor.com"
@@ -1483,14 +1455,14 @@
       "name": "Personal Brand Masterclass",
       "status": "in-progress",
       "health": "building",
-      "now": "Thu 1/14 at 12 PM ET. Invites are scheduled for 1/5\u20131/7; wording review 12/30; ads are your call.",
-      "description": "\u201cYour Signature Can\u2019t Be Copied\u201d: a complimentary live Zoom that leads to the Brand Assessment.",
+      "now": "Thu 1/14 at 12 PM ET. Invites are scheduled for 1/5–1/7; wording review 12/30; ads are your call.",
+      "description": "“Your Signature Can’t Be Copied”: a complimentary live Zoom that leads to the Brand Assessment.",
       "lastActivity": "2026-12-10",
       "link": "https://kennethlamor.com/masterclass/"
     },
     {
       "id": "growth-partner",
-      "name": "Growth Partner \u00b7 Award Care",
+      "name": "Growth Partner · Award Care",
       "status": "active",
       "health": "needs-attention",
       "now": "15 Hard Hat Tour reels delivered 12/8; return shoots 12/15 and 12/22. The pilot agreement waits on Sunbiz.",
@@ -1513,8 +1485,8 @@
       "name": "Certified Photographers",
       "status": "active",
       "health": "building",
-      "now": "Live since 11/1: photographers apply, then you approve. Waiting on Keldrick\u2019s application.",
-      "description": "Photographers who shoot Signature headshots in their market, including LiveLoop members\u2019 included sessions.",
+      "now": "Live since 11/1: photographers apply, then you approve. Waiting on Keldrick’s application.",
+      "description": "Photographers who shoot Signature headshots in their market, including LiveLoop members’ included sessions.",
       "lastActivity": "2026-11-30",
       "link": "https://signaturebrandmarketing.com/certified/"
     },
@@ -1534,7 +1506,7 @@
       "status": "active",
       "health": "healthy",
       "now": "The cohort, the government contracting series and the WIC LiveLoop are running. Book pre-orders send their own thank-you.",
-      "description": "Ken\u2019s cohort, community and book.",
+      "description": "Ken’s cohort, community and book.",
       "lastActivity": "2026-12-08",
       "link": "https://wisdomiscurrency.com"
     },
@@ -1563,7 +1535,7 @@
       "name": "Community Nights",
       "status": "active",
       "health": "needs-attention",
-      "now": "Waiting on LaShay\u2019s signature and W-9 before the first event.",
+      "now": "Waiting on LaShay’s signature and W-9 before the first event.",
       "description": "Complimentary apartment-community events run with ambassadors.",
       "lastActivity": "2026-11-13",
       "link": ""
@@ -1579,11 +1551,11 @@
     },
     {
       "id": "tow-outbound",
-      "name": "Signature Tow \u00b7 Outbound",
+      "name": "Signature Tow · Outbound",
       "status": "active",
       "health": "idle",
       "now": "Cold email to towing companies is still running. Not a focus right now.",
-      "description": "Outbound for Signature\u2019s towing-company offer.",
+      "description": "Outbound for Signature’s towing-company offer.",
       "lastActivity": "2026-12-10"
     },
     {
@@ -1600,12 +1572,12 @@
     {
       "date": "2026-12-10",
       "project": "Project Tracker",
-      "entry": "Ken\u2019s review: SIG-NUH-TURE (the clothing line) is back and in the spotlight as the next push. The Academy, Signature Tow outbound and Good Hands Hauling are back on the board as planned, idle and paused. Health colors are now green, yellow, orange and red, and the To-Do counts work as filters."
+      "entry": "Ken’s review: SIG-NUH-TURE (the clothing line) is back and in the spotlight as the next push. The Academy, Signature Tow outbound and Good Hands Hauling are back on the board as planned, idle and paused. Health colors are now green, yellow, orange and red, and the To-Do counts work as filters."
     },
     {
       "date": "2026-12-10",
       "project": "Project Tracker",
-      "entry": "Redesigned in Signature\u2019s black-and-gold editorial look, with the To-Do List up top. Projects now reflect the business as of 12/10 (13 current; the spring\u2013September list is archived offline)."
+      "entry": "Redesigned in Signature’s black-and-gold editorial look, with the To-Do List up top. Projects now reflect the business as of 12/10 (13 current; the spring–September list is archived offline)."
     },
     {
       "date": "2026-12-10",
@@ -1615,17 +1587,17 @@
     {
       "date": "2026-09-23",
       "project": "Kinetic VO ads",
-      "entry": "Six kinetic ads produced end to end. Format reverse-engineered from a reference ad Ken follows: fixed headline band + one card at a time synced to an ElevenLabs v3 voiceover. Toolkit built \u2014 ~10 min per video."
+      "entry": "Six kinetic ads produced end to end. Format reverse-engineered from a reference ad Ken follows: fixed headline band + one card at a time synced to an ElevenLabs v3 voiceover. Toolkit built — ~10 min per video."
     },
     {
       "date": "2026-09-23",
       "project": "Signature Funnels",
-      "entry": "\"Sliver of attention\" campaign written \u2014 Ken's angle that AI made content cheap, so what you built to catch two seconds of attention is the whole game. 3 emails + a matching kinetic ad."
+      "entry": "\"Sliver of attention\" campaign written — Ken's angle that AI made content cheap, so what you built to catch two seconds of attention is the whole game. 3 emails + a matching kinetic ad."
     },
     {
       "date": "2026-09-23",
       "project": "Content Engine",
-      "entry": "Instagram (13) and the photography LinkedIn page (12) scheduled. Nine accounts now running. Token-expiry monitor built \u2014 the failure that killed LiveLoop in August now has a watcher."
+      "entry": "Instagram (13) and the photography LinkedIn page (12) scheduled. Nine accounts now running. Token-expiry monitor built — the failure that killed LiveLoop in August now has a watcher."
     },
     {
       "date": "2026-09-23",
@@ -1635,12 +1607,12 @@
     {
       "date": "2026-09-22",
       "project": "Growth Partner",
-      "entry": "Landing page live \u2014 by application, no price, phase 1 is the person. Funnels/GP separation settled on one question: is the phone ringing?"
+      "entry": "Landing page live — by application, no price, phase 1 is the person. Funnels/GP separation settled on one question: is the phone ringing?"
     },
     {
       "date": "2026-09-22",
       "project": "Assessment",
-      "entry": "v1.1 \u2014 12 questions, routing rewritten. The old logic ranked gaps and threw away the two answers that actually sort a prospect."
+      "entry": "v1.1 — 12 questions, routing rewritten. The old logic ranked gaps and threw away the two answers that actually sort a prospect."
     },
     {
       "date": "2026-09-07",
@@ -1664,22 +1636,22 @@
     },
     {
       "date": "2026-07-11",
-      "project": "Kenneth Lamor Bridgett \u2014 Personal Brand",
+      "project": "Kenneth Lamor Bridgett — Personal Brand",
       "event": "Personal Brand Content Agent BUILT + voice fully dialed across 3 layers (color: smart/street/funny/real/secure; methodical-teacher rhythm; pause-shape). Chief-gift realization: Ken is a SPEAKER first. 32-piece face-framed, voice-matched quote-card content library + captions produced. Surfaced 'Signature Voice DNA' product idea (+ 'AI is a mirror' / fullness-of-time cornerstone revelations)."
     },
     {
       "date": "2026-07-10",
-      "project": "The Vision \u2014 8 Streams",
+      "project": "The Vision — 8 Streams",
       "event": "Interactive cinematic vision site built + deployed live (signaturebrandmarketing.github.io/the-vision): 8 streams from God, interactive Living Map, toiletry-bag metaphor, daily affirmation close, hand-drawn chart. Streams updated: Trading replaced Transportation; courier folded into Gov Contracting."
     },
     {
       "date": "2026-07-10",
       "project": "Signature Agent OS",
-      "event": "Deandrea (A&A Health & Wealth) \u2014 Recruit & Onboard agent + scripts-library rebuilt from a recorded working session (real discovery/objection/close + hiring philosophy). Design skills toolkit installed (ui-ux-pro-max + 21st.dev + Motion). Annie re-engaged (paying, walkthrough pending)."
+      "event": "Deandrea (A&A Health & Wealth) — Recruit & Onboard agent + scripts-library rebuilt from a recorded working session (real discovery/objection/close + hiring philosophy). Design skills toolkit installed (ui-ux-pro-max + 21st.dev + Motion). Annie re-engaged (paying, walkthrough pending)."
     },
     {
       "date": "2026-07-10",
-      "project": "Client \u00b7 Traylor Enterprise (GP)",
+      "project": "Client · Traylor Enterprise (GP)",
       "event": "91-min brain walkthrough transcribed + summarized; brain updated (WeCare face-sheet CRM workflow, Louisiana, payroll, legal). We Care More CRM spec (HIPAA-flagged) + Elevated 'CNA to CEO' July-17 seminar deck built. Tony Gordon 'Two Tabernacles' content brain + project tracker built."
     },
     {
@@ -1705,43 +1677,43 @@
     {
       "date": "2026-07-07",
       "project": "signature-clothing-line",
-      "event": "Signature clothing line store built end-to-end in one day \u2014 Lovable app with mix & match color Builder (live canvas preview of real brush-script art), 6 curated collections, cart, orders backend with RLS, server-side 3000px DTF print-file generation, printer + customer email pipeline, admin dashboard. Test order SIG-UXOGJJXZ verified through the real UI. Awaiting go-live keys.",
+      "event": "Signature clothing line store built end-to-end in one day — Lovable app with mix & match color Builder (live canvas preview of real brush-script art), 6 curated collections, cart, orders backend with RLS, server-side 3000px DTF print-file generation, printer + customer email pipeline, admin dashboard. Test order SIG-UXOGJJXZ verified through the real UI. Awaiting go-live keys.",
       "type": "milestone"
     },
     {
       "date": "2026-05-29",
       "project": "agent-os",
-      "event": "Inbox Triage Agent roadmap added \u2014 15 action items across Phase 2 (GHL email integration, this week), Phase 3 (custom build in Signature Branding System, month 1-2), Phase 4 (productize + sell as Agent OS feature, month 2-3). Phase 1 implementing today via Claude Desktop + Gmail connection (no tracker needed).",
+      "event": "Inbox Triage Agent roadmap added — 15 action items across Phase 2 (GHL email integration, this week), Phase 3 (custom build in Signature Branding System, month 1-2), Phase 4 (productize + sell as Agent OS feature, month 2-3). Phase 1 implementing today via Claude Desktop + Gmail connection (no tracker needed).",
       "type": "milestone"
     },
     {
       "date": "2026-05-28",
       "project": "project-tracker",
-      "event": "Tracker triage complete (round 3) \u2014 2 more done (api-meta + gp-phase5-smoke-test) \u00b7 remaining 47 pending items confirmed as active work \u00b7 13 stale items closed total across 3 rounds",
+      "event": "Tracker triage complete (round 3) — 2 more done (api-meta + gp-phase5-smoke-test) · remaining 47 pending items confirmed as active work · 13 stale items closed total across 3 rounds",
       "type": "milestone"
     },
     {
       "date": "2026-05-28",
       "project": "project-tracker",
-      "event": "Correction: 3 items previously marked deferred (hb-site attribution, dev seeds cleanup, email notifications) reverted to pending \u2014 Ken clarified \"no\" meant \"not done\" not \"not doing\"",
+      "event": "Correction: 3 items previously marked deferred (hb-site attribution, dev seeds cleanup, email notifications) reverted to pending — Ken clarified \"no\" meant \"not done\" not \"not doing\"",
       "type": "fix"
     },
     {
       "date": "2026-05-28",
       "project": "project-tracker",
-      "event": "Tracker cleanup round 2 \u2014 6 more done (custom domain, legal pages, hero banners, customize link UI, ambassador launch + Stripe Connect)",
+      "event": "Tracker cleanup round 2 — 6 more done (custom domain, legal pages, hero banners, customize link UI, ambassador launch + Stripe Connect)",
       "type": "milestone"
     },
     {
       "date": "2026-05-28",
       "project": "project-tracker",
-      "event": "Tracker cleanup \u2014 11 stale pending items confirmed done (Rewards v1 launch + Stripe wiring + Platinum tier seeded + SEO headshot event + team activation + Jessie funnel test)",
+      "event": "Tracker cleanup — 11 stale pending items confirmed done (Rewards v1 launch + Stripe wiring + Platinum tier seeded + SEO headshot event + team activation + Jessie funnel test)",
       "type": "milestone"
     },
     {
       "date": "2026-05-28",
       "project": "signature-agent-os",
-      "event": "Ken identity reframed from \"branding photographer\" to \"Brand Consultant + Systems Engineer\" \u2014 locked across all assets + memory",
+      "event": "Ken identity reframed from \"branding photographer\" to \"Brand Consultant + Systems Engineer\" — locked across all assets + memory",
       "type": "decision"
     },
     {
@@ -1759,13 +1731,13 @@
     {
       "date": "2026-05-28",
       "project": "signature-agent-os",
-      "event": "AI Activation VSL script written (3:45 master + 90sec + 60sec + 30sec channel variants) \u2014 ready for ElevenLabs voice clone production",
+      "event": "AI Activation VSL script written (3:45 master + 90sec + 60sec + 30sec channel variants) — ready for ElevenLabs voice clone production",
       "type": "milestone"
     },
     {
       "date": "2026-05-28",
       "project": "signature-agent-os",
-      "event": "Master Lovable prompt built for signatureagentos.com marketing site \u2014 full design system specs + 10 sections + Stripe integration + lead capture",
+      "event": "Master Lovable prompt built for signatureagentos.com marketing site — full design system specs + 10 sections + Stripe integration + lead capture",
       "type": "milestone"
     },
     {
@@ -1801,25 +1773,25 @@
     {
       "date": "2026-05-28",
       "project": "signature-agent-os",
-      "event": "FL+GA dual-anchor geography locked: 5-zone strategy (Winter Haven Core, FL I-4 Corridor, Atlanta Metro, FL Coasts, Extended SE) \u2014 combined TAM ~100K licensed agents",
+      "event": "FL+GA dual-anchor geography locked: 5-zone strategy (Winter Haven Core, FL I-4 Corridor, Atlanta Metro, FL Coasts, Extended SE) — combined TAM ~100K licensed agents",
       "type": "decision"
     },
     {
       "date": "2026-05-28",
       "project": "signature-agent-os",
-      "event": "Insurance vertical commitment locked \u2014 explicit rejection of real estate, HVAC, generic SMB. Compounds vs horizontal expansion.",
+      "event": "Insurance vertical commitment locked — explicit rejection of real estate, HVAC, generic SMB. Compounds vs horizontal expansion.",
       "type": "decision"
     },
     {
       "date": "2026-05-27",
       "project": "signature-agent-os",
-      "event": "Dex briefing document created (~/Desktop/Signature-Agent-OS-Dex-Briefing.md) \u2014 7-phase app integration plan over 4 weeks, 18-24 dev hours total",
+      "event": "Dex briefing document created (~/Desktop/Signature-Agent-OS-Dex-Briefing.md) — 7-phase app integration plan over 4 weeks, 18-24 dev hours total",
       "type": "milestone"
     },
     {
       "date": "2026-05-27",
       "project": "signature-agent-os",
-      "event": "Annie McCrimmon brand kit loaded into Signature Branding System \u2014 86% complete, GP-synced, ready for Phase 2 automation activation",
+      "event": "Annie McCrimmon brand kit loaded into Signature Branding System — 86% complete, GP-synced, ready for Phase 2 automation activation",
       "type": "launch"
     },
     {
@@ -1831,139 +1803,139 @@
     {
       "date": "2026-05-27",
       "project": "signature-agent-os",
-      "event": "Master Automation Stack defined: 5 build-once assets totaling 130hr \u2014 Master GHL Snapshot, Insurance Prompt Library, Brand Kit Extractor SMB mode, Content Engine Templates, Onboarding Pipeline + Self-Service Intake",
+      "event": "Master Automation Stack defined: 5 build-once assets totaling 130hr — Master GHL Snapshot, Insurance Prompt Library, Brand Kit Extractor SMB mode, Content Engine Templates, Onboarding Pipeline + Self-Service Intake",
       "type": "milestone"
     },
     {
       "date": "2026-05-27",
       "project": "signature-agent-os",
-      "event": "Signature Agent OS project officially launched \u2014 SMB/Insurance offering parallel to Brand Systems",
+      "event": "Signature Agent OS project officially launched — SMB/Insurance offering parallel to Brand Systems",
       "type": "launch"
     },
     {
       "date": "2026-04-25",
       "project": "marketplace",
-      "event": "Marketplace booking system shipped end-to-end. Provider directory, instant + quote booking flows, fee-only monetization ($35\u2013$300 per category), 2-tier Featured subscriptions ($49/$149), client rewards on booking ($10\u2013$50), master ambassador 5% override on platform fees. 4 edge functions deployed (charge-fee, setup-intent, featured-checkout, stripe-webhook patched).",
+      "event": "Marketplace booking system shipped end-to-end. Provider directory, instant + quote booking flows, fee-only monetization ($35–$300 per category), 2-tier Featured subscriptions ($49/$149), client rewards on booking ($10–$50), master ambassador 5% override on platform fees. 4 edge functions deployed (charge-fee, setup-intent, featured-checkout, stripe-webhook patched).",
       "type": "milestone"
     },
     {
       "date": "2026-04-24",
       "project": "growth-partner",
-      "event": "GP pipeline guardrails shipped \u2014 2 auto-triggers (activation on approval, deliverable assignment). 3 submitted clients backfilled to active in one SQL UPDATE. Future GP clients now self-activate when onboarding is approved; deliverables auto-route to their agent.",
+      "event": "GP pipeline guardrails shipped — 2 auto-triggers (activation on approval, deliverable assignment). 3 submitted clients backfilled to active in one SQL UPDATE. Future GP clients now self-activate when onboarding is approved; deliverables auto-route to their agent.",
       "type": "milestone"
     },
     {
       "date": "2026-04-24",
       "project": "growth-partner",
-      "event": "Fixed stuck GP client didib6789 (A&A Health & Wealth Solutions): activated enrollment, added weekly cron for gp-auto-content. Content was stalled since 2026-04-05 \u2014 auto-regeneration now scheduled for every Monday 02:00 UTC.",
+      "event": "Fixed stuck GP client didib6789 (A&A Health & Wealth Solutions): activated enrollment, added weekly cron for gp-auto-content. Content was stalled since 2026-04-05 — auto-regeneration now scheduled for every Monday 02:00 UTC.",
       "type": "fix"
     },
     {
       "date": "2026-04-24",
       "project": "rewards",
-      "event": "Audit cleanup: /ref/:code smart-redirect + Lovable\u2194GitHub sync for signature-brand-forge confirmed already done.",
+      "event": "Audit cleanup: /ref/:code smart-redirect + Lovable↔GitHub sync for signature-brand-forge confirmed already done.",
       "type": "housekeeping"
     },
     {
       "date": "2026-04-24",
       "project": "rewards",
-      "event": "Master ambassador tier shipped \u2014 5% override on downline gross, $1K/mo cap, 1-yr terms, hand-picked by admin. Schema + 4 RPCs + frontend + edge function all live.",
+      "event": "Master ambassador tier shipped — 5% override on downline gross, $1K/mo cap, 1-yr terms, hand-picked by admin. Schema + 4 RPCs + frontend + edge function all live.",
       "type": "milestone"
     },
     {
       "date": "2026-04-23",
       "project": "rewards",
-      "event": "square-payment-sync referral attribution verified end-to-end by Ken \u2014 ref_code is being read on purchase and conversion events fire into rewards_ledger as expected.",
+      "event": "square-payment-sync referral attribution verified end-to-end by Ken — ref_code is being read on purchase and conversion events fire into rewards_ledger as expected.",
       "type": "milestone"
     },
     {
       "date": "2026-04-24",
       "project": "ghl-integration",
-      "event": "Confirmed headshot-ghl-sync + square-payment-sync are live in production (HTTP 200 on edge function endpoints). d9289d5 has been deployed since 2026-04-20. GHL integration outcomes 1, 3, 4 all active \u2014 AI purchases auto-tag contacts, headshot completions auto-flag, AI Full/Premium buyers auto-upsert as GP prospects.",
+      "event": "Confirmed headshot-ghl-sync + square-payment-sync are live in production (HTTP 200 on edge function endpoints). d9289d5 has been deployed since 2026-04-20. GHL integration outcomes 1, 3, 4 all active — AI purchases auto-tag contacts, headshot completions auto-flag, AI Full/Premium buyers auto-upsert as GP prospects.",
       "type": "milestone"
     },
     {
       "date": "2026-04-24",
       "project": "rewards",
-      "event": "/admin/health page fully live \u2014 frontend swapped to supabase.rpc() calls, edge functions & supabase/functions/ deleted from repo. Admin can now one-click backfill referrals, sync ambassador/provider roles, recompute balance drift.",
+      "event": "/admin/health page fully live — frontend swapped to supabase.rpc() calls, edge functions & supabase/functions/ deleted from repo. Admin can now one-click backfill referrals, sync ambassador/provider roles, recompute balance drift.",
       "type": "milestone"
     },
     {
       "date": "2026-04-24",
       "project": "rewards",
-      "event": "Admin health backend deployed as Postgres RPCs (SECURITY DEFINER) instead of edge functions \u2014 4 functions + admin_health_log table live on stsowpflccehekknumkb. Frontend swap to supabase.rpc() in progress.",
+      "event": "Admin health backend deployed as Postgres RPCs (SECURITY DEFINER) instead of edge functions — 4 functions + admin_health_log table live on stsowpflccehekknumkb. Frontend swap to supabase.rpc() in progress.",
       "type": "milestone"
     },
     {
       "date": "2026-04-24",
       "project": "rewards",
-      "event": "Lovable prompt for /admin/health page written and saved (~/Desktop/signature-ops/lovable-admin-health-prompt.md). Ready to paste \u2014 builds 4-check health dashboard + 4 backfill edge functions + admin_health_log table.",
+      "event": "Lovable prompt for /admin/health page written and saved (~/Desktop/signature-ops/lovable-admin-health-prompt.md). Ready to paste — builds 4-check health dashboard + 4 backfill edge functions + admin_health_log table.",
       "type": "milestone"
     },
     {
       "date": "2026-04-24",
       "project": "rewards",
-      "event": "Backfill task verified complete \u2014 all 69 profiles have referral_code + 'client' referral_links row. No action needed; handle_new_user trigger already seeds both.",
+      "event": "Backfill task verified complete — all 69 profiles have referral_code + 'client' referral_links row. No action needed; handle_new_user trigger already seeds both.",
       "type": "milestone"
     },
     {
       "date": "2026-04-22",
       "project": "client-phyllis-inman",
-      "event": "Course content batch 1 shipped \u2014 Modules 1 & 2 lesson scripts (9 of 27) + course build tracker live at /course-content/. Scripts ready-to-film w/ recording guidance + workbook refs + pull quotes.",
+      "event": "Course content batch 1 shipped — Modules 1 & 2 lesson scripts (9 of 27) + course build tracker live at /course-content/. Scripts ready-to-film w/ recording guidance + workbook refs + pull quotes.",
       "type": "milestone"
     },
     {
       "date": "2026-04-22",
       "project": "client-phyllis-inman",
-      "event": "Flagship sales page shipped \u2014 12-section designed HTML at /sales-page.html, real photography, logomark, 2-tier pricing ($197 Core / $397 Family), accordion FAQ, 30-day guarantee seal. Deploy-ready for Kajabi.",
+      "event": "Flagship sales page shipped — 12-section designed HTML at /sales-page.html, real photography, logomark, 2-tier pricing ($197 Core / $397 Family), accordion FAQ, 30-day guarantee seal. Deploy-ready for Kajabi.",
       "type": "launch"
     },
     {
       "date": "2026-04-22",
       "project": "client-phyllis-inman",
-      "event": "Brand identity system shipped \u2014 logomark (plate + sprig), 3 wordmark variations (primary, horizontal, Inman Institute), P monogram, 7 downloadable SVG files. Full usage guide + clear-space rules live at /identity.html",
+      "event": "Brand identity system shipped — logomark (plate + sprig), 3 wordmark variations (primary, horizontal, Inman Institute), P monogram, 7 downloadable SVG files. Full usage guide + clear-space rules live at /identity.html",
       "type": "launch"
     },
     {
       "date": "2026-04-22",
       "project": "client-phyllis-inman",
-      "event": "Ebook trilogy COMPLETE \u2014 Raising Intuitive Eaters shipped (34 pp, 18 chapters, ages 3-16 playbooks, 30-day picky eating reset). Trilogy bundle spec at $79 saves $32. All 3 x $37 ebooks now Gumroad-ready.",
+      "event": "Ebook trilogy COMPLETE — Raising Intuitive Eaters shipped (34 pp, 18 chapters, ages 3-16 playbooks, 30-day picky eating reset). Trilogy bundle spec at $79 saves $32. All 3 x $37 ebooks now Gumroad-ready.",
       "type": "milestone"
     },
     {
       "date": "2026-04-22",
       "project": "client-phyllis-inman",
-      "event": "Eating Through Emotions ebook shipped \u2014 29 pages, 18 chapters, H.A.L.T.O.B.S. framework + 5-tool kit. Ebook 02 of 03 trilogy.",
+      "event": "Eating Through Emotions ebook shipped — 29 pages, 18 chapters, H.A.L.T.O.B.S. framework + 5-tool kit. Ebook 02 of 03 trilogy.",
       "type": "launch"
     },
     {
       "date": "2026-04-22",
       "project": "client-phyllis-inman",
-      "event": "Mindful Family Kitchen ebook shipped (42 pp, $37) \u2014 includes Part V bonus chapter on whole-food & organic swaps with Dirty Dozen guide + 10 total hero recipes.",
+      "event": "Mindful Family Kitchen ebook shipped (42 pp, $37) — includes Part V bonus chapter on whole-food & organic swaps with Dirty Dozen guide + 10 total hero recipes.",
       "type": "launch"
     },
     {
       "date": "2026-04-22",
       "project": "client-phyllis-inman",
-      "event": "Lead magnet 'The Peaceful Plate' designed PDF shipped \u2014 14 pages, real photography + 10 custom SVG illustrations, print-ready, downloadable from /peaceful-plate.html. Mobile-responsive.",
+      "event": "Lead magnet 'The Peaceful Plate' designed PDF shipped — 14 pages, real photography + 10 custom SVG illustrations, print-ready, downloadable from /peaceful-plate.html. Mobile-responsive.",
       "type": "launch"
     },
     {
       "date": "2026-04-22",
       "project": "client-phyllis-inman",
-      "event": "Client dashboard + interactive progress tracker live at /clients/phyllis/ \u2014 revenue calculator, product stack, 25-item content checklist with recommendations + topic bullets + localStorage progress persistence. 900+ topic bullets across all content.",
+      "event": "Client dashboard + interactive progress tracker live at /clients/phyllis/ — revenue calculator, product stack, 25-item content checklist with recommendations + topic bullets + localStorage progress persistence. 900+ topic bullets across all content.",
       "type": "launch"
     },
     {
       "date": "2026-04-22",
       "project": "client-phyllis-inman",
-      "event": "Brand kit palette updated in Supabase \u2014 primary_color shifted from gold to cream (#E8DCC8) per photography. App plan bumped pro + creative addon. App features now reflect GP-tier access.",
+      "event": "Brand kit palette updated in Supabase — primary_color shifted from gold to cream (#E8DCC8) per photography. App plan bumped pro + creative addon. App features now reflect GP-tier access.",
       "type": "fix"
     },
     {
       "date": "2026-04-19",
       "project": "crm-integration",
-      "event": "GHL integration UNBLOCKED \u2014 API keys live, H&B outbound sync built, cross-sync GP\u2194H&B wired, AI Full/Premium buyers now auto-flagged as GP prospects",
+      "event": "GHL integration UNBLOCKED — API keys live, H&B outbound sync built, cross-sync GP↔H&B wired, AI Full/Premium buyers now auto-flagged as GP prospects",
       "type": "milestone"
     },
     {
@@ -1975,25 +1947,25 @@
     {
       "date": "2026-04-19",
       "project": "rewards-ecosystem",
-      "event": "ELEVATED TO #1 PRIORITY \u2014 Ken directed focus on Client Rewards + Affiliate Program. Audit revealed 7 phases of migrations + 6 edge functions already in git but NOT applied to production Supabase.",
+      "event": "ELEVATED TO #1 PRIORITY — Ken directed focus on Client Rewards + Affiliate Program. Audit revealed 7 phases of migrations + 6 edge functions already in git but NOT applied to production Supabase.",
       "type": "milestone"
     },
     {
       "date": "2026-04-19",
       "project": "signature-branding-app",
-      "event": "Fulfillment Monitor admin panel live \u2014 stuck/partial-failure jobs auto-detected, admin alert emails, one-click retry",
+      "event": "Fulfillment Monitor admin panel live — stuck/partial-failure jobs auto-detected, admin alert emails, one-click retry",
       "type": "launch"
     },
     {
       "date": "2026-04-19",
       "project": "signature-branding-app",
-      "event": "CRITICAL BUG FIX: fulfillment silently completing with 2/150 images \u2014 rate-limit handling rewritten, status validation added, auto-chain fixed, gender bias in 4 styles corrected. Celeste Houston order recovered.",
+      "event": "CRITICAL BUG FIX: fulfillment silently completing with 2/150 images — rate-limit handling rewritten, status validation added, auto-chain fixed, gender bias in 4 styles corrected. Celeste Houston order recovered.",
       "type": "fix"
     },
     {
       "date": "2026-04-16",
       "project": "signature-branding-app",
-      "event": "Creative Studio upgraded \u2014 effects panel (shadow/glow/outline), gradient editor, 3 new shapes (star/arrow/diamond), text rotation + letter spacing",
+      "event": "Creative Studio upgraded — effects panel (shadow/glow/outline), gradient editor, 3 new shapes (star/arrow/diamond), text rotation + letter spacing",
       "type": "milestone"
     },
     {
@@ -2005,61 +1977,61 @@
     {
       "date": "2026-04-17",
       "project": "seo-strategy",
-      "event": "/industries/estheticians dedicated page \u2014 added to sitemap (was MISSING \u2014 Google couldn't index), ImageGallery + 29 ImageObject schema added to IndustryLandingPage @graph, per-image keyword-rich alt text live on all 3 slideshow positions",
+      "event": "/industries/estheticians dedicated page — added to sitemap (was MISSING — Google couldn't index), ImageGallery + 29 ImageObject schema added to IndustryLandingPage @graph, per-image keyword-rich alt text live on all 3 slideshow positions",
       "type": "launch"
     },
     {
       "date": "2026-04-17",
       "project": "seo-strategy",
-      "event": "/industries/beauty/estheticians sub-variant SEO upgrade \u2014 12 FAQs, dual aesthetician/esthetician spelling, ImageGallery schema, per-image alt text",
+      "event": "/industries/beauty/estheticians sub-variant SEO upgrade — 12 FAQs, dual aesthetician/esthetician spelling, ImageGallery schema, per-image alt text",
       "type": "launch"
     },
     {
       "date": "2026-04-17",
       "project": "seo-strategy",
-      "event": "SEO strategy COMPLETE \u2014 GMB content kit (8 markets, 750-char descriptions, Google Posts, Q&A seeds, review templates) + Backlink strategy (50+ directories, 4 outreach templates, PR pitches) shipped to seo-kit/",
+      "event": "SEO strategy COMPLETE — GMB content kit (8 markets, 750-char descriptions, Google Posts, Q&A seeds, review templates) + Backlink strategy (50+ directories, 4 outreach templates, PR pitches) shipped to seo-kit/",
       "type": "milestone"
     },
     {
       "date": "2026-04-16",
       "project": "seo-strategy",
-      "event": "Blog launched \u2014 8 cornerstone SEO articles published covering hairstylist, salon owner, real estate, local, and comparison content clusters (15,000+ words of content)",
+      "event": "Blog launched — 8 cornerstone SEO articles published covering hairstylist, salon owner, real estate, local, and comparison content clusters (15,000+ words of content)",
       "type": "milestone"
     },
     {
       "date": "2026-04-16",
       "project": "seo-strategy",
-      "event": "SEO overhaul shipped \u2014 beauty page upgraded for paid ads: 12 FAQs, @graph schema, 4 PPC sub-variants (salon-owners/hairstylists/estheticians/nail-techs)",
+      "event": "SEO overhaul shipped — beauty page upgraded for paid ads: 12 FAQs, @graph schema, 4 PPC sub-variants (salon-owners/hairstylists/estheticians/nail-techs)",
       "type": "milestone"
     },
     {
       "date": "2026-04-16",
       "project": "seo-strategy",
-      "event": "Sitewide technical SEO \u2014 index.html preconnects, noscript fallback, Organization schema, sitemap rebuild with 21 industries + image/video extensions",
+      "event": "Sitewide technical SEO — index.html preconnects, noscript fallback, Organization schema, sitemap rebuild with 21 industries + image/video extensions",
       "type": "launch"
     },
     {
       "date": "2026-04-16",
       "project": "signature-branding-app",
-      "event": "Template library expanded to 51 \u2014 IG Feed, IG Story, Facebook, LinkedIn, YouTube variants across 7 industries",
+      "event": "Template library expanded to 51 — IG Feed, IG Story, Facebook, LinkedIn, YouTube variants across 7 industries",
       "type": "milestone"
     },
     {
       "date": "2026-04-16",
       "project": "signature-branding-app",
-      "event": "17 industry templates seeded \u2014 Real Estate, Coach, Restaurant, Fitness, Speaker, Beauty, Photographer (IG + LinkedIn)",
+      "event": "17 industry templates seeded — Real Estate, Coach, Restaurant, Fitness, Speaker, Beauty, Photographer (IG + LinkedIn)",
       "type": "launch"
     },
     {
       "date": "2026-04-16",
       "project": "signature-branding-app",
-      "event": "3 AI agents built \u2014 Brand Designer, Template Factory, Content Scheduler \u2014 all as Supabase edge functions",
+      "event": "3 AI agents built — Brand Designer, Template Factory, Content Scheduler — all as Supabase edge functions",
       "type": "milestone"
     },
     {
       "date": "2026-04-16",
       "project": "signature-branding-app",
-      "event": "AI Designer panel wired into Creative Studio \u2014 describe what you want, AI builds it",
+      "event": "AI Designer panel wired into Creative Studio — describe what you want, AI builds it",
       "type": "launch"
     },
     {
@@ -2071,7 +2043,7 @@
     {
       "date": "2026-04-16",
       "project": "signature-branding-app",
-      "event": "Template variant previewer built \u2014 expand any template to see all styles before selecting",
+      "event": "Template variant previewer built — expand any template to see all styles before selecting",
       "type": "launch"
     },
     {
@@ -2083,13 +2055,13 @@
     {
       "date": "2026-04-12",
       "project": "campaign-system",
-      "event": "Campaign engine first run \u2014 48 clients auto-enrolled in reactivation-winback",
+      "event": "Campaign engine first run — 48 clients auto-enrolled in reactivation-winback",
       "type": "milestone"
     },
     {
       "date": "2026-04-12",
       "project": "campaign-system",
-      "event": "Campaign engine edge function deployed and tested \u2014 segments, enrollments, email delivery, conversion detection",
+      "event": "Campaign engine edge function deployed and tested — segments, enrollments, email delivery, conversion detection",
       "type": "launch"
     },
     {
@@ -2101,19 +2073,19 @@
     {
       "date": "2026-04-12",
       "project": "campaign-system",
-      "event": "Campaign automation tables deployed \u2014 5 tables with RLS, triggers, 5 seed segments",
+      "event": "Campaign automation tables deployed — 5 tables with RLS, triggers, 5 seed segments",
       "type": "launch"
     },
     {
       "date": "2026-04-12",
       "project": "campaign-system",
-      "event": "Full autonomous campaign system built \u2014 strategy, 50+ ad variants, 30-day calendar, 7 niche playbooks, 3 scheduled agents",
+      "event": "Full autonomous campaign system built — strategy, 50+ ad variants, 30-day calendar, 7 niche playbooks, 3 scheduled agents",
       "type": "launch"
     },
     {
       "date": "2026-04-10",
       "project": "project-tracker",
-      "event": "API Cost Tracker panel added \u2014 tracks all service spend with budget alerts",
+      "event": "API Cost Tracker panel added — tracks all service spend with budget alerts",
       "type": "launch"
     },
     {
@@ -2125,7 +2097,7 @@
     {
       "date": "2026-04-10",
       "project": "seo-strategy",
-      "event": "SEO Strategy project added \u2014 targeting organic growth across all markets",
+      "event": "SEO Strategy project added — targeting organic growth across all markets",
       "type": "launch"
     },
     {
@@ -2137,7 +2109,7 @@
     {
       "date": "2026-04-08",
       "project": "rewards-ecosystem",
-      "event": "Rewards architecture finalized \u2014 7-function ecosystem plan approved",
+      "event": "Rewards architecture finalized — 7-function ecosystem plan approved",
       "type": "milestone"
     },
     {
@@ -2149,31 +2121,31 @@
     {
       "date": "2026-04-05",
       "project": "orchestration-layer",
-      "event": "All 3 automation layers operational \u2014 Square sync, GP pipeline, content pipeline",
+      "event": "All 3 automation layers operational — Square sync, GP pipeline, content pipeline",
       "type": "milestone"
     },
     {
       "date": "2026-04-05",
       "project": "signature-branding-app",
-      "event": "Creative Studio & Templates fixed \u2014 V2 default, brand kit auto-load",
+      "event": "Creative Studio & Templates fixed — V2 default, brand kit auto-load",
       "type": "fix"
     },
     {
       "date": "2026-04-05",
       "project": "orchestration-layer",
-      "event": "Content pipeline live \u2014 140 items generated for 6 GP clients",
+      "event": "Content pipeline live — 140 items generated for 6 GP clients",
       "type": "launch"
     },
     {
       "date": "2026-04-05",
       "project": "orchestration-layer",
-      "event": "GP Pipeline Engine deployed \u2014 166 deliverables, health scores running",
+      "event": "GP Pipeline Engine deployed — 166 deliverables, health scores running",
       "type": "launch"
     },
     {
       "date": "2026-04-04",
       "project": "orchestration-layer",
-      "event": "Square Revenue Sync deployed \u2014 130 payments ($15,443) synced",
+      "event": "Square Revenue Sync deployed — 130 payments ($15,443) synced",
       "type": "launch"
     },
     {
@@ -2185,13 +2157,13 @@
     {
       "date": "2026-04-03",
       "project": "daily-ops-agent",
-      "event": "Daily ops report fully operational \u2014 launchd job at 8 AM",
+      "event": "Daily ops report fully operational — launchd job at 8 AM",
       "type": "launch"
     },
     {
       "date": "2026-04-03",
       "project": "signature-branding-app",
-      "event": "Email/Nurture system fixed \u2014 direct signup funnel added",
+      "event": "Email/Nurture system fixed — direct signup funnel added",
       "type": "fix"
     }
   ]
