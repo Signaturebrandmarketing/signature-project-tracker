@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-12T19:48:27.727387Z",
-  "updatedBy": "Claude (tracker-sync)",
+  "lastUpdated": "2026-12-12T19:48:42.869955Z",
+  "updatedBy": "Claude (Ken: today's booking work)",
   "target": 95,
   "actionItems": [
     {
@@ -1402,9 +1402,9 @@
       "name": "Signature LiveLoop™",
       "status": "active",
       "health": "healthy",
-      "now": "Live with paying clients. The client progress board and stuck alerts went live 12/10; Stacy is starting setup. The content series records 12/16–17.",
+      "now": "Live with paying clients. The client progress board and stuck alerts went live 12/10; Stacy is starting setup. The content series records 12/16–17. Authentic Session booking opened 12/12: every other Tuesday from 1/12, studio or Zoom.",
       "description": "Editorial personal branding for high-end brands: images, video, voice, posts and captions, every week.",
-      "lastActivity": "2026-12-10",
+      "lastActivity": "2026-12-12",
       "link": "https://signaturebranding.app/liveloop"
     },
     {
@@ -1432,9 +1432,9 @@
       "name": "Headshot Events · Kenneth Lamor",
       "status": "active",
       "health": "needs-attention",
-      "now": "Kenneth Lamor headshot posts run through 12/31. January’s events (30 sessions) still need to be mapped out.",
+      "now": "Our own booking is LIVE on signatureheadshotevent.com (12/12): any number of sessions, deposit or pay in full, one checkout, all in our GHL. January events are open: Sat 1/2 Winter Haven, Sat 1/9 Orlando, Sat 1/23 Tampa (45 sessions). Kenneth Lamor headshot posts run through 12/31.",
       "description": "Kenneth Lamor headshots and the events that bring in new clients.",
-      "lastActivity": "2026-12-10",
+      "lastActivity": "2026-12-12",
       "link": "https://kennethlamor.com"
     },
     {
@@ -1556,6 +1556,16 @@
     }
   ],
   "timeline": [
+    {
+      "date": "2026-12-12",
+      "project": "Booking & Calls",
+      "entry": "Every booking link now opens a branded dark-and-gold page: the Authentic Session, Brain Dump, 15 minutes, Brand Assessment Call and the complimentary brand assessment. Website and app buttons were switched, 'free' became 'complimentary', and each call sends a matching 'You're booked' email plus reminders the day before and an hour before. A real test booking passed. All calls and both demos are closed 12/24, 12/25, 12/31 and 1/1; the Brand Assessment Call now starts at 10 AM."
+    },
+    {
+      "date": "2026-12-12",
+      "project": "Headshot Events",
+      "entry": "Headshot event booking rebuilt from scratch in our own GHL after leaving the old partner system. signatureheadshotevent.com now takes bookings directly: clients pick any number of sessions, pay a deposit or in full, and check out once. A live paid test passed. January's Saturday events in Winter Haven, Orlando and Tampa are open."
+    },
     {
       "date": "2026-12-10",
       "project": "Project Tracker",
