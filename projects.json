@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-12T19:48:42.869955Z",
-  "updatedBy": "Claude (Ken: today's booking work)",
+  "lastUpdated": "2026-12-12T19:52:39.322390Z",
+  "updatedBy": "Claude (tracker-sync)",
   "target": 95,
   "actionItems": [
     {
@@ -1050,6 +1050,58 @@
       "status": "done",
       "doneAt": "2026-12-12T20:00:00+00:00",
       "src_section": "week"
+    },
+    {
+      "id": "hse-reminders-0102",
+      "title": "Headshot events: reminder emails before the first event (Sat 1/2)",
+      "description": "Day before + morning of, one per order, with the balance due for deposit orders.",
+      "category": "ezra",
+      "priority": "low",
+      "src_section": "ezra",
+      "status": "pending",
+      "who": "ezra",
+      "due": "2026-12-28",
+      "dueEnd": "",
+      "time": ""
+    },
+    {
+      "id": "hse-next-phases",
+      "title": "Headshot rebuild: next phases (kiosk, inbox + comments, tracking, after the event)",
+      "description": "Check-in kiosk in the app, Facebook/Instagram inbox + comment replies, pixel + UTMs, after-event follow-up. Ken picks the order.",
+      "category": "decide",
+      "priority": "medium",
+      "src_section": "decide",
+      "status": "pending",
+      "who": "both",
+      "due": "",
+      "dueEnd": "",
+      "time": ""
+    },
+    {
+      "id": "hse-old-domain-records",
+      "title": "headshots-branding.com: old partner email + site records",
+      "description": "Email and one subdomain still point at the old partner's system. Remove or repoint.",
+      "category": "decide",
+      "priority": "medium",
+      "src_section": "decide",
+      "status": "pending",
+      "who": "you",
+      "due": "",
+      "dueEnd": "",
+      "time": ""
+    },
+    {
+      "id": "authentic-2028-dates",
+      "title": "Authentic Session: add the 2028 Tuesdays",
+      "description": "Open dates run through 12/21/2027.",
+      "category": "later",
+      "priority": "low",
+      "src_section": "later",
+      "status": "pending",
+      "who": "ezra",
+      "due": "2027-12-01",
+      "dueEnd": "",
+      "time": ""
     },
     {
       "id": "done-1210-agreement",
