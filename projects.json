@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-12T21:41:11.939490Z",
+  "lastUpdated": "2026-12-12T21:43:26.723128Z",
   "updatedBy": "Claude (tracker-sync)",
   "target": 95,
   "actionItems": [
@@ -1094,14 +1094,15 @@
       "id": "hse-square-refund-1212",
       "title": "Refund the Square test payment in the Square app",
       "description": "The kiosk test from 12/12: Transactions → the test payment → Issue Refund.",
-      "category": "now",
+      "category": "done",
       "priority": "critical",
-      "src_section": "today",
-      "status": "pending",
       "who": "you",
       "due": "2026-12-12",
       "dueEnd": "",
-      "time": ""
+      "time": "",
+      "status": "done",
+      "doneAt": "2026-12-12T22:05:00+00:00",
+      "src_section": "today"
     },
     {
       "id": "done-1210-agreement",
