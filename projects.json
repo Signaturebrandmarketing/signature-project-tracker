@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-11T17:05:48.704911Z",
+  "lastUpdated": "2026-12-12T02:05:11.640906Z",
   "updatedBy": "Claude (tracker-sync)",
   "target": 95,
   "actionItems": [
@@ -188,7 +188,7 @@
     {
       "id": "d-mc-0114-invite-ads",
       "title": "Masterclass 1/21: ads start after Christmas",
-      "description": "About $25/day 12/28–1/13; creative by Mon 12/21. The invite emails are already scheduled for 1/5–1/7.",
+      "description": "Class is Thu 1/21. Ads about 12/28–1/20, ad video due Mon 12/21. Invite emails go 1/12–1/14; last call 1/18–1/20.",
       "category": "decide",
       "priority": "high",
       "who": "you",
@@ -552,7 +552,7 @@
     {
       "id": "mc-lastcall-0110",
       "title": "Sun 1/17: tag + schedule masterclass last call",
-      "description": "Sends Mon 1/11–Wed 1/13 to people who haven't registered.",
+      "description": "Sends Mon 1/18–Wed 1/20 to people who haven't registered.",
       "category": "later",
       "priority": "medium",
       "who": "ezra",
@@ -565,15 +565,15 @@
     {
       "id": "mc-wording-review",
       "title": "Review the masterclass + follow-up email wording",
-      "description": "One page with all 12 messages. Changes are easy through Mon 1/4. Nothing reaches a real person before this.",
-      "category": "later",
+      "description": "One page with all the messages on Wed 12/30. Changes are easy through Mon 1/11. Nothing reaches a real person before this.",
+      "category": "decide",
       "priority": "high",
       "who": "both",
       "due": "2026-12-30",
       "dueEnd": "",
       "time": "11 AM",
       "status": "pending",
-      "src_section": "later"
+      "src_section": "decide"
     },
     {
       "id": "o-anna",
@@ -695,7 +695,7 @@
     {
       "id": "stacy-kit",
       "title": "Stacy: watch her start LiveLoop setup",
-      "description": "Setup note sent 12/10. The 9 AM stuck-client email flags her if she doesn't start, and the automatic weekday nudge goes to her too.",
+      "description": "Setup note sent 12/10. The 9 AM stuck-client email flags her if she doesn't start; weekday nudges go to her too.",
       "category": "week",
       "priority": "medium",
       "who": "both",
@@ -743,6 +743,19 @@
       "time": "",
       "status": "pending",
       "src_section": "later"
+    },
+    {
+      "id": "tag-chi-ife-1215",
+      "title": "Tag Chi-Ife on her announcement post (Tue 12/15, 10 AM)",
+      "description": "Card + 8 slides go out at 10 AM on the SBM Instagram, SBM Facebook and KL LinkedIn page. Tag her in each app after it posts.",
+      "category": "week",
+      "priority": "high",
+      "who": "you",
+      "due": "2026-12-15",
+      "dueEnd": "",
+      "time": "10:00 AM",
+      "status": "pending",
+      "src_section": "week"
     },
     {
       "id": "yadira-open",
@@ -825,62 +838,6 @@
       "time": "",
       "status": "done",
       "doneAt": "2026-12-09T02:13:00+00:00",
-      "src_section": ""
-    },
-    {
-      "id": "done-reels-1208",
-      "title": "Harts Harbor: 15 Hard Hat Tour reels delivered",
-      "description": "",
-      "category": "done",
-      "priority": "medium",
-      "who": "ezra",
-      "due": "2026-12-08",
-      "dueEnd": "",
-      "time": "",
-      "status": "done",
-      "doneAt": "2026-12-08T23:00:00+00:00",
-      "src_section": ""
-    },
-    {
-      "id": "done-stacy-1208",
-      "title": "Stacy's payment glitch fixed and account set up",
-      "description": "",
-      "category": "done",
-      "priority": "low",
-      "who": "",
-      "due": "2026-12-08",
-      "dueEnd": "",
-      "time": "",
-      "status": "done",
-      "doneAt": "2026-12-08T23:50:00+00:00",
-      "src_section": ""
-    },
-    {
-      "id": "done-stylist-1208",
-      "title": "Style suggestions + 'What you have' box live",
-      "description": "",
-      "category": "done",
-      "priority": "low",
-      "who": "",
-      "due": "2026-12-08",
-      "dueEnd": "",
-      "time": "",
-      "status": "done",
-      "doneAt": "2026-12-09T01:55:00+00:00",
-      "src_section": ""
-    },
-    {
-      "id": "done-yadira-1208",
-      "title": "Yadira's 3 comped styles generated",
-      "description": "",
-      "category": "done",
-      "priority": "low",
-      "who": "",
-      "due": "2026-12-08",
-      "dueEnd": "",
-      "time": "",
-      "status": "done",
-      "doneAt": "2026-12-09T00:52:00+00:00",
       "src_section": ""
     },
     {
@@ -1080,34 +1037,6 @@
       "src_section": ""
     },
     {
-      "id": "l-mc-ads",
-      "title": "Masterclass ads: folded into the go-or-move decision",
-      "description": "",
-      "category": "done",
-      "priority": "low",
-      "who": "",
-      "due": "2026-12-08",
-      "dueEnd": "",
-      "time": "",
-      "status": "done",
-      "doneAt": "2026-12-08T22:00:00+00:00",
-      "src_section": ""
-    },
-    {
-      "id": "l-mc-creative",
-      "title": "Masterclass ad creative: folded into the decision",
-      "description": "",
-      "category": "done",
-      "priority": "low",
-      "who": "",
-      "due": "2026-12-08",
-      "dueEnd": "",
-      "time": "",
-      "status": "done",
-      "doneAt": "2026-12-08T22:00:00+00:00",
-      "src_section": ""
-    },
-    {
       "id": "l-toni-email",
       "title": "Toni's client announcement email sent",
       "description": "",
@@ -1147,6 +1076,20 @@
       "time": "",
       "status": "done",
       "doneAt": "2026-12-11T15:30:00+00:00",
+      "src_section": ""
+    },
+    {
+      "id": "done-chi-ife-1211",
+      "title": "Chi-Ife = face of Afro-Luxe: card live, packet sent, announcement scheduled",
+      "description": "Afro-Luxe card + full-screen photo live; promo videos color-fixed; her packet delivered; announcement set for Tue 12/15.",
+      "category": "done",
+      "priority": "low",
+      "who": "ezra",
+      "due": "2026-12-11",
+      "dueEnd": "",
+      "time": "",
+      "status": "done",
+      "doneAt": "2026-12-11T21:30:00+00:00",
       "src_section": ""
     },
     {
@@ -1218,32 +1161,6 @@
       "status": "done",
       "doneAt": "2026-12-10T22:00:00+00:00",
       "src_section": ""
-    },
-    {
-      "id": "tag-chi-ife-1215",
-      "title": "Tag Chi-Ife on her announcement post (Tue 12/15, 10 AM)",
-      "description": "Card + 8 slides go out at 10 AM on the SBM Instagram, SBM Facebook and KL LinkedIn page. Tag her in each app after it posts.",
-      "category": "week",
-      "priority": "high",
-      "who": "you",
-      "due": "2026-12-15",
-      "dueEnd": "",
-      "time": "10:00 AM",
-      "status": "pending",
-      "src_section": "week"
-    },
-    {
-      "id": "done-chi-ife-1211",
-      "title": "Chi-Ife = face of Afro-Luxe: card live, packet sent, announcement scheduled",
-      "description": "Afro-Luxe card + full-screen photo live; promo videos color-fixed; her packet delivered; announcement set for Tue 12/15.",
-      "category": "done",
-      "priority": "low",
-      "who": "ezra",
-      "due": "2026-12-11",
-      "dueEnd": "",
-      "time": "",
-      "status": "done",
-      "src_section": "done"
     }
   ],
   "costs": {
