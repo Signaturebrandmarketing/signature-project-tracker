@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-12T17:05:20.778773Z",
+  "lastUpdated": "2026-12-12T19:48:27.727387Z",
   "updatedBy": "Claude (tracker-sync)",
   "target": 95,
   "actionItems": [
@@ -657,13 +657,14 @@
       "id": "plan-jan-headshots",
       "title": "Map out January headshot events (30 sessions)",
       "description": "Feeds January's target: 30 headshot clients, 15 new ambassadors.",
-      "category": "now",
+      "category": "done",
       "priority": "critical",
       "who": "both",
-      "due": "2026-12-01",
-      "dueEnd": "2026-12-07",
+      "due": "2026-12-12",
+      "dueEnd": "",
       "time": "",
-      "status": "pending",
+      "status": "done",
+      "doneAt": "2026-12-12T20:00:00+00:00",
       "src_section": "later"
     },
     {
@@ -841,20 +842,6 @@
       "src_section": ""
     },
     {
-      "id": "ensali-post",
-      "title": "Ensali + Tameji posts and client emails rescheduled",
-      "description": "",
-      "category": "done",
-      "priority": "low",
-      "who": "ezra",
-      "due": "2026-12-09",
-      "dueEnd": "",
-      "time": "",
-      "status": "done",
-      "doneAt": "2026-12-09T17:34:03+00:00",
-      "src_section": ""
-    },
-    {
       "id": "ezra-ghl-checks-1118",
       "title": "GHL catch-up done; Google review workflow live",
       "description": "",
@@ -908,20 +895,6 @@
       "time": "",
       "status": "done",
       "doneAt": "2026-12-10T22:30:00+00:00",
-      "src_section": ""
-    },
-    {
-      "id": "l-toni-email",
-      "title": "Toni's client announcement email sent",
-      "description": "",
-      "category": "done",
-      "priority": "low",
-      "who": "",
-      "due": "2026-12-09",
-      "dueEnd": "",
-      "time": "",
-      "status": "done",
-      "doneAt": "2026-12-09T17:34:03+00:00",
       "src_section": ""
     },
     {
@@ -995,20 +968,6 @@
       "src_section": ""
     },
     {
-      "id": "shanita-ghl",
-      "title": "Shanita's social accounts connected in LiveLoop",
-      "description": "",
-      "category": "done",
-      "priority": "low",
-      "who": "",
-      "due": "2026-12-09",
-      "dueEnd": "",
-      "time": "",
-      "status": "done",
-      "doneAt": "2026-12-09T17:50:00+00:00",
-      "src_section": ""
-    },
-    {
       "id": "stripe-sessions",
       "title": "Stripe test checkouts every 15 min: fixed",
       "description": "",
@@ -1020,34 +979,6 @@
       "time": "",
       "status": "done",
       "doneAt": "2026-12-10T21:45:00+00:00",
-      "src_section": ""
-    },
-    {
-      "id": "tameji-post",
-      "title": "Tameji's post and client email rescheduled",
-      "description": "",
-      "category": "done",
-      "priority": "low",
-      "who": "",
-      "due": "2026-12-09",
-      "dueEnd": "",
-      "time": "",
-      "status": "done",
-      "doneAt": "2026-12-09T17:34:03+00:00",
-      "src_section": ""
-    },
-    {
-      "id": "thisisit-verify",
-      "title": "'This is it' email wave 2 checked",
-      "description": "",
-      "category": "done",
-      "priority": "low",
-      "who": "",
-      "due": "2026-12-09",
-      "dueEnd": "",
-      "time": "",
-      "status": "done",
-      "doneAt": "2026-12-09T17:34:03+00:00",
       "src_section": ""
     },
     {
@@ -1063,6 +994,62 @@
       "status": "done",
       "doneAt": "2026-12-10T21:50:00+00:00",
       "src_section": ""
+    },
+    {
+      "id": "done-hse-booking-1212",
+      "title": "Headshot event booking: our own booking on signatureheadshotevent.com is LIVE",
+      "description": "Booking moved off the old partner system into our own GHL: any number of sessions, deposit or pay in full, one checkout. Live test passed.",
+      "category": "done",
+      "priority": "low",
+      "who": "both",
+      "due": "2026-12-12",
+      "dueEnd": "",
+      "time": "",
+      "status": "done",
+      "doneAt": "2026-12-12T20:00:00+00:00",
+      "src_section": "week"
+    },
+    {
+      "id": "done-booking-pages-1212",
+      "title": "Branded booking pages: 5 live, every booking button points to them",
+      "description": "Dark and gold pages for the Authentic Session, Brain Dump, 15 minutes, Brand Assessment Call and the complimentary brand assessment; website and app buttons switched; 'free' is now 'complimentary'.",
+      "category": "done",
+      "priority": "low",
+      "who": "ezra",
+      "due": "2026-12-12",
+      "dueEnd": "",
+      "time": "",
+      "status": "done",
+      "doneAt": "2026-12-12T20:00:00+00:00",
+      "src_section": "week"
+    },
+    {
+      "id": "done-call-emails-1212",
+      "title": "Call emails: dark and gold confirmations + reminders on all 5 calls",
+      "description": "'You're booked' right away, reminders the day before and an hour before, first-name greeting. Real test booking passed.",
+      "category": "done",
+      "priority": "low",
+      "who": "ezra",
+      "due": "2026-12-12",
+      "dueEnd": "",
+      "time": "",
+      "status": "done",
+      "doneAt": "2026-12-12T20:00:00+00:00",
+      "src_section": "week"
+    },
+    {
+      "id": "done-holiday-close-1212",
+      "title": "Calendars closed 12/24, 12/25, 12/31 and 1/1",
+      "description": "Every call and both demos blocked those days. The Brand Assessment Call now starts at 10 AM.",
+      "category": "done",
+      "priority": "low",
+      "who": "ezra",
+      "due": "2026-12-12",
+      "dueEnd": "",
+      "time": "",
+      "status": "done",
+      "doneAt": "2026-12-12T20:00:00+00:00",
+      "src_section": "week"
     },
     {
       "id": "done-1210-agreement",
