@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-12T21:43:26.723128Z",
+  "lastUpdated": "2026-12-13T02:05:34.525446Z",
   "updatedBy": "Claude (tracker-sync)",
   "target": 95,
   "actionItems": [
@@ -15,6 +15,19 @@
       "time": "",
       "status": "pending",
       "src_section": "week"
+    },
+    {
+      "id": "authentic-2028-dates",
+      "title": "Authentic Session: add the 2028 Tuesdays",
+      "description": "Open dates run through 12/21/2027.",
+      "category": "later",
+      "priority": "low",
+      "src_section": "later",
+      "status": "pending",
+      "who": "ezra",
+      "due": "2027-12-01",
+      "dueEnd": "",
+      "time": ""
     },
     {
       "id": "award-balance-dec",
@@ -314,6 +327,32 @@
       "time": "Later today",
       "status": "pending",
       "src_section": "week"
+    },
+    {
+      "id": "hse-next-phases",
+      "title": "Headshot rebuild: next phases (inbox + comments, tracking, after the event)",
+      "description": "Phase 2 (check-in kiosk in the app) done 12/12. Next: Facebook/Instagram inbox + comment replies, pixel + UTMs, after-event follow-up. Ken picks the order.",
+      "category": "decide",
+      "priority": "medium",
+      "src_section": "decide",
+      "status": "pending",
+      "who": "both",
+      "due": "",
+      "dueEnd": "",
+      "time": ""
+    },
+    {
+      "id": "hse-old-domain-records",
+      "title": "headshots-branding.com: old partner email + site records",
+      "description": "Email, one subdomain and the old kiosk still point at the old partner's system. Remove or repoint.",
+      "category": "decide",
+      "priority": "medium",
+      "src_section": "decide",
+      "status": "pending",
+      "who": "you",
+      "due": "",
+      "dueEnd": "",
+      "time": ""
     },
     {
       "id": "ip-trademark-review",
@@ -654,20 +693,6 @@
       "src_section": "threads"
     },
     {
-      "id": "plan-jan-headshots",
-      "title": "Map out January headshot events (30 sessions)",
-      "description": "Feeds January's target: 30 headshot clients, 15 new ambassadors.",
-      "category": "done",
-      "priority": "critical",
-      "who": "both",
-      "due": "2026-12-12",
-      "dueEnd": "",
-      "time": "",
-      "status": "done",
-      "doneAt": "2026-12-12T20:00:00+00:00",
-      "src_section": "later"
-    },
-    {
       "id": "senior-care-next",
       "title": "Senior care prospects: pick who to approach first",
       "description": "Report done 12/4 with a top 5. Check for overlap with Award Care's markets first.",
@@ -979,7 +1004,7 @@
       "time": "",
       "status": "done",
       "doneAt": "2026-12-12T20:00:00+00:00",
-      "src_section": "week"
+      "src_section": ""
     },
     {
       "id": "done-booking-pages-1212",
@@ -993,7 +1018,7 @@
       "time": "",
       "status": "done",
       "doneAt": "2026-12-12T20:00:00+00:00",
-      "src_section": "week"
+      "src_section": ""
     },
     {
       "id": "done-call-emails-1212",
@@ -1007,7 +1032,7 @@
       "time": "",
       "status": "done",
       "doneAt": "2026-12-12T20:00:00+00:00",
-      "src_section": "week"
+      "src_section": ""
     },
     {
       "id": "done-holiday-close-1212",
@@ -1021,7 +1046,7 @@
       "time": "",
       "status": "done",
       "doneAt": "2026-12-12T20:00:00+00:00",
-      "src_section": "week"
+      "src_section": ""
     },
     {
       "id": "hse-reminders-0102",
@@ -1035,60 +1060,7 @@
       "time": "",
       "status": "done",
       "doneAt": "2026-12-12T21:40:00+00:00",
-      "src_section": "ezra"
-    },
-    {
-      "id": "hse-next-phases",
-      "title": "Headshot rebuild: next phases (inbox + comments, tracking, after the event)",
-      "description": "Phase 2 (check-in kiosk in the app) done 12/12. Next: Facebook/Instagram inbox + comment replies, pixel + UTMs, after-event follow-up. Ken picks the order.",
-      "category": "decide",
-      "priority": "medium",
-      "src_section": "decide",
-      "status": "pending",
-      "who": "both",
-      "due": "",
-      "dueEnd": "",
-      "time": ""
-    },
-    {
-      "id": "hse-old-domain-records",
-      "title": "headshots-branding.com: old partner email + site records",
-      "description": "Email, one subdomain and the old kiosk still point at the old partner's system. Remove or repoint.",
-      "category": "decide",
-      "priority": "medium",
-      "src_section": "decide",
-      "status": "pending",
-      "who": "you",
-      "due": "",
-      "dueEnd": "",
-      "time": ""
-    },
-    {
-      "id": "authentic-2028-dates",
-      "title": "Authentic Session: add the 2028 Tuesdays",
-      "description": "Open dates run through 12/21/2027.",
-      "category": "later",
-      "priority": "low",
-      "src_section": "later",
-      "status": "pending",
-      "who": "ezra",
-      "due": "2027-12-01",
-      "dueEnd": "",
-      "time": ""
-    },
-    {
-      "id": "done-hse-kiosk-1212",
-      "title": "Event check-in kiosk LIVE in the app",
-      "description": "Check-in, add AI, pay by card QR or the Square app (live test passed), or record cash. Stays current when left open.",
-      "category": "done",
-      "priority": "low",
-      "who": "both",
-      "due": "2026-12-12",
-      "dueEnd": "",
-      "time": "",
-      "status": "done",
-      "doneAt": "2026-12-12T21:40:00+00:00",
-      "src_section": "week"
+      "src_section": ""
     },
     {
       "id": "hse-square-refund-1212",
@@ -1102,7 +1074,35 @@
       "time": "",
       "status": "done",
       "doneAt": "2026-12-12T22:05:00+00:00",
-      "src_section": "today"
+      "src_section": ""
+    },
+    {
+      "id": "done-hse-kiosk-1212",
+      "title": "Event check-in kiosk LIVE in the app",
+      "description": "Check-in, add AI, pay by card QR or the Square app (live test passed), or record cash. Stays current when left open.",
+      "category": "done",
+      "priority": "low",
+      "who": "both",
+      "due": "2026-12-12",
+      "dueEnd": "",
+      "time": "",
+      "status": "done",
+      "doneAt": "2026-12-12T21:40:00+00:00",
+      "src_section": ""
+    },
+    {
+      "id": "plan-jan-headshots",
+      "title": "Map out January headshot events (30 sessions)",
+      "description": "Feeds January's target: 30 headshot clients, 15 new ambassadors.",
+      "category": "done",
+      "priority": "critical",
+      "who": "both",
+      "due": "2026-12-12",
+      "dueEnd": "",
+      "time": "",
+      "status": "done",
+      "doneAt": "2026-12-12T20:00:00+00:00",
+      "src_section": ""
     },
     {
       "id": "done-1210-agreement",
