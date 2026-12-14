@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-13T22:22:08.072751Z",
+  "lastUpdated": "2026-12-14T02:05:04.990494Z",
   "updatedBy": "Claude (tracker-sync)",
   "target": 95,
   "actionItems": [
@@ -389,7 +389,7 @@
       "who": "you",
       "due": "",
       "dueEnd": "",
-      "time": "",
+      "time": "4 PM",
       "status": "pending",
       "src_section": "threads"
     },
@@ -797,34 +797,6 @@
       "src_section": "threads"
     },
     {
-      "id": "creative-studio-decide",
-      "title": "Creative Studio retired and removed from the app",
-      "description": "",
-      "category": "done",
-      "priority": "medium",
-      "who": "both",
-      "due": "2026-12-10",
-      "dueEnd": "",
-      "time": "",
-      "status": "done",
-      "doneAt": "2026-12-10T23:00:00+00:00",
-      "src_section": ""
-    },
-    {
-      "id": "d-multibrand",
-      "title": "Multi-brand accounts: wait until a client asks",
-      "description": "",
-      "category": "done",
-      "priority": "low",
-      "who": "you",
-      "due": "2026-12-10",
-      "dueEnd": "",
-      "time": "",
-      "status": "done",
-      "doneAt": "2026-12-10T23:00:00+00:00",
-      "src_section": ""
-    },
-    {
       "id": "done-booking-pages-1212",
       "title": "Branded booking pages: 5 live, every booking button points to them",
       "description": "Dark and gold pages for the Authentic Session, Brain Dump, 15 minutes, Brand Assessment Call and the complimentary brand assessment; website and app buttons switched; 'free' is now 'complimentary'.",
@@ -934,20 +906,6 @@
       "time": "",
       "status": "done",
       "doneAt": "2026-12-12T22:05:00+00:00",
-      "src_section": ""
-    },
-    {
-      "id": "l-kl-refill",
-      "title": "16 Kenneth Lamor headshot posts scheduled (Jan–Feb)",
-      "description": "",
-      "category": "done",
-      "priority": "medium",
-      "who": "ezra",
-      "due": "2026-12-10",
-      "dueEnd": "",
-      "time": "",
-      "status": "done",
-      "doneAt": "2026-12-10T22:30:00+00:00",
       "src_section": ""
     },
     {
