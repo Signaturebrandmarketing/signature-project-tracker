@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-14T17:05:01.851382Z",
+  "lastUpdated": "2026-12-15T02:05:04.924152Z",
   "updatedBy": "Claude (tracker-sync)",
   "target": 95,
   "actionItems": [
@@ -32,12 +32,12 @@
     {
       "id": "award-balance-dec",
       "title": "Award Care: two balance payments (12/14 + 12/21)",
-      "description": "Check both are paid.",
+      "description": "Due Mon 12/21 and Mon 12/28. Check both are paid.",
       "category": "money",
       "priority": "high",
       "who": "you",
-      "due": "2026-12-14",
-      "dueEnd": "2026-12-21",
+      "due": "2026-12-21",
+      "dueEnd": "2026-12-28",
       "time": "",
       "status": "pending",
       "src_section": "money"
@@ -305,12 +305,12 @@
     {
       "id": "harts-harbor-1215",
       "title": "Harts Harbor return shoots",
-      "description": "Tue 12/15 and Tue 12/22. Same reel style as the 12/8 set; permission forms for anyone on camera.",
+      "description": "12/15 shoot canceled for the storm. Same reel style as the 12/8 set; permission forms for anyone on camera.",
       "category": "week",
       "priority": "high",
       "who": "both",
-      "due": "2026-12-15",
-      "dueEnd": "2026-12-22",
+      "due": "2026-12-22",
+      "dueEnd": "",
       "time": "",
       "status": "pending",
       "src_section": "week"
@@ -331,25 +331,12 @@
     {
       "id": "hse-next-phases",
       "title": "Headshot rebuild: next phases (inbox + comments, tracking, after the event)",
-      "description": "Phase 2 (check-in kiosk in the app) done 12/12. Next: Facebook/Instagram inbox + comment replies, pixel + UTMs, after-event follow-up. Ken picks the order.",
+      "description": "Announce the dates, finish email setup, after-event follow-up, booking scoreboard, limit the pixel to real sites.",
       "category": "decide",
       "priority": "medium",
       "src_section": "decide",
       "status": "pending",
       "who": "both",
-      "due": "",
-      "dueEnd": "",
-      "time": ""
-    },
-    {
-      "id": "hse-old-domain-records",
-      "title": "headshots-branding.com: old partner email + site records",
-      "description": "Email, one subdomain and the old kiosk still point at the old partner's system. Remove or repoint.",
-      "category": "decide",
-      "priority": "medium",
-      "src_section": "decide",
-      "status": "pending",
-      "who": "you",
       "due": "",
       "dueEnd": "",
       "time": ""
@@ -364,19 +351,6 @@
       "due": "2026-12-21",
       "dueEnd": "",
       "time": "10:00 AM",
-      "status": "pending",
-      "src_section": "decide"
-    },
-    {
-      "id": "jessica-dna-next",
-      "title": "Jessica: DNA answers are text now; two calls for Ken",
-      "description": "Submit her DNA for her? Ask her to redo the short 'What to avoid' answer?",
-      "category": "decide",
-      "priority": "medium",
-      "who": "you",
-      "due": "2026-12-14",
-      "dueEnd": "",
-      "time": "",
       "status": "pending",
       "src_section": "decide"
     },
@@ -552,11 +526,11 @@
     {
       "id": "m-peggy",
       "title": "Peggy: finish her ambassador setup",
-      "description": "3 steps left (styles, photos, OK). Her link is open through Mon 12/14. Follow-up email sent 12/10; text her from your phone. Then the LiveLoop talk.",
+      "description": "3 steps left. Her setup link is open through Mon 12/21. Reminder sent; text her from your phone. Then the LiveLoop talk.",
       "category": "week",
       "priority": "high",
       "who": "you",
-      "due": "2026-12-14",
+      "due": "2026-12-21",
       "dueEnd": "",
       "time": "",
       "status": "pending",
@@ -745,32 +719,6 @@
       "src_section": "later"
     },
     {
-      "id": "tag-chi-ife-1215",
-      "title": "Tag Chi-Ife on her announcement post (Tue 12/15, 10 AM)",
-      "description": "Card + 8 slides go out at 10 AM on the SBM Instagram, SBM Facebook and KL LinkedIn page. Tag her in each app after it posts.",
-      "category": "week",
-      "priority": "high",
-      "who": "you",
-      "due": "2026-12-15",
-      "dueEnd": "",
-      "time": "10:00 AM",
-      "status": "pending",
-      "src_section": "week"
-    },
-    {
-      "id": "yadira-open",
-      "title": "Yadira: announcement date + her LiveLoop",
-      "description": "The client-email calendar is full through 12/31.",
-      "category": "decide",
-      "priority": "medium",
-      "who": "both",
-      "due": "",
-      "dueEnd": "",
-      "time": "",
-      "status": "pending",
-      "src_section": "threads"
-    },
-    {
       "id": "t2027-01",
       "title": "January target: 30 headshot clients, 15 new ambassadors, 3 new LiveLoop clients",
       "description": "From The 2027 Plan.",
@@ -795,6 +743,32 @@
       "time": "",
       "status": "pending",
       "src_section": "later"
+    },
+    {
+      "id": "tag-chi-ife-1215",
+      "title": "Tag Chi-Ife on her announcement post (Tue 12/15, 10 AM)",
+      "description": "Card + 8 slides go out at 10 AM on the SBM Instagram, SBM Facebook and KL LinkedIn page. Tag her in each app after it posts.",
+      "category": "week",
+      "priority": "high",
+      "who": "you",
+      "due": "2026-12-15",
+      "dueEnd": "",
+      "time": "10:00 AM",
+      "status": "pending",
+      "src_section": "week"
+    },
+    {
+      "id": "yadira-open",
+      "title": "Yadira: announcement date + her LiveLoop",
+      "description": "The client-email calendar is full through 12/31.",
+      "category": "decide",
+      "priority": "medium",
+      "who": "both",
+      "due": "",
+      "dueEnd": "",
+      "time": "",
+      "status": "pending",
+      "src_section": "threads"
     },
     {
       "id": "done-booking-pages-1212",
@@ -822,20 +796,6 @@
       "time": "",
       "status": "done",
       "doneAt": "2026-12-12T20:00:00+00:00",
-      "src_section": ""
-    },
-    {
-      "id": "done-chi-ife-1211",
-      "title": "Chi-Ife = face of Afro-Luxe: card live, packet sent, announcement scheduled",
-      "description": "Afro-Luxe card + full-screen photo live; promo videos color-fixed; her packet delivered; announcement set for Tue 12/15.",
-      "category": "done",
-      "priority": "low",
-      "who": "ezra",
-      "due": "2026-12-11",
-      "dueEnd": "",
-      "time": "",
-      "status": "done",
-      "doneAt": "2026-12-11T21:30:00+00:00",
       "src_section": ""
     },
     {
@@ -881,6 +841,20 @@
       "src_section": ""
     },
     {
+      "id": "hse-old-domain-records",
+      "title": "headshots-branding.com: old partner email + site records",
+      "description": "Email, one subdomain and the old kiosk still point at the old partner's system. Remove or repoint.",
+      "category": "done",
+      "priority": "medium",
+      "who": "you",
+      "due": "2026-12-13",
+      "dueEnd": "",
+      "time": "",
+      "status": "done",
+      "doneAt": "2026-12-13T18:00:00+00:00",
+      "src_section": ""
+    },
+    {
       "id": "hse-reminders-0102",
       "title": "Headshot events: reminder emails before the first event (Sat 1/2)",
       "description": "Day before + morning of, one per order, with the balance due for deposit orders.",
@@ -906,6 +880,20 @@
       "time": "",
       "status": "done",
       "doneAt": "2026-12-12T22:05:00+00:00",
+      "src_section": ""
+    },
+    {
+      "id": "jessica-dna-next",
+      "title": "Jessica: DNA answers are text now; two calls for Ken",
+      "description": "Submit her DNA for her? Ask her to redo the short 'What to avoid' answer?",
+      "category": "done",
+      "priority": "medium",
+      "who": "you",
+      "due": "2026-12-14",
+      "dueEnd": "",
+      "time": "",
+      "status": "done",
+      "doneAt": "2026-12-14T21:50:00+00:00",
       "src_section": ""
     },
     {
