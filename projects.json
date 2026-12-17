@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-16T17:05:28.522685Z",
+  "lastUpdated": "2026-12-17T02:04:57.102791Z",
   "updatedBy": "Claude (tracker-sync)",
   "target": 95,
   "actionItems": [
@@ -305,7 +305,7 @@
     {
       "id": "harts-harbor-1215",
       "title": "Harts Harbor return shoots",
-      "description": "12/15 shoot canceled for the storm. Same reel style as the 12/8 set; permission forms for anyone on camera.",
+      "description": "12/15 shoot canceled for the storm. Same reel style; permission forms for anyone on camera.",
       "category": "week",
       "priority": "high",
       "who": "both",
@@ -327,6 +327,19 @@
       "time": "Later today",
       "status": "pending",
       "src_section": "week"
+    },
+    {
+      "id": "higgsfield-longform-test",
+      "title": "Higgsfield test: longer speaking video (next week)",
+      "description": "Test on Ken only; judge on whether his face stays his for the whole take.",
+      "category": "week",
+      "priority": "high",
+      "src_section": "week",
+      "status": "pending",
+      "who": "both",
+      "due": "2026-12-21",
+      "dueEnd": "2026-12-24",
+      "time": ""
     },
     {
       "id": "hse-next-phases",
@@ -353,6 +366,19 @@
       "time": "10:00 AM",
       "status": "pending",
       "src_section": "decide"
+    },
+    {
+      "id": "jake-1217",
+      "title": "Jake / Agent OS: templates + transcript (Thu 12/17)",
+      "description": "Ezra builds one context file from them.",
+      "category": "week",
+      "priority": "high",
+      "src_section": "week",
+      "status": "pending",
+      "who": "both",
+      "due": "2026-12-17",
+      "dueEnd": "",
+      "time": "11:00 AM"
     },
     {
       "id": "keldrick",
@@ -589,6 +615,19 @@
       "src_section": "later"
     },
     {
+      "id": "meta-ad-accounts",
+      "title": "Settle the 2 Meta ad accounts before masterclass ads",
+      "description": "Ads can't run until both are settled.",
+      "category": "money",
+      "priority": "high",
+      "src_section": "money",
+      "status": "pending",
+      "who": "you",
+      "due": "2026-12-27",
+      "dueEnd": "",
+      "time": ""
+    },
+    {
       "id": "o-anna",
       "title": "Anna / WFG",
       "description": "Deferred.",
@@ -680,6 +719,19 @@
       "src_section": "decide"
     },
     {
+      "id": "shanita-1221",
+      "title": "Shanita brain dump (Mon 12/21, 11 AM)",
+      "description": "Booked; confirmation sent.",
+      "category": "week",
+      "priority": "high",
+      "src_section": "week",
+      "status": "pending",
+      "who": "you",
+      "due": "2026-12-21",
+      "dueEnd": "",
+      "time": "11:00 AM"
+    },
+    {
       "id": "sms-number-a2p",
       "title": "Texting number (863) + approval",
       "description": "Consent checkbox is live (12/10). Next: Sunbiz → buy the number → you enter the legal name/EIN in GHL Trust Center → Ezra submits → 1–6 weeks.",
@@ -704,6 +756,19 @@
       "time": "",
       "status": "pending",
       "src_section": "week"
+    },
+    {
+      "id": "stacy-liveloop-setup",
+      "title": "Stacy Williams: LiveLoop setup call (Thu 12/17)",
+      "description": "She's starting from zero. Ask for the full 3 minutes of her voice.",
+      "category": "week",
+      "priority": "high",
+      "src_section": "week",
+      "status": "pending",
+      "who": "ken",
+      "due": "2026-12-17",
+      "dueEnd": "",
+      "time": "10:30 AM"
     },
     {
       "id": "storylines-scale-queue",
@@ -758,6 +823,58 @@
       "src_section": "week"
     },
     {
+      "id": "wic-carousels-time-freedom",
+      "title": "WIC carousels: fix 'time, freedom' on 5 slides",
+      "description": "First posts 12/21. Fix in WIC's LiveLoop, then re-approve.",
+      "category": "week",
+      "priority": "high",
+      "src_section": "week",
+      "status": "pending",
+      "who": "you",
+      "due": "2026-12-20",
+      "dueEnd": "",
+      "time": ""
+    },
+    {
+      "id": "wic-cohort-jan7",
+      "title": "WIC new cohort begins Thu 1/7, 7 PM ET",
+      "description": "Email 1 set for 12/18; Email 2 on 1/4. Send teacher names to Ezra.",
+      "category": "week",
+      "priority": "high",
+      "src_section": "week",
+      "status": "pending",
+      "who": "both",
+      "due": "2027-01-07",
+      "dueEnd": "",
+      "time": "7 PM"
+    },
+    {
+      "id": "wic-tiktok-delete",
+      "title": "Delete the 7 old WIC Voice Notes on TikTok",
+      "description": "Other platforms are already cleaned up; TikTok needs your login.",
+      "category": "now",
+      "priority": "critical",
+      "src_section": "today",
+      "status": "pending",
+      "who": "you",
+      "due": "2026-12-17",
+      "dueEnd": "",
+      "time": ""
+    },
+    {
+      "id": "wic-voice-note-0101",
+      "title": "Approve the new WIC 1/1 Voice Note in WIC's LiveLoop",
+      "description": "Replacement made 12/16.",
+      "category": "week",
+      "priority": "high",
+      "src_section": "week",
+      "status": "pending",
+      "who": "you",
+      "due": "2026-12-28",
+      "dueEnd": "",
+      "time": ""
+    },
+    {
       "id": "yadira-open",
       "title": "Yadira: announcement date + her LiveLoop",
       "description": "The client-email calendar is full through 12/31.",
@@ -771,20 +888,6 @@
       "src_section": "threads"
     },
     {
-      "id": "hse-old-domain-records",
-      "title": "headshots-branding.com: old partner email + site records",
-      "description": "Email, one subdomain and the old kiosk still point at the old partner's system. Remove or repoint.",
-      "category": "done",
-      "priority": "medium",
-      "who": "you",
-      "due": "2026-12-13",
-      "dueEnd": "",
-      "time": "",
-      "status": "done",
-      "doneAt": "2026-12-13T18:00:00-05:00",
-      "src_section": ""
-    },
-    {
       "id": "jessica-dna-next",
       "title": "Jessica: DNA answers are text now; two calls for Ken",
       "description": "Submit her DNA for her? Ask her to redo the short 'What to avoid' answer?",
@@ -795,7 +898,21 @@
       "dueEnd": "",
       "time": "",
       "status": "done",
-      "doneAt": "2026-12-14T21:50:00-05:00",
+      "doneAt": "2026-12-14T21:50:00+00:00",
+      "src_section": ""
+    },
+    {
+      "id": "liveloop-interview-variety",
+      "title": "LiveLoop interview-angle test reviewed; variety fixes live",
+      "description": "",
+      "category": "done",
+      "priority": "low",
+      "who": "",
+      "due": "2026-12-16",
+      "dueEnd": "",
+      "time": "",
+      "status": "done",
+      "doneAt": "2026-12-16T12:00:00+00:00",
       "src_section": ""
     }
   ],
