@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-17T17:04:55.147035Z",
+  "lastUpdated": "2026-12-18T02:05:11.042865Z",
   "updatedBy": "Claude (tracker-sync)",
   "target": 95,
   "actionItems": [
@@ -926,20 +926,6 @@
       "time": "",
       "status": "done",
       "doneAt": "2026-12-17T00:00:00-05:00",
-      "src_section": ""
-    },
-    {
-      "id": "jessica-dna-next",
-      "title": "Jessica: DNA answers are text now; two calls for Ken",
-      "description": "Submit her DNA for her? Ask her to redo the short 'What to avoid' answer?",
-      "category": "done",
-      "priority": "medium",
-      "who": "you",
-      "due": "2026-12-14",
-      "dueEnd": "",
-      "time": "",
-      "status": "done",
-      "doneAt": "2026-12-14T21:50:00+00:00",
       "src_section": ""
     },
     {
