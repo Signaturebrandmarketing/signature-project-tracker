@@ -954,6 +954,19 @@
       "status": "done",
       "doneAt": "2026-12-16T00:00:00-05:00",
       "src_section": ""
+    },
+    {
+      "id": "hse-ai-upgrade-rate-watch",
+      "title": "Watch the AI upgrade rate after each headshot event",
+      "description": "Compare upgrades before the event vs at the event, starting with Winter Haven 1/2.",
+      "category": "later",
+      "priority": "medium",
+      "src_section": "later",
+      "status": "pending",
+      "who": "ezra",
+      "due": "2027-01-04",
+      "dueEnd": "2027-02-16",
+      "time": ""
     }
   ],
   "costs": {
