@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-18T17:04:48.485961Z",
+  "lastUpdated": "2026-12-19T02:08:35.744611Z",
   "updatedBy": "Claude (tracker-sync)",
   "target": 95,
   "actionItems": [
@@ -15,6 +15,19 @@
       "time": "",
       "status": "pending",
       "src_section": "week"
+    },
+    {
+      "id": "atl-feb-wesley",
+      "title": "Atlanta in February: open the next date and move the one booked client",
+      "description": "Atlanta moved from Jan 30 to Jan 23. One client moves to the February Atlanta date (Feb 20 or 27) once he picks.",
+      "category": "week",
+      "priority": "medium",
+      "src_section": "week",
+      "status": "pending",
+      "who": "ken",
+      "due": "2026-12-22",
+      "dueEnd": "2027-01-22",
+      "time": ""
     },
     {
       "id": "authentic-2028-dates",
@@ -303,6 +316,19 @@
       "src_section": "threads"
     },
     {
+      "id": "ghl-deliverability-repair",
+      "title": "Email repair: decide on the scheduled list sends",
+      "description": "Our marketing emails are landing in spam. Decide how the upcoming list emails go out (Square, engaged-only, or a monthly spotlight) while the sender's reputation recovers.",
+      "category": "now",
+      "priority": "high",
+      "src_section": "today",
+      "status": "pending",
+      "who": "ken",
+      "due": "2026-12-20",
+      "dueEnd": "2026-12-21",
+      "time": ""
+    },
+    {
       "id": "gulfstream-2027",
       "title": "Gulfstream family session: rebook if Labyron hasn't called",
       "description": "",
@@ -352,6 +378,19 @@
       "who": "both",
       "due": "2026-12-21",
       "dueEnd": "2026-12-24",
+      "time": ""
+    },
+    {
+      "id": "hse-ai-upgrade-rate-watch",
+      "title": "Watch the AI upgrade rate after each headshot event",
+      "description": "Compare upgrades before the event vs at the event, starting with Winter Haven 1/2.",
+      "category": "later",
+      "priority": "medium",
+      "src_section": "later",
+      "status": "pending",
+      "who": "ezra",
+      "due": "2027-01-04",
+      "dueEnd": "2027-02-16",
       "time": ""
     },
     {
@@ -954,45 +993,6 @@
       "status": "done",
       "doneAt": "2026-12-16T00:00:00-05:00",
       "src_section": ""
-    },
-    {
-      "id": "hse-ai-upgrade-rate-watch",
-      "title": "Watch the AI upgrade rate after each headshot event",
-      "description": "Compare upgrades before the event vs at the event, starting with Winter Haven 1/2.",
-      "category": "later",
-      "priority": "medium",
-      "src_section": "later",
-      "status": "pending",
-      "who": "ezra",
-      "due": "2027-01-04",
-      "dueEnd": "2027-02-16",
-      "time": ""
-    },
-    {
-      "id": "atl-feb-wesley",
-      "title": "Atlanta in February: open the next date and move the one booked client",
-      "description": "Atlanta moved from Jan 30 to Jan 23. One client moves to the February Atlanta date (Feb 20 or 27) once he picks.",
-      "category": "week",
-      "priority": "medium",
-      "src_section": "week",
-      "status": "pending",
-      "who": "ken",
-      "due": "2026-12-22",
-      "dueEnd": "2027-01-22",
-      "time": ""
-    },
-    {
-      "id": "ghl-deliverability-repair",
-      "title": "Email repair: decide on the scheduled list sends",
-      "description": "Our marketing emails are landing in spam. Decide how the upcoming list emails go out (Square, engaged-only, or a monthly spotlight) while the sender's reputation recovers.",
-      "category": "now",
-      "priority": "high",
-      "src_section": "today",
-      "status": "pending",
-      "who": "ken",
-      "due": "2026-12-20",
-      "dueEnd": "2026-12-21",
-      "time": ""
     }
   ],
   "costs": {
