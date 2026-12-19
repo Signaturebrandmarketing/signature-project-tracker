@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-19T12:05:02.656181Z",
+  "lastUpdated": "2026-12-19T17:04:55.969957Z",
   "updatedBy": "Claude (tracker-sync)",
   "target": 95,
   "actionItems": [
@@ -314,6 +314,19 @@
       "time": "",
       "status": "pending",
       "src_section": "threads"
+    },
+    {
+      "id": "ghl-app-key-rotation",
+      "title": "GHL app keys: webhook fix go + swap the app's client key",
+      "description": "GHL changes its webhook signing key Monday 12/21 at 2:30 AM; the fix is ready and needs a go. GHL also asks every Marketplace app owner to swap their app keys (5 minutes, Ken's clicks).",
+      "category": "now",
+      "priority": "high",
+      "src_section": "today",
+      "status": "pending",
+      "who": "ken",
+      "due": "2026-12-20",
+      "dueEnd": "2026-12-20",
+      "time": ""
     },
     {
       "id": "ghl-deliverability-repair",
@@ -849,32 +862,6 @@
       "src_section": "later"
     },
     {
-      "id": "t2027-01",
-      "title": "January target: 30 headshot clients, 15 new ambassadors, 3 new LiveLoop clients",
-      "description": "From The 2027 Plan.",
-      "category": "later",
-      "priority": "medium",
-      "who": "both",
-      "due": "2027-01-31",
-      "dueEnd": "",
-      "time": "",
-      "status": "pending",
-      "src_section": "later"
-    },
-    {
-      "id": "t2027-q1-review",
-      "title": "Q1 check: put real numbers into the 2027 plan",
-      "description": "",
-      "category": "later",
-      "priority": "low",
-      "who": "both",
-      "due": "2027-04-03",
-      "dueEnd": "",
-      "time": "",
-      "status": "pending",
-      "src_section": "later"
-    },
-    {
       "id": "tag-chi-ife-1215",
       "title": "Tag Chi-Ife on her announcement post (Tue 12/15, 10 AM)",
       "description": "Card + 8 slides go out at 10 AM on the SBM Instagram, SBM Facebook and KL LinkedIn page. Tag her in each app after it posts.",
@@ -953,6 +940,32 @@
       "src_section": "threads"
     },
     {
+      "id": "t2027-01",
+      "title": "January target: 30 headshot clients, 15 new ambassadors, 3 new LiveLoop clients",
+      "description": "From The 2027 Plan.",
+      "category": "later",
+      "priority": "medium",
+      "who": "both",
+      "due": "2027-01-31",
+      "dueEnd": "",
+      "time": "",
+      "status": "pending",
+      "src_section": "later"
+    },
+    {
+      "id": "t2027-q1-review",
+      "title": "Q1 check: put real numbers into the 2027 plan",
+      "description": "",
+      "category": "later",
+      "priority": "low",
+      "who": "both",
+      "due": "2027-04-03",
+      "dueEnd": "",
+      "time": "",
+      "status": "pending",
+      "src_section": "later"
+    },
+    {
       "id": "approve-rerecorded-voice-note-1221",
       "title": "Monday's re-recorded Voice Note approved",
       "description": "",
@@ -979,33 +992,6 @@
       "status": "done",
       "doneAt": "2026-12-17T00:00:00-05:00",
       "src_section": ""
-    },
-    {
-      "id": "liveloop-interview-variety",
-      "title": "LiveLoop interview-angle test reviewed; variety fixes live",
-      "description": "",
-      "category": "done",
-      "priority": "low",
-      "who": "",
-      "due": "2026-12-16",
-      "dueEnd": "",
-      "time": "",
-      "status": "done",
-      "doneAt": "2026-12-16T00:00:00-05:00",
-      "src_section": ""
-    },
-    {
-      "id": "ghl-app-key-rotation",
-      "title": "GHL app keys: webhook fix go + swap the app's client key",
-      "description": "GHL changes its webhook signing key Monday 12/21 at 2:30 AM; the fix is ready and needs a go. GHL also asks every Marketplace app owner to swap their app keys (5 minutes, Ken's clicks).",
-      "category": "now",
-      "priority": "high",
-      "src_section": "today",
-      "status": "pending",
-      "who": "ken",
-      "due": "2026-12-20",
-      "dueEnd": "2026-12-20",
-      "time": ""
     }
   ],
   "costs": {
