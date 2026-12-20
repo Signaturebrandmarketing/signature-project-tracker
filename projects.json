@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-19T17:04:55.969957Z",
+  "lastUpdated": "2026-12-20T02:05:34.080980Z",
   "updatedBy": "Claude (tracker-sync)",
   "target": 95,
   "actionItems": [
@@ -45,7 +45,7 @@
     {
       "id": "award-balance-dec",
       "title": "Award Care: two balance payments (12/14 + 12/21)",
-      "description": "Due Mon 12/21 and Mon 12/28. Check both are paid.",
+      "description": "Two balance payments are due 12/21 and 12/28. Check both are paid.",
       "category": "money",
       "priority": "high",
       "who": "you",
@@ -123,7 +123,7 @@
     {
       "id": "c-series-ep2",
       "title": "Content series Ep2: \"Name the market\"",
-      "description": "",
+      "description": "The five avatars, what they share, and who it's not for.",
       "category": "content",
       "priority": "high",
       "who": "you",
@@ -136,7 +136,7 @@
     {
       "id": "c-series-ep3",
       "title": "Content series Ep3: \"The statement\"",
-      "description": "",
+      "description": "Unpack three words, then the editorial line, then the complimentary Brand Assessment.",
       "category": "content",
       "priority": "high",
       "who": "you",
@@ -149,7 +149,7 @@
     {
       "id": "c-series-ep4",
       "title": "Content series Ep5: \"Designed, not photographed\"",
-      "description": "",
+      "description": "Talking head, same sitting as Ep3 and Ep4. A high-end look is designed.",
       "category": "content",
       "priority": "high",
       "who": "you",
@@ -162,7 +162,7 @@
     {
       "id": "c-series-keep",
       "title": "Content series Ep4: \"Keeping the brand\"",
-      "description": "",
+      "description": "Talking head, same sitting as Ep3. Keeping the whole brand high-end is the hard part.",
       "category": "content",
       "priority": "high",
       "who": "you",
@@ -201,7 +201,7 @@
     {
       "id": "d-higgsfield",
       "title": "Pick a Higgsfield service (or pass)",
-      "description": "",
+      "description": "Ken has his own LiveLoop promo idea to make there; service ideas come after.",
       "category": "decide",
       "priority": "low",
       "who": "you",
@@ -292,7 +292,7 @@
     {
       "id": "explainer-promo-brief",
       "title": "Explainer videos: which accounts, which videos, when",
-      "description": "",
+      "description": "Videos are done. Say which accounts, which videos and when.",
       "category": "decide",
       "priority": "low",
       "who": "you",
@@ -526,7 +526,7 @@
     {
       "id": "l-mc-replay",
       "title": "Masterclass replay page up",
-      "description": "",
+      "description": "Replay page with the Zoom recording goes live.",
       "category": "later",
       "priority": "medium",
       "who": "ezra",
@@ -591,7 +591,7 @@
     {
       "id": "m-natonia",
       "title": "Natonia: one more follow-up",
-      "description": "",
+      "description": "Reach out the week of 1/11.",
       "category": "later",
       "priority": "low",
       "who": "you",
@@ -862,6 +862,32 @@
       "src_section": "later"
     },
     {
+      "id": "t2027-01",
+      "title": "January target: 30 headshot clients, 15 new ambassadors, 3 new LiveLoop clients",
+      "description": "From The 2027 Plan.",
+      "category": "later",
+      "priority": "medium",
+      "who": "both",
+      "due": "2027-01-31",
+      "dueEnd": "",
+      "time": "",
+      "status": "pending",
+      "src_section": "later"
+    },
+    {
+      "id": "t2027-q1-review",
+      "title": "Q1 check: put real numbers into the 2027 plan",
+      "description": "",
+      "category": "later",
+      "priority": "low",
+      "who": "both",
+      "due": "2027-04-03",
+      "dueEnd": "",
+      "time": "",
+      "status": "pending",
+      "src_section": "later"
+    },
+    {
       "id": "tag-chi-ife-1215",
       "title": "Tag Chi-Ife on her announcement post (Tue 12/15, 10 AM)",
       "description": "Card + 8 slides go out at 10 AM on the SBM Instagram, SBM Facebook and KL LinkedIn page. Tag her in each app after it posts.",
@@ -938,32 +964,6 @@
       "time": "",
       "status": "pending",
       "src_section": "threads"
-    },
-    {
-      "id": "t2027-01",
-      "title": "January target: 30 headshot clients, 15 new ambassadors, 3 new LiveLoop clients",
-      "description": "From The 2027 Plan.",
-      "category": "later",
-      "priority": "medium",
-      "who": "both",
-      "due": "2027-01-31",
-      "dueEnd": "",
-      "time": "",
-      "status": "pending",
-      "src_section": "later"
-    },
-    {
-      "id": "t2027-q1-review",
-      "title": "Q1 check: put real numbers into the 2027 plan",
-      "description": "",
-      "category": "later",
-      "priority": "low",
-      "who": "both",
-      "due": "2027-04-03",
-      "dueEnd": "",
-      "time": "",
-      "status": "pending",
-      "src_section": "later"
     },
     {
       "id": "approve-rerecorded-voice-note-1221",
