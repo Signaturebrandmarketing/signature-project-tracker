@@ -1,35 +1,20 @@
 {
-  "lastUpdated": "2026-12-20T17:05:03.240159Z",
+  "lastUpdated": "2026-12-21T02:05:18.951247Z",
   "updatedBy": "Claude (tracker-sync)",
   "target": 95,
   "actionItems": [
     {
-      "id": "aib-waves-1211",
-      "title": "AI Branding email: 4 waves",
-      "description": "First two waves sent. Waves 3 and 4 paused 12/18 while the email is reworked.",
-      "category": "week",
-      "priority": "high",
-      "who": "ezra",
-      "due": "2026-12-11",
-      "dueEnd": "2026-12-24",
-      "time": "",
-      "status": "done",
-      "src_section": "week",
-      "completedAt": "2026-12-18"
-    },
-    {
-      "id": "atl-feb-wesley",
-      "title": "Atlanta in February: open the next date and move the one booked client",
-      "description": "Atlanta moved from Jan 30 to Jan 23. One client moves to the February Atlanta date (Feb 20 or 27) once he picks.",
-      "category": "week",
+      "id": "atl-feb-open-after-0123",
+      "title": "Open Atlanta Sat 2/27 to the public (after the 1/23 Atlanta event)",
+      "description": "Feb 27 Atlanta exists but is closed (wesley booked 2 PM). After 1/23, switch it to open.",
+      "category": "later",
       "priority": "medium",
-      "src_section": "week",
-      "status": "done",
-      "who": "ken",
-      "due": "2026-12-22",
-      "dueEnd": "2027-01-22",
-      "time": "",
-      "completedAt": "2026-12-20"
+      "src_section": "later",
+      "status": "pending",
+      "who": "both",
+      "due": "2027-01-24",
+      "dueEnd": "2027-01-26",
+      "time": ""
     },
     {
       "id": "authentic-2028-dates",
@@ -47,7 +32,7 @@
     {
       "id": "award-balance-dec",
       "title": "Award Care: two balance payments (12/14 + 12/21)",
-      "description": "Two balance payments are due 12/21 and 12/28. Check both are paid.",
+      "description": "Two balance payments are due 12/21 and 12/28. Check both are paid. Next shoot Tue 12/22.",
       "category": "money",
       "priority": "high",
       "who": "you",
@@ -318,20 +303,6 @@
       "src_section": "threads"
     },
     {
-      "id": "ghl-app-key-rotation",
-      "title": "GHL app keys: webhook fix go + swap the app's client key",
-      "description": "Done 12/20: app key swapped (all 11 sub-accounts reconnected, old key deleted) and the webhook fix is live before GHL's 12/21 key change.",
-      "category": "now",
-      "priority": "high",
-      "src_section": "today",
-      "status": "done",
-      "who": "ken",
-      "due": "2026-12-20",
-      "dueEnd": "2026-12-20",
-      "time": "",
-      "completedAt": "2026-12-20"
-    },
-    {
       "id": "ghl-deliverability-repair",
       "title": "Email repair: decide on the scheduled list sends",
       "description": "Our marketing emails are landing in spam. Decide how the upcoming list emails go out (Square, engaged-only, or a monthly spotlight) while the sender's reputation recovers.",
@@ -488,20 +459,6 @@
       "src_section": "later"
     },
     {
-      "id": "l-malinda-email",
-      "title": "Malinda's client announcement email",
-      "description": "",
-      "category": "week",
-      "priority": "medium",
-      "who": "ezra",
-      "due": "2026-12-12",
-      "dueEnd": "",
-      "time": "",
-      "status": "done",
-      "src_section": "later",
-      "completedAt": "2026-12-12"
-    },
-    {
       "id": "l-mc",
       "title": "Personal Brand Masterclass (live)",
       "description": "\"Your Signature Can't Be Copied.\" kennethlamor.com/masterclass",
@@ -565,6 +522,19 @@
       "time": "",
       "status": "pending",
       "src_section": "week"
+    },
+    {
+      "id": "lovable-card-update",
+      "title": "Update the Lovable payment card",
+      "description": "Lovable says a payment failed; plan credits pause Sunday 12/27. The Signature app runs on Lovable.",
+      "category": "now",
+      "priority": "high",
+      "src_section": "today",
+      "status": "pending",
+      "who": "ken",
+      "due": "2026-12-21",
+      "dueEnd": "2026-12-26",
+      "time": "8:30 AM"
     },
     {
       "id": "m-award",
@@ -775,20 +745,6 @@
       "src_section": "threads"
     },
     {
-      "id": "postmaster-gmail-domain-1218",
-      "title": "Fix email delivery: Google Postmaster Tools",
-      "description": "Test email landed in Spam. Ezra sets up Postmaster Tools, then decides on the other scheduled sends.",
-      "category": "now",
-      "priority": "critical",
-      "src_section": "today",
-      "status": "done",
-      "who": "ezra",
-      "due": "2026-12-18",
-      "dueEnd": "",
-      "time": "",
-      "completedAt": "2026-12-18"
-    },
-    {
       "id": "senior-care-next",
       "title": "Senior care prospects: pick who to approach first",
       "description": "Report done 12/4 with a top 5. Check for overlap with Award Care's markets first.",
@@ -893,19 +849,6 @@
       "src_section": "later"
     },
     {
-      "id": "tag-chi-ife-1215",
-      "title": "Tag Chi-Ife on her announcement post (Tue 12/15, 10 AM)",
-      "description": "Card + 8 slides go out at 10 AM on the SBM Instagram, SBM Facebook and KL LinkedIn page. Tag her in each app after it posts.",
-      "category": "week",
-      "priority": "high",
-      "who": "you",
-      "due": "2026-12-15",
-      "dueEnd": "",
-      "time": "10:00 AM",
-      "status": "pending",
-      "src_section": "week"
-    },
-    {
       "id": "wic-carousels-time-freedom",
       "title": "WIC carousels: fix 'time, freedom' on 5 slides",
       "description": "First posts 12/21. Fix in WIC's LiveLoop, then re-approve.",
@@ -971,30 +914,60 @@
       "src_section": "threads"
     },
     {
-      "id": "lovable-card-update",
-      "title": "Update the Lovable payment card",
-      "description": "Lovable says a payment failed; plan credits pause Sunday 12/27. The Signature app runs on Lovable.",
-      "category": "now",
+      "id": "aib-waves-1211",
+      "title": "AI Branding email: 4 waves",
+      "description": "First two waves sent. Waves 3 and 4 paused 12/18 while the email is reworked.",
+      "category": "done",
       "priority": "high",
-      "src_section": "today",
-      "status": "pending",
-      "who": "ken",
-      "due": "2026-12-21",
-      "dueEnd": "2026-12-26",
-      "time": "8:30 AM"
+      "who": "ezra",
+      "due": "2026-12-18",
+      "dueEnd": "",
+      "time": "",
+      "status": "done",
+      "doneAt": "2026-12-18T15:00:00+00:00",
+      "src_section": ""
     },
     {
-      "id": "atl-feb-open-after-0123",
-      "title": "Open Atlanta Sat 2/27 to the public (after the 1/23 Atlanta event)",
-      "description": "Feb 27 Atlanta exists but is closed (wesley booked 2 PM). After 1/23, switch it to open.",
-      "category": "week",
+      "id": "atl-feb-wesley",
+      "title": "Atlanta in February: open the next date and move the one booked client",
+      "description": "Atlanta moved from Jan 30 to Jan 23. One client moves to the February Atlanta date (Feb 20 or 27) once he picks.",
+      "category": "done",
       "priority": "medium",
-      "src_section": "week",
-      "status": "pending",
-      "who": "both",
-      "due": "2027-01-24",
-      "dueEnd": "2027-01-26",
-      "time": ""
+      "who": "ken",
+      "due": "2026-12-20",
+      "dueEnd": "",
+      "time": "",
+      "status": "done",
+      "doneAt": "2026-12-21T01:30:00+00:00",
+      "src_section": ""
+    },
+    {
+      "id": "ghl-app-key-rotation",
+      "title": "GHL app keys: webhook fix go + swap the app's client key",
+      "description": "Done 12/20: app key swapped (all 11 sub-accounts reconnected, old key deleted) and the webhook fix is live before GHL's 12/21 key change.",
+      "category": "done",
+      "priority": "high",
+      "who": "ken",
+      "due": "2026-12-20",
+      "dueEnd": "",
+      "time": "",
+      "status": "done",
+      "doneAt": "2026-12-21T00:25:00+00:00",
+      "src_section": ""
+    },
+    {
+      "id": "postmaster-gmail-domain-1218",
+      "title": "Fix email delivery: Google Postmaster Tools",
+      "description": "Test email landed in Spam. Ezra sets up Postmaster Tools, then decides on the other scheduled sends.",
+      "category": "done",
+      "priority": "critical",
+      "who": "ezra",
+      "due": "2026-12-18",
+      "dueEnd": "",
+      "time": "",
+      "status": "done",
+      "doneAt": "2026-12-19T02:30:00+00:00",
+      "src_section": ""
     }
   ],
   "costs": {
