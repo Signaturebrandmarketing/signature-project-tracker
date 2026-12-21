@@ -865,9 +865,9 @@
     {
       "id": "liveloop-mcp-talk-1221",
       "title": "Talk through the LiveLoop MCP connector (what it is, what it takes, pricing)",
-      "description": "First posts 12/21. Fix in WIC's LiveLoop, then re-approve.",
+      "description": "Mon 12/21 1:00 PM, before the 3 PM Jake block.",
       "category": "week",
-      "priority": "high",
+      "priority": "medium",
       "src_section": "week",
       "status": "open",
       "who": "both",
