@@ -24,11 +24,12 @@
       "category": "week",
       "priority": "medium",
       "src_section": "week",
-      "status": "pending",
+      "status": "done",
       "who": "ken",
       "due": "2026-12-22",
       "dueEnd": "2027-01-22",
-      "time": ""
+      "time": "",
+      "completedAt": "2026-12-20"
     },
     {
       "id": "authentic-2028-dates",
@@ -981,6 +982,19 @@
       "due": "2026-12-21",
       "dueEnd": "2026-12-26",
       "time": "8:30 AM"
+    },
+    {
+      "id": "atl-feb-open-after-0123",
+      "title": "Open Atlanta Sat 2/27 to the public (after the 1/23 Atlanta event)",
+      "description": "Feb 27 Atlanta exists but is closed (wesley booked 2 PM). After 1/23, switch it to open.",
+      "category": "week",
+      "priority": "medium",
+      "src_section": "week",
+      "status": "pending",
+      "who": "ken",
+      "due": "2027-01-24",
+      "dueEnd": "2027-01-22",
+      "time": ""
     }
   ],
   "costs": {
