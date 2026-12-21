@@ -318,15 +318,16 @@
     {
       "id": "ghl-app-key-rotation",
       "title": "GHL app keys: webhook fix go + swap the app's client key",
-      "description": "GHL changes its webhook signing key Monday 12/21 at 2:30 AM; the fix is ready and needs a go. GHL also asks every Marketplace app owner to swap their app keys (5 minutes, Ken's clicks).",
+      "description": "Done 12/20: app key swapped (all 11 sub-accounts reconnected, old key deleted) and the webhook fix is live before GHL's 12/21 key change.",
       "category": "now",
       "priority": "high",
       "src_section": "today",
-      "status": "pending",
+      "status": "done",
       "who": "ken",
       "due": "2026-12-20",
       "dueEnd": "2026-12-20",
-      "time": ""
+      "time": "",
+      "completedAt": "2026-12-20"
     },
     {
       "id": "ghl-deliverability-repair",
