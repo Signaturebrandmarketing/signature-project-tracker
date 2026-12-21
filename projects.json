@@ -991,9 +991,9 @@
       "priority": "medium",
       "src_section": "week",
       "status": "pending",
-      "who": "ken",
+      "who": "both",
       "due": "2027-01-24",
-      "dueEnd": "2027-01-22",
+      "dueEnd": "2027-01-26",
       "time": ""
     }
   ],
