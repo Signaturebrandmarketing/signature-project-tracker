@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-21T02:05:18.951247Z",
+  "lastUpdated": "2026-12-21T02:05:30.311017Z",
   "updatedBy": "Claude (tracker-sync)",
   "target": 95,
   "actionItems": [
@@ -968,6 +968,19 @@
       "status": "done",
       "doneAt": "2026-12-19T02:30:00+00:00",
       "src_section": ""
+    },
+    {
+      "id": "tag-chi-ife-1215",
+      "title": "Tag Chi-Ife on her announcement post (Tue 12/15, 10 AM)",
+      "description": "Posts go out at 10 AM on SBM Instagram, SBM Facebook and the KL LinkedIn page. Tag her in each app after it posts.",
+      "category": "week",
+      "priority": "high",
+      "src_section": "week",
+      "status": "pending",
+      "who": "you",
+      "due": "2026-12-15",
+      "dueEnd": "",
+      "time": "10:00 AM"
     }
   ],
   "costs": {
