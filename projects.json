@@ -435,16 +435,16 @@
     },
     {
       "id": "jake-1217",
-      "title": "Jake / Agent OS: templates + transcript (Thu 12/17)",
+      "title": "Jake / Agent OS: templates + transcript (Mon 12/21, 3 PM)",
       "description": "Ezra builds one context file from them.",
-      "category": "week",
+      "category": "now",
       "priority": "high",
-      "src_section": "week",
+      "src_section": "today",
       "status": "pending",
       "who": "both",
-      "due": "2026-12-17",
-      "dueEnd": "",
-      "time": "12:00 PM"
+      "due": "2026-12-21",
+      "dueEnd": "2026-12-21",
+      "time": "3:00 PM"
     },
     {
       "id": "keldrick",
