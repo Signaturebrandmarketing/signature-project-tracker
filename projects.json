@@ -31,17 +31,18 @@
     },
     {
       "id": "award-balance-dec",
-      "title": "Award Care: Jacksonville balance ($950 due 12/21, #05599)",
-      "description": "$950 balance on #05599 (2-day series). #05597/#05598 canceled.",
-      "category": "money",
+      "title": "Award Care: #05599 canceled; start fresh when Sean is ready",
+      "description": "12/22 day off (providers after New Year). #05599 canceled per Ken.",
+      "category": "done",
       "priority": "high",
       "who": "you",
       "due": "2026-12-21",
       "dueEnd": "",
       "time": "",
-      "status": "pending",
+      "status": "done",
       "src_section": "money",
-      "detail": "Revised 12/21 at Ken's request: the series is now 2 days (Dec 8 + Dec 22) at $1,500 less $200/day = $2,600, less the $1,650 deposit = $950. #05597 and #05598 ($825 each) canceled; new Square invoice #05599 for $950 sent to Sean 12/21, due today, card only, reminder the day after. Check it's paid."
+      "detail": "12/21: Sean said a few providers want to wait until after New Year, so the 12/22 day is off. Ken: cancel #05599 for now and start fresh depending on what Sean wants. #05599 ($950) CANCELED 12/21 2:38 PM; its reminder won't go out. So far: Dec 8 content day done, $1,650 deposit paid (#05596).",
+      "doneAt": "2026-12-21T19:38:00+00:00"
     },
     {
       "id": "book-manuscript-fixes",
