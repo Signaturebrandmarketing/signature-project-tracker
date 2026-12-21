@@ -31,8 +31,8 @@
     },
     {
       "id": "award-balance-dec",
-      "title": "Award Care: two balance payments (12/14 + 12/21)",
-      "description": "Revised to a 2-day series. Check the new invoice is paid.",
+      "title": "Award Care: Jacksonville balance ($950 due 12/21, #05599)",
+      "description": "$950 balance on #05599 (2-day series). #05597/#05598 canceled.",
       "category": "money",
       "priority": "high",
       "who": "you",
@@ -40,7 +40,8 @@
       "dueEnd": "",
       "time": "",
       "status": "pending",
-      "src_section": "money"
+      "src_section": "money",
+      "detail": "Revised 12/21 at Ken's request: the series is now 2 days (Dec 8 + Dec 22) at $1,500 less $200/day = $2,600, less the $1,650 deposit = $950. #05597 and #05598 ($825 each) canceled; new Square invoice #05599 for $950 sent to Sean 12/21, due today, card only, reminder the day after. Check it's paid."
     },
     {
       "id": "book-manuscript-fixes",
@@ -527,15 +528,16 @@
       "id": "liveloop-mcp-talk-1221",
       "title": "Talk through the LiveLoop MCP connector (what it is, what it takes, pricing)",
       "description": "What it is, what it takes, pricing. Mon 12/21 1 PM, before the 3 PM Jake block.",
-      "category": "week",
+      "category": "done",
       "priority": "medium",
       "src_section": "week",
-      "status": "pending",
+      "status": "done",
       "who": "both",
       "due": "2026-12-21",
       "dueEnd": "",
       "time": "1:00 PM",
-      "detail": "Ken 12/20: revisit letting clients' and partners' AI assistants use LiveLoop through an MCP server. Claude explains what it would look like, what it takes to build (connector, 'Connect an assistant' keys, partner accounts, alerts), guardrails, pricing, and who pilots first (Jake / Agent OS or a Certified Photographer). Calendar: Mon 12/21 1:00-1:45 PM."
+      "detail": "DONE 12/21. Decisions: (1) Step 1 on Ken's own account first; Jake is Agent OS only. (2) Client connector included on every plan during the pilot. (3) Partners: referral for ambassadors, wholesale ($247/client) for agencies; never below $197. (4) A person approves every post during the pilot. (5) Pilot partner: Jennifer Thompson. Open: agency price rule (Ken thinking it over) and agency rules 1-5.",
+      "doneAt": "2026-12-21T19:10:00+00:00"
     },
     {
       "id": "lovable-card-update",
