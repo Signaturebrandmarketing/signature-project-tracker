@@ -13,8 +13,9 @@
       "due": "2026-12-11",
       "dueEnd": "2026-12-24",
       "time": "",
-      "status": "pending",
-      "src_section": "week"
+      "status": "done",
+      "src_section": "week",
+      "completedAt": "2026-12-18"
     },
     {
       "id": "atl-feb-wesley",
@@ -495,8 +496,9 @@
       "due": "2026-12-12",
       "dueEnd": "",
       "time": "",
-      "status": "pending",
-      "src_section": "later"
+      "status": "done",
+      "src_section": "later",
+      "completedAt": "2026-12-12"
     },
     {
       "id": "l-mc",
@@ -778,11 +780,12 @@
       "category": "now",
       "priority": "critical",
       "src_section": "today",
-      "status": "pending",
+      "status": "done",
       "who": "ezra",
       "due": "2026-12-18",
       "dueEnd": "",
-      "time": ""
+      "time": "",
+      "completedAt": "2026-12-18"
     },
     {
       "id": "senior-care-next",
