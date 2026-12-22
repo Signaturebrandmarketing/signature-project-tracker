@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-21T17:05:08.242172Z",
+  "lastUpdated": "2026-12-22T02:05:56.147261Z",
   "updatedBy": "Claude (tracker-sync)",
   "target": 95,
   "actionItems": [
@@ -28,21 +28,6 @@
       "due": "2027-12-01",
       "dueEnd": "",
       "time": ""
-    },
-    {
-      "id": "award-balance-dec",
-      "title": "Award Care: #05599 canceled; start fresh when Sean is ready",
-      "description": "12/22 day off (providers after New Year). #05599 canceled per Ken.",
-      "category": "done",
-      "priority": "high",
-      "who": "you",
-      "due": "2026-12-21",
-      "dueEnd": "",
-      "time": "",
-      "status": "done",
-      "src_section": "money",
-      "detail": "12/21: Sean said a few providers want to wait until after New Year, so the 12/22 day is off. Ken: cancel #05599 for now and start fresh depending on what Sean wants. #05599 ($950) CANCELED 12/21 2:38 PM; its reminder won't go out. So far: Dec 8 content day done, $1,650 deposit paid (#05596).",
-      "doneAt": "2026-12-21T19:38:00+00:00"
     },
     {
       "id": "book-manuscript-fixes",
@@ -136,9 +121,9 @@
       "src_section": "content"
     },
     {
-      "id": "c-series-ep4",
-      "title": "Content series Ep5: \"Designed, not photographed\"",
-      "description": "Talking head, same sitting as Ep3 and Ep4. A high-end look is designed.",
+      "id": "c-series-keep",
+      "title": "Content series Ep4: \"Keeping the brand\"",
+      "description": "Talking head, same sitting as Ep3. Keeping the whole brand high-end is the hard part.",
       "category": "content",
       "priority": "high",
       "who": "you",
@@ -149,9 +134,9 @@
       "src_section": "content"
     },
     {
-      "id": "c-series-keep",
-      "title": "Content series Ep4: \"Keeping the brand\"",
-      "description": "Talking head, same sitting as Ep3. Keeping the whole brand high-end is the hard part.",
+      "id": "c-series-ep4",
+      "title": "Content series Ep5: \"Designed, not photographed\"",
+      "description": "Talking head, same sitting as Ep3 and Ep4. A high-end look is designed.",
       "category": "content",
       "priority": "high",
       "who": "you",
@@ -171,6 +156,19 @@
       "status": "pending",
       "who": "you",
       "due": "2026-12-17",
+      "dueEnd": "",
+      "time": ""
+    },
+    {
+      "id": "credential-cleanup-ok",
+      "title": "OK me to clean saved keys out of 6 files",
+      "description": "The credential scan found keys saved in plain text in 6 files. Say the word and I move them to the keys file.",
+      "category": "decide",
+      "priority": "medium",
+      "src_section": "decide",
+      "status": "pending",
+      "who": "you",
+      "due": "",
       "dueEnd": "",
       "time": ""
     },
@@ -292,6 +290,19 @@
       "src_section": "content"
     },
     {
+      "id": "ezra-watch-1221",
+      "title": "Ezra: watch the scheduler catch-up and date-move change (first week)",
+      "description": "Both went live 12/21. Check daily for give-ups and date mismatches.",
+      "category": "ezra",
+      "priority": "medium",
+      "src_section": "ezra",
+      "status": "pending",
+      "who": "ezra",
+      "due": "2026-12-28",
+      "dueEnd": "",
+      "time": ""
+    },
+    {
       "id": "feature-ok-jen-sylvia",
       "title": "Jennifer + Sylvia: OK to feature them?",
       "description": "Toni and Jessica said yes.",
@@ -340,7 +351,7 @@
       "due": "2026-12-28",
       "dueEnd": "",
       "time": "",
-      "status": "open",
+      "status": "pending",
       "src_section": "threads"
     },
     {
@@ -526,19 +537,17 @@
       "src_section": "week"
     },
     {
-      "id": "liveloop-mcp-talk-1221",
-      "title": "Talk through the LiveLoop MCP connector (what it is, what it takes, pricing)",
-      "description": "What it is, what it takes, pricing. Mon 12/21 1 PM, before the 3 PM Jake block.",
-      "category": "done",
+      "id": "liveloop-connector-next",
+      "title": "LiveLoop connector: reconnect, then tell Jennifer she's the pilot partner",
+      "description": "Reconnect the connector to get the brand-kit tools and try them; tell Jennifer; decide agency rules + price rule.",
+      "category": "week",
       "priority": "medium",
       "src_section": "week",
-      "status": "done",
-      "who": "both",
-      "due": "2026-12-21",
+      "status": "pending",
+      "who": "you",
+      "due": "2026-12-23",
       "dueEnd": "",
-      "time": "1:00 PM",
-      "detail": "DONE 12/21. Decisions: (1) Step 1 on Ken's own account first; Jake is Agent OS only. (2) Client connector included on every plan during the pilot. (3) Partners: referral for ambassadors, wholesale ($247/client) for agencies; never below $197. (4) A person approves every post during the pilot. (5) Pilot partner: Jennifer Thompson. Open: agency price rule (Ken thinking it over) and agency rules 1-5.",
-      "doneAt": "2026-12-21T19:10:00+00:00"
+      "time": ""
     },
     {
       "id": "lovable-card-update",
@@ -775,17 +784,30 @@
       "src_section": "decide"
     },
     {
-      "id": "shanita-1221",
-      "title": "Shanita brain dump (Mon 12/21, 11 AM)",
-      "description": "Done 12/21. Plan deck sent; follow-up Zoom Tue 12/22 10 AM.",
-      "category": "done",
+      "id": "shanita-1222",
+      "title": "Shanita + Miguel: walk through the plan (Tue 12/22, 10 AM, Zoom)",
+      "description": "Open with her 9 AM Voice Note. Dashboard slide, timeline, investment, next steps. Goal: her yes this week. Get Miguel's email.",
+      "category": "now",
       "priority": "high",
-      "src_section": "week",
-      "status": "done",
+      "src_section": "today",
+      "status": "pending",
       "who": "you",
-      "due": "2026-12-21",
+      "due": "2026-12-22",
       "dueEnd": "",
-      "time": "11:00 AM"
+      "time": "10:00 AM"
+    },
+    {
+      "id": "shanita-after-yes",
+      "title": "After Shanita's yes: first invoice, Miguel kickoff, texting registration",
+      "description": "$1,498.50 invoice (Stripe or Square), 30-min kickoff with Miguel, she registers the texting number, her form questions + Mailchimp list. Cancel her $197 LiveLoop at go-live 12/31. Decide the logo price.",
+      "category": "money",
+      "priority": "high",
+      "src_section": "money",
+      "status": "pending",
+      "who": "both",
+      "due": "2026-12-23",
+      "dueEnd": "",
+      "time": ""
     },
     {
       "id": "sms-number-a2p",
@@ -895,7 +917,7 @@
     {
       "id": "wic-cohort-jan7",
       "title": "WIC new cohort begins Thu 1/7, 7 PM ET",
-      "description": "Email 1 set for 12/18; Email 2 on 1/4. Send teacher names to Ezra.",
+      "description": "Email 1 sent 12/18; Email 2 on 1/4. Send teacher names to Ezra.",
       "category": "week",
       "priority": "high",
       "src_section": "week",
@@ -959,6 +981,20 @@
       "src_section": ""
     },
     {
+      "id": "award-balance-dec",
+      "title": "Award Care: #05599 canceled; start fresh when Sean is ready",
+      "description": "12/22 day off (providers after New Year). #05599 canceled per Ken.",
+      "category": "done",
+      "priority": "high",
+      "who": "you",
+      "due": "2026-12-21",
+      "dueEnd": "",
+      "time": "",
+      "status": "done",
+      "doneAt": "2026-12-21T19:38:00+00:00",
+      "src_section": ""
+    },
+    {
       "id": "ghl-app-key-rotation",
       "title": "GHL app keys: webhook fix go + swap the app's client key",
       "description": "Done 12/20: app key swapped (all 11 sub-accounts reconnected, old key deleted) and the webhook fix is live before GHL's 12/21 key change.",
@@ -970,6 +1006,20 @@
       "time": "",
       "status": "done",
       "doneAt": "2026-12-21T00:25:00+00:00",
+      "src_section": ""
+    },
+    {
+      "id": "liveloop-mcp-talk-1221",
+      "title": "Talk through the LiveLoop MCP connector (what it is, what it takes, pricing)",
+      "description": "What it is, what it takes, pricing. Mon 12/21 1 PM, before the 3 PM Jake block.",
+      "category": "done",
+      "priority": "medium",
+      "who": "both",
+      "due": "2026-12-21",
+      "dueEnd": "",
+      "time": "",
+      "status": "done",
+      "doneAt": "2026-12-21T19:10:00+00:00",
       "src_section": ""
     },
     {
@@ -987,69 +1037,18 @@
       "src_section": ""
     },
     {
-      "id": "shanita-1222",
-      "title": "Shanita + Miguel: walk through the plan (Tue 12/22, 10 AM, Zoom)",
-      "description": "Open with her 9 AM Voice Note. Dashboard slide, timeline, investment, next steps. Goal: her yes this week. Get Miguel's email.",
-      "category": "now",
+      "id": "shanita-1221",
+      "title": "Shanita brain dump (Mon 12/21, 11 AM)",
+      "description": "Done 12/21. Plan deck sent; follow-up Zoom Tue 12/22 10 AM.",
+      "category": "done",
       "priority": "high",
-      "src_section": "today",
-      "status": "pending",
       "who": "you",
-      "due": "2026-12-22",
+      "due": "2026-12-21",
       "dueEnd": "",
-      "time": "10:00 AM"
-    },
-    {
-      "id": "shanita-after-yes",
-      "title": "After Shanita's yes: first invoice, Miguel kickoff, texting registration",
-      "description": "$1,498.50 invoice (Stripe or Square), 30-min kickoff with Miguel, she registers the texting number, her form questions + Mailchimp list. Cancel her $197 LiveLoop at go-live 12/31. Decide the logo price.",
-      "category": "money",
-      "priority": "high",
-      "src_section": "money",
-      "status": "pending",
-      "who": "both",
-      "due": "2026-12-23",
-      "dueEnd": "",
-      "time": ""
-    },
-    {
-      "id": "liveloop-connector-next",
-      "title": "LiveLoop connector: reconnect, then tell Jennifer she's the pilot partner",
-      "description": "Reconnect the connector to get the brand-kit tools and try them; tell Jennifer; decide agency rules + price rule.",
-      "category": "week",
-      "priority": "medium",
-      "src_section": "week",
-      "status": "pending",
-      "who": "you",
-      "due": "2026-12-23",
-      "dueEnd": "",
-      "time": ""
-    },
-    {
-      "id": "credential-cleanup-ok",
-      "title": "OK me to clean saved keys out of 6 files",
-      "description": "The credential scan found keys saved in plain text in 6 files. Say the word and I move them to the keys file.",
-      "category": "decide",
-      "priority": "medium",
-      "src_section": "decide",
-      "status": "pending",
-      "who": "you",
-      "due": "",
-      "dueEnd": "",
-      "time": ""
-    },
-    {
-      "id": "ezra-watch-1221",
-      "title": "Ezra: watch the scheduler catch-up and date-move change (first week)",
-      "description": "Both went live 12/21. Check daily for give-ups and date mismatches.",
-      "category": "ezra",
-      "priority": "medium",
-      "src_section": "ezra",
-      "status": "pending",
-      "who": "ezra",
-      "due": "2026-12-28",
-      "dueEnd": "",
-      "time": ""
+      "time": "",
+      "status": "done",
+      "doneAt": "2026-12-21T23:50:00+00:00",
+      "src_section": ""
     }
   ],
   "costs": {
