@@ -332,16 +332,16 @@
     },
     {
       "id": "harts-harbor-1215",
-      "title": "Award Care: attach the offers and send the email to Zeke (CC Sean)",
-      "description": "Postponed to next week. Draft to Zeke (CC Sean) is in Gmail Drafts; attach the offers and send. #05599 was already canceled 12/21, nothing goes out from Square.",
-      "category": "now",
+      "title": "Award Care: email to Zeke SENT 12/21 — watch for his reply and Sean's chime-in",
+      "description": "Sent 12/21 7:58 PM to Zeke Langsam, CC Sean Robinson Jr. (SVP of Operations), with the refreshed pricing sheet (1 or 2 community pilot, held through 1/31/2027) + 2 overviews. Asks for a 30-min Zoom next week. Nudge if no reply by 12/28.",
+      "category": "waiting",
       "priority": "high",
       "who": "you",
-      "due": "2026-12-22",
+      "due": "2026-12-28",
       "dueEnd": "",
       "time": "",
-      "status": "pending",
-      "src_section": "today"
+      "status": "open",
+      "src_section": "threads"
     },
     {
       "id": "higgsfield-jingle",
