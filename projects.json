@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-23T17:05:59.167012Z",
+  "lastUpdated": "2026-12-23T23:06:41.815196Z",
   "updatedBy": "Claude (tracker-sync)",
   "target": 95,
   "actionItems": [
@@ -837,14 +837,27 @@
     },
     {
       "id": "shanita-after-yes",
-      "title": "After Shanita's yes: first invoice, Miguel kickoff, texting registration",
-      "description": "Next: submit the business part in her account; second part waits on Miguel posting two pages.",
+      "title": "Shanita: submit the texting registration",
+      "description": "Filled in, not submitted. One line needed on the website first, then Ken submits.",
       "category": "money",
       "priority": "high",
       "src_section": "money",
       "status": "pending",
       "who": "both",
-      "due": "2026-12-23",
+      "due": "2026-12-26",
+      "dueEnd": "",
+      "time": ""
+    },
+    {
+      "id": "shanita-ebook-1226",
+      "title": "Shanita: talk through the e-book refresh and the Facebook group",
+      "description": "The e-book arrived 12/23. Keep the writing, redesign the look. Talk it through on 12/26.",
+      "category": "money",
+      "priority": "high",
+      "src_section": "money",
+      "status": "pending",
+      "who": "both",
+      "due": "2026-12-26",
       "dueEnd": "",
       "time": ""
     },
