@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-23T23:06:41.815196Z",
+  "lastUpdated": "2026-12-24T02:06:06.661290Z",
   "updatedBy": "Claude (tracker-sync)",
   "target": 95,
   "actionItems": [
@@ -446,6 +446,19 @@
       "time": ""
     },
     {
+      "id": "jonathan-liveloop-47",
+      "title": "Jonathan: waiting for him to sign up for LiveLoop",
+      "description": "Private link sent 12/23; LiveLoop setup starts once he signs up.",
+      "category": "week",
+      "priority": "high",
+      "src_section": "week",
+      "status": "pending",
+      "who": "them",
+      "due": "2026-12-28",
+      "dueEnd": "",
+      "time": ""
+    },
+    {
       "id": "keldrick",
       "title": "Keldrick (Certified Photographer): no reply yet",
       "description": "He hasn't applied.",
@@ -574,20 +587,6 @@
       "due": "2026-12-23",
       "dueEnd": "",
       "time": ""
-    },
-    {
-      "id": "lovable-card-update",
-      "title": "Update the Lovable payment card",
-      "description": "Done 12/23.",
-      "category": "done",
-      "priority": "high",
-      "src_section": "",
-      "status": "done",
-      "who": "ken",
-      "due": "2026-12-21",
-      "dueEnd": "2026-12-26",
-      "time": "8:30 AM",
-      "doneAt": "2026-12-23T23:20:00+00:00"
     },
     {
       "id": "m-award",
@@ -720,17 +719,17 @@
       "time": ""
     },
     {
-      "id": "miguel-kickoff-1223",
-      "title": "Kickoff with Miguel, SW Accounting Solutions (Wed 12/23, 2 PM, Zoom)",
-      "description": "One-hour Zoom. Agenda is ready.",
-      "category": "week",
+      "id": "miguel-next-steps-1223",
+      "title": "Submit the texting registration, then reconnect with Miguel",
+      "description": "Registration is ready, not submitted. Miguel is out 12/26 to 1/11.",
+      "category": "money",
       "priority": "high",
-      "src_section": "week",
+      "src_section": "money",
       "status": "pending",
-      "who": "you",
-      "due": "2026-12-23",
-      "dueEnd": "",
-      "time": "2:00 PM"
+      "who": "both",
+      "due": "2026-12-24",
+      "dueEnd": "2026-12-26",
+      "time": "9:00 AM"
     },
     {
       "id": "o-anna",
@@ -839,7 +838,7 @@
     {
       "id": "shanita-after-yes",
       "title": "Shanita: submit the texting registration",
-      "description": "Filled in, not submitted. One line needed on the website first, then Ken submits.",
+      "description": "Filled in and checked; ready for the final submit.",
       "category": "money",
       "priority": "high",
       "src_section": "money",
@@ -926,6 +925,19 @@
       "time": "",
       "status": "pending",
       "src_section": "later"
+    },
+    {
+      "id": "sw-policy-pages-fix",
+      "title": "Miguel: test each of the 3 website forms",
+      "description": "Send one test through each form and confirm it arrives.",
+      "category": "money",
+      "priority": "high",
+      "src_section": "money",
+      "status": "pending",
+      "who": "them",
+      "due": "2026-12-26",
+      "dueEnd": "",
+      "time": ""
     },
     {
       "id": "t2027-01",
@@ -1046,20 +1058,6 @@
       "src_section": "threads"
     },
     {
-      "id": "atl-feb-wesley",
-      "title": "Atlanta in February: open the next date and move the one booked client",
-      "description": "Atlanta moved from Jan 30 to Jan 23. One client moves to the February Atlanta date (Feb 20 or 27) once he picks.",
-      "category": "done",
-      "priority": "medium",
-      "who": "ken",
-      "due": "2026-12-20",
-      "dueEnd": "",
-      "time": "",
-      "status": "done",
-      "doneAt": "2026-12-21T01:30:00+00:00",
-      "src_section": ""
-    },
-    {
       "id": "award-balance-dec",
       "title": "Award Care: #05599 canceled; start fresh when Sean is ready",
       "description": "12/22 day off (providers after New Year). #05599 canceled per Ken.",
@@ -1071,20 +1069,6 @@
       "time": "",
       "status": "done",
       "doneAt": "2026-12-21T19:38:00+00:00",
-      "src_section": ""
-    },
-    {
-      "id": "ghl-app-key-rotation",
-      "title": "GHL app keys: webhook fix go + swap the app's client key",
-      "description": "Done 12/20: app key swapped (all 11 sub-accounts reconnected, old key deleted) and the webhook fix is live before GHL's 12/21 key change.",
-      "category": "done",
-      "priority": "high",
-      "who": "ken",
-      "due": "2026-12-20",
-      "dueEnd": "",
-      "time": "",
-      "status": "done",
-      "doneAt": "2026-12-21T00:25:00+00:00",
       "src_section": ""
     },
     {
@@ -1102,6 +1086,20 @@
       "src_section": ""
     },
     {
+      "id": "lovable-card-update",
+      "title": "Update the Lovable payment card",
+      "description": "Done 12/23.",
+      "category": "done",
+      "priority": "high",
+      "who": "ken",
+      "due": "2026-12-23",
+      "dueEnd": "",
+      "time": "",
+      "status": "done",
+      "doneAt": "2026-12-23T23:20:00+00:00",
+      "src_section": ""
+    },
+    {
       "id": "meta-ads-signature-session-1223",
       "title": "Two Signature Session ads turned on through Jan 2",
       "description": "",
@@ -1113,6 +1111,20 @@
       "time": "",
       "status": "done",
       "doneAt": "2026-12-23T14:38:00+00:00",
+      "src_section": ""
+    },
+    {
+      "id": "miguel-kickoff-1223",
+      "title": "Kickoff with Miguel, SW Accounting Solutions (Wed 12/23, 2 PM, Zoom)",
+      "description": "One-hour Zoom. Agenda is ready.",
+      "category": "done",
+      "priority": "high",
+      "who": "you",
+      "due": "2026-12-23",
+      "dueEnd": "",
+      "time": "",
+      "status": "done",
+      "doneAt": "2026-12-23T20:36:00+00:00",
       "src_section": ""
     },
     {
