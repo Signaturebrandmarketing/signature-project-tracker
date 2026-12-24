@@ -356,14 +356,14 @@
     },
     {
       "id": "harts-harbor-1215",
-      "title": "Award Care: email to Zeke SENT 12/21 \u2014 watch for his reply and Sean's chime-in",
-      "description": "Nudge if no reply by 12/28.",
+      "title": "Award Care: follow up with Zeke Mon 12/28 (email sent 12/21)",
+      "description": "Check for a reply first; if none, a short follow-up in the same thread.",
       "category": "waiting",
       "priority": "high",
       "who": "you",
       "due": "2026-12-28",
       "dueEnd": "",
-      "time": "",
+      "time": "10:00 AM",
       "status": "pending",
       "src_section": "threads"
     },
