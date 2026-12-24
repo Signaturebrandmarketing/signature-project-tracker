@@ -875,6 +875,19 @@
       "time": ""
     },
     {
+      "id": "email-switch-godaddy-1228",
+      "title": "Move two old email addresses into Google",
+      "description": "Saves the monthly cost of two old mailboxes. Both addresses keep working. 10:30 AM on 12/28.",
+      "category": "week",
+      "priority": "medium",
+      "src_section": "week",
+      "status": "pending",
+      "who": "both",
+      "due": "2026-12-28",
+      "dueEnd": "",
+      "time": "10:30 AM"
+    },
+    {
       "id": "sms-number-a2p",
       "title": "Texting number (863) + approval",
       "description": "Consent checkbox is live (12/10). Next: Sunbiz → buy the number → you enter the legal name/EIN in GHL Trust Center → Ezra submits → 1–6 weeks.",
