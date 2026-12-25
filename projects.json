@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-24T17:05:44.051839Z",
+  "lastUpdated": "2026-12-25T02:06:16.397897Z",
   "updatedBy": "Claude (tracker-sync)",
   "target": 95,
   "actionItems": [
@@ -734,7 +734,7 @@
     {
       "id": "miguel-next-steps-1223",
       "title": "Waiting on Miguel: holiday dates on the website calendar",
-      "description": "The website forms are tested and working. Miguel is out 12/26 to 1/11.",
+      "description": "Website forms tested and working. Calendar still open while Shanita is away; Miguel is out 12/26 to 1/11.",
       "category": "money",
       "priority": "high",
       "src_section": "money",
@@ -851,7 +851,7 @@
     {
       "id": "shanita-after-yes",
       "title": "Shanita: submit the texting registration",
-      "description": "Filled in and checked; ready for the final submit.",
+      "description": "Waiting on the Terms page age line, then a re-scan and the final submit.",
       "category": "money",
       "priority": "high",
       "src_section": "money",
@@ -942,7 +942,7 @@
     {
       "id": "sw-policy-pages-fix",
       "title": "Miguel: test each of the 3 website forms",
-      "description": "Send one test through each form and confirm it arrives.",
+      "description": "All 3 forms tested; each showed thank-you and emailed a copy.",
       "category": "money",
       "priority": "high",
       "src_section": "money",
@@ -951,6 +951,19 @@
       "due": "2026-12-26",
       "dueEnd": "",
       "time": ""
+    },
+    {
+      "id": "sw-remove-holiday-note-0104",
+      "title": "Take the holiday note off Shanita's scheduling page",
+      "description": "Put the line back to the normal wording with Ken's OK; confirm the test booking was canceled.",
+      "category": "money",
+      "priority": "high",
+      "src_section": "money",
+      "status": "pending",
+      "who": "ezra",
+      "due": "2027-01-04",
+      "dueEnd": "",
+      "time": "9:00 AM"
     },
     {
       "id": "sw-texting-approval-1230",
@@ -1032,6 +1045,19 @@
       "time": "7 PM"
     },
     {
+      "id": "wic-thursday-reminder-reset-0104",
+      "title": "Reset the WIC Thursday reminder email before January 7",
+      "description": "Turned off 12/24 for the holiday. With Ken's OK, add members back and turn it on.",
+      "category": "money",
+      "priority": "high",
+      "src_section": "money",
+      "status": "pending",
+      "who": "both",
+      "due": "2027-01-04",
+      "dueEnd": "2027-01-06",
+      "time": "11:00 AM"
+    },
+    {
       "id": "wic-tiktok-delete",
       "title": "Delete the 7 old WIC Voice Notes on TikTok",
       "description": "Other platforms are already cleaned up; TikTok needs your login.",
@@ -1082,34 +1108,6 @@
       "time": "",
       "status": "pending",
       "src_section": "threads"
-    },
-    {
-      "id": "award-balance-dec",
-      "title": "Award Care: #05599 canceled; start fresh when Sean is ready",
-      "description": "12/22 day off (providers after New Year). #05599 canceled per Ken.",
-      "category": "done",
-      "priority": "high",
-      "who": "you",
-      "due": "2026-12-21",
-      "dueEnd": "",
-      "time": "",
-      "status": "done",
-      "doneAt": "2026-12-21T19:38:00+00:00",
-      "src_section": ""
-    },
-    {
-      "id": "liveloop-mcp-talk-1221",
-      "title": "Talk through the LiveLoop MCP connector (what it is, what it takes, pricing)",
-      "description": "What it is, what it takes, pricing. Mon 12/21 1 PM, before the 3 PM Jake block.",
-      "category": "done",
-      "priority": "medium",
-      "who": "both",
-      "due": "2026-12-21",
-      "dueEnd": "",
-      "time": "",
-      "status": "done",
-      "doneAt": "2026-12-21T19:10:00+00:00",
-      "src_section": ""
     },
     {
       "id": "lovable-card-update",
@@ -1165,20 +1163,6 @@
       "time": "",
       "status": "done",
       "doneAt": "2026-12-23T15:12:37+00:00",
-      "src_section": ""
-    },
-    {
-      "id": "shanita-1221",
-      "title": "Shanita brain dump (Mon 12/21, 11 AM)",
-      "description": "Done 12/21. Plan deck sent; follow-up Zoom Tue 12/22 10 AM.",
-      "category": "done",
-      "priority": "high",
-      "who": "you",
-      "due": "2026-12-21",
-      "dueEnd": "",
-      "time": "",
-      "status": "done",
-      "doneAt": "2026-12-21T23:50:00+00:00",
       "src_section": ""
     },
     {
