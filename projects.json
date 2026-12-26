@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-25T17:06:19.819884Z",
+  "lastUpdated": "2026-12-26T02:05:53.028523Z",
   "updatedBy": "Claude (tracker-sync)",
   "target": 95,
   "actionItems": [
@@ -602,6 +602,19 @@
       "time": ""
     },
     {
+      "id": "liveloop-paste-script-1229",
+      "title": "LiveLoop: explore pasting your own script",
+      "description": "Pros and cons first. Nothing is approved to build.",
+      "category": "week",
+      "priority": "high",
+      "src_section": "week",
+      "status": "pending",
+      "who": "both",
+      "due": "2026-12-29",
+      "dueEnd": "2026-12-31",
+      "time": ""
+    },
+    {
       "id": "m-award",
       "title": "Award Care pilot: on hold",
       "description": "Agreement + BAA are ready. Before signing: Sunbiz, attorney on the BAA, GHL HIPAA plan.",
@@ -1110,6 +1123,20 @@
       "src_section": "threads"
     },
     {
+      "id": "elevenlabs-payment-1225",
+      "title": "Voice tool account active again",
+      "description": "",
+      "category": "done",
+      "priority": "low",
+      "who": "",
+      "due": "2026-12-25",
+      "dueEnd": "",
+      "time": "",
+      "status": "done",
+      "doneAt": "2026-12-26T01:33:00+00:00",
+      "src_section": ""
+    },
+    {
       "id": "lovable-card-update",
       "title": "Update the Lovable payment card",
       "description": "Done 12/23.",
@@ -1166,34 +1193,6 @@
       "src_section": ""
     },
     {
-      "id": "shanita-1222-6pm",
-      "title": "Shanita: follow-up call (Tue 12/22, 6 PM, Zoom)",
-      "description": "Settle scope extras, who approves while she is away, and the phone number.",
-      "category": "done",
-      "priority": "critical",
-      "who": "you",
-      "due": "2026-12-22",
-      "dueEnd": "",
-      "time": "",
-      "status": "done",
-      "doneAt": "2026-12-22T23:47:00+00:00",
-      "src_section": ""
-    },
-    {
-      "id": "shanita-invoice-1",
-      "title": "Shanita: first invoice sent, due Wed 12/23",
-      "description": "First half of the build invoice is sent. Ezra checks whether it's paid.",
-      "category": "done",
-      "priority": "high",
-      "who": "ezra",
-      "due": "2026-12-22",
-      "dueEnd": "",
-      "time": "",
-      "status": "done",
-      "doneAt": "2026-12-22T23:44:00+00:00",
-      "src_section": ""
-    },
-    {
       "id": "sw-logo-1223",
       "title": "Miguel's logo added to the SW Accounting LiveLoop account",
       "description": "",
@@ -1204,7 +1203,7 @@
       "dueEnd": "",
       "time": "",
       "status": "done",
-      "doneAt": "2026-12-23T16:03:00+00:00",
+      "doneAt": "2026-12-23T16:03:37+00:00",
       "src_section": ""
     }
   ],
