@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-27T02:05:22.627510Z",
+  "lastUpdated": "2026-12-27T17:05:51.347328Z",
   "updatedBy": "Claude (tracker-sync)",
   "target": 95,
   "actionItems": [
@@ -344,7 +344,7 @@
     {
       "id": "ezra-ads-compare-1230",
       "title": "Compare the Signature Session and AI Branding ads and bring the numbers",
-      "description": "Session, AI Branding and LiveLoop video ads: cost per page visit, bookings and clicks, plus retargeting audience size. Ads end Jan 2 and Jan 8.",
+      "description": "Session, AI Branding and LiveLoop video ads: page visits, bookings, clicks, retargeting audience size. Ads end Jan 2 and Jan 8.",
       "category": "ezra",
       "priority": "low",
       "src_section": "ezra",
@@ -409,7 +409,7 @@
     {
       "id": "ghl-deliverability-repair",
       "title": "Email repair: decide on the scheduled list sends",
-      "description": "Decide how the next whole-list sends go out while sender reputation recovers.",
+      "description": "Plan: personal notes to engaged readers via GHL, whole-list sends via Square. Decide the plan this week.",
       "category": "week",
       "priority": "high",
       "src_section": "week",
