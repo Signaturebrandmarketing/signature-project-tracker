@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-26T17:06:58.326926Z",
+  "lastUpdated": "2026-12-27T02:05:22.627510Z",
   "updatedBy": "Claude (tracker-sync)",
   "target": 95,
   "actionItems": [
@@ -160,6 +160,32 @@
       "time": ""
     },
     {
+      "id": "chi-ife-connect-1230",
+      "title": "Chi-Ife: connect on a few details, start sharing her promos",
+      "description": "Her promo video is scheduled Wed 12/30 at noon on the SBM Facebook and Instagram pages. Tag her after it posts.",
+      "category": "week",
+      "priority": "high",
+      "src_section": "week",
+      "status": "pending",
+      "who": "both",
+      "due": "2026-12-30",
+      "dueEnd": "",
+      "time": ""
+    },
+    {
+      "id": "chi-ife-square-1230",
+      "title": "Chi-Ife's client email goes out Wed 12/30 at 10 AM",
+      "description": "Scheduled through Square to the whole list.",
+      "category": "week",
+      "priority": "high",
+      "src_section": "week",
+      "status": "pending",
+      "who": "ezra",
+      "due": "2026-12-30",
+      "dueEnd": "",
+      "time": "10:00 AM"
+    },
+    {
       "id": "credential-cleanup-ok",
       "title": "OK me to clean saved keys out of 6 files",
       "description": "Keys found saved in plain text; say the word and they move to the keys file.",
@@ -290,6 +316,19 @@
       "time": "10:30 AM"
     },
     {
+      "id": "ensali-square-send-1230",
+      "title": "Ensali's client email: on hold, pick a date",
+      "description": "Ready as a Square draft. Nothing goes out until Ken picks a date.",
+      "category": "decide",
+      "priority": "medium",
+      "src_section": "decide",
+      "status": "pending",
+      "who": "you",
+      "due": "",
+      "dueEnd": "",
+      "time": ""
+    },
+    {
       "id": "explainer-promo-brief",
       "title": "Explainer videos: which accounts, which videos, when",
       "description": "Videos are done. Say which accounts, which videos and when.",
@@ -342,6 +381,19 @@
       "time": ""
     },
     {
+      "id": "fal-balance-1226",
+      "title": "Add credit at fal.ai",
+      "description": "Balance is low; LiveLoop story videos pause if it runs out. Planned for Sun 12/27.",
+      "category": "money",
+      "priority": "high",
+      "src_section": "money",
+      "status": "pending",
+      "who": "you",
+      "due": "2026-12-29",
+      "dueEnd": "",
+      "time": ""
+    },
+    {
       "id": "feature-ok-jen-sylvia",
       "title": "Jennifer + Sylvia: OK to feature them?",
       "description": "Toni and Jessica said yes.",
@@ -358,12 +410,12 @@
       "id": "ghl-deliverability-repair",
       "title": "Email repair: decide on the scheduled list sends",
       "description": "Decide how the next whole-list sends go out while sender reputation recovers.",
-      "category": "now",
+      "category": "week",
       "priority": "high",
-      "src_section": "today",
+      "src_section": "week",
       "status": "pending",
-      "who": "ken",
-      "due": "2026-12-22",
+      "who": "you",
+      "due": "2026-12-28",
       "dueEnd": "",
       "time": ""
     },
@@ -493,7 +545,7 @@
       "who": "you",
       "due": "",
       "dueEnd": "",
-      "time": "",
+      "time": "4 PM",
       "status": "pending",
       "src_section": "threads"
     },
@@ -914,6 +966,19 @@
       "src_section": "decide"
     },
     {
+      "id": "square-plus-locations-0115",
+      "title": "Square Plus: turn off unused locations before the trial ends 1/17",
+      "description": "Plan renews on its own after Jan 17; fewer locations lowers the cost.",
+      "category": "money",
+      "priority": "high",
+      "src_section": "money",
+      "status": "pending",
+      "who": "you",
+      "due": "2027-01-11",
+      "dueEnd": "",
+      "time": ""
+    },
+    {
       "id": "stacy-kit",
       "title": "Stacy: watch her start LiveLoop setup",
       "description": "Setup note sent 12/10. The 9 AM stuck-client email flags her if she doesn't start; weekday nudges go to her too.",
@@ -1031,6 +1096,19 @@
       "time": "10:00 AM"
     },
     {
+      "id": "tharon-atlanta-reply-1226",
+      "title": "Tharon: waiting on times for a quick call (ambassador program)",
+      "description": "Replied 12/26. On the call: the ambassador program and the annual refresh.",
+      "category": "week",
+      "priority": "high",
+      "src_section": "week",
+      "status": "pending",
+      "who": "them",
+      "due": "2026-12-30",
+      "dueEnd": "",
+      "time": ""
+    },
+    {
       "id": "wic-carousels-time-freedom",
       "title": "WIC carousels: fix 'time, freedom' on 5 slides (12/21 post HELD)",
       "description": "12/21 post held. Fix in WIC's LiveLoop, then re-approve.",
@@ -1137,31 +1215,17 @@
       "src_section": ""
     },
     {
-      "id": "lovable-card-update",
-      "title": "Update the Lovable payment card",
-      "description": "Done 12/23.",
+      "id": "liveloop-talk-to-ken-1226",
+      "title": "Talk to Ken First button is live on the LiveLoop page",
+      "description": "",
       "category": "done",
-      "priority": "high",
-      "who": "ken",
-      "due": "2026-12-23",
+      "priority": "low",
+      "who": "",
+      "due": "2026-12-26",
       "dueEnd": "",
       "time": "",
       "status": "done",
-      "doneAt": "2026-12-23T23:20:00+00:00",
-      "src_section": ""
-    },
-    {
-      "id": "miguel-kickoff-1223",
-      "title": "Kickoff with Miguel, SW Accounting Solutions (Wed 12/23, 2 PM, Zoom)",
-      "description": "One-hour Zoom. Agenda is ready.",
-      "category": "done",
-      "priority": "high",
-      "who": "you",
-      "due": "2026-12-23",
-      "dueEnd": "",
-      "time": "",
-      "status": "done",
-      "doneAt": "2026-12-23T20:36:00+00:00",
+      "doneAt": "2026-12-26T17:45:00+00:00",
       "src_section": ""
     },
     {
