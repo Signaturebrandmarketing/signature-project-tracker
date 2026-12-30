@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-29T17:05:58.670576Z",
+  "lastUpdated": "2026-12-30T02:06:17.585532Z",
   "updatedBy": "Claude (tracker-sync)",
   "target": 95,
   "actionItems": [
@@ -41,6 +41,19 @@
       "time": "",
       "status": "pending",
       "src_section": "later"
+    },
+    {
+      "id": "bts-headshot-ad-1230",
+      "title": "Behind-the-scenes headshot video: turn the ad on?",
+      "description": "Ad is built and off. Ezra checks views Wednesday morning; Ken gives the yes.",
+      "category": "week",
+      "priority": "high",
+      "src_section": "week",
+      "status": "pending",
+      "who": "both",
+      "due": "2026-12-30",
+      "dueEnd": "",
+      "time": ""
     },
     {
       "id": "c-ambassador",
@@ -383,7 +396,7 @@
     {
       "id": "fal-balance-1226",
       "title": "Add credit at fal.ai",
-      "description": "Balance is low; LiveLoop story videos pause if it runs out. Planned for Sun 12/27.",
+      "description": "Balance is low; LiveLoop story videos pause if it runs out. Top-up planned.",
       "category": "money",
       "priority": "high",
       "src_section": "money",
@@ -435,11 +448,11 @@
     {
       "id": "harts-harbor-1215",
       "title": "Award Care: follow up with Zeke Mon 12/28 (email sent 12/21)",
-      "description": "Check for a reply first; if none, a short follow-up in the same thread.",
+      "description": "Follow-up sent 12/28. Waiting on a reply.",
       "category": "waiting",
       "priority": "high",
       "who": "you",
-      "due": "2026-12-28",
+      "due": "2027-01-05",
       "dueEnd": "",
       "time": "10:00 AM",
       "status": "pending",
@@ -513,13 +526,13 @@
     {
       "id": "jake-1217",
       "title": "Jake / Agent OS: templates + transcript",
-      "description": "Was Mon 12/21 3 PM. Mark done if it happened; otherwise send me the templates + transcript link.",
-      "category": "now",
+      "description": "Ken's reply sent 12/28. Waiting on the revised agreement, then Ken's attorney.",
+      "category": "waiting",
       "priority": "high",
-      "src_section": "today",
+      "src_section": "threads",
       "status": "pending",
       "who": "both",
-      "due": "2026-12-22",
+      "due": "",
       "dueEnd": "2026-12-22",
       "time": ""
     },
@@ -665,6 +678,19 @@
       "time": "",
       "status": "pending",
       "src_section": "week"
+    },
+    {
+      "id": "latecie-restart-1229",
+      "title": "Latecie: feature her books",
+      "description": "Kit email sent 12/29. Waiting on her book links; then Ezra brings ideas.",
+      "category": "week",
+      "priority": "high",
+      "src_section": "week",
+      "status": "pending",
+      "who": "both",
+      "due": "",
+      "dueEnd": "",
+      "time": ""
     },
     {
       "id": "liveloop-connector-next",
@@ -823,19 +849,6 @@
       "time": ""
     },
     {
-      "id": "miguel-next-steps-1223",
-      "title": "Waiting on Miguel: holiday dates on the website calendar",
-      "description": "Website forms tested and working. Calendar still open while Shanita is away; Miguel is out 12/26 to 1/11.",
-      "category": "money",
-      "priority": "high",
-      "src_section": "money",
-      "status": "pending",
-      "who": "both",
-      "due": "2026-12-24",
-      "dueEnd": "2026-12-26",
-      "time": "9:00 AM"
-    },
-    {
       "id": "o-anna",
       "title": "Anna / WFG",
       "description": "Deferred.",
@@ -914,6 +927,19 @@
       "src_section": "threads"
     },
     {
+      "id": "promo-09-latecie-1230",
+      "title": "Best of both worlds video #9: approve and pick a date",
+      "description": "Draft is finished. Nothing is posted yet.",
+      "category": "week",
+      "priority": "high",
+      "src_section": "week",
+      "status": "pending",
+      "who": "ken",
+      "due": "",
+      "dueEnd": "",
+      "time": ""
+    },
+    {
       "id": "senior-care-next",
       "title": "Senior care prospects: pick who to approach first",
       "description": "Report done 12/4 with a top 5. Check for overlap with Award Care's markets first.",
@@ -940,30 +966,30 @@
       "time": ""
     },
     {
-      "id": "shanita-after-yes",
-      "title": "Shanita: submit the texting registration",
-      "description": "Waiting on the Terms page age line, then a re-scan and the final submit.",
+      "id": "shanita-ebook-1226",
+      "title": "Shanita: talk through the e-book refresh and the Facebook group",
+      "description": "E-book sent. Waiting on her OK; Ken's thoughts on the Facebook group still to share.",
       "category": "money",
       "priority": "high",
       "src_section": "money",
       "status": "pending",
       "who": "both",
-      "due": "2026-12-26",
+      "due": "2026-12-30",
       "dueEnd": "",
       "time": ""
     },
     {
-      "id": "shanita-ebook-1226",
-      "title": "Shanita: talk through the e-book refresh and the Facebook group",
-      "description": "E-book sent 12/26. Waiting on her changes or OK; Ken's thoughts on the Facebook group still to share.",
-      "category": "money",
+      "id": "shanita-walkthrough-1230",
+      "title": "Shanita: walk through the new system on Zoom",
+      "description": "Wed 12/30, 10:30–11:30 AM. Her changes are going into the drafts; go live planned Thu 12/31.",
+      "category": "week",
       "priority": "high",
-      "src_section": "money",
+      "src_section": "week",
       "status": "pending",
       "who": "both",
-      "due": "2026-12-29",
+      "due": "2026-12-30",
       "dueEnd": "",
-      "time": ""
+      "time": "10:30 AM"
     },
     {
       "id": "sms-number-a2p",
@@ -992,30 +1018,17 @@
       "time": ""
     },
     {
-      "id": "stacy-kit",
-      "title": "Stacy: watch her start LiveLoop setup",
-      "description": "Setup note sent 12/10. The 9 AM stuck-client email flags her if she doesn't start; weekday nudges go to her too.",
-      "category": "week",
-      "priority": "medium",
-      "who": "both",
-      "due": "",
-      "dueEnd": "",
-      "time": "",
-      "status": "pending",
-      "src_section": "week"
-    },
-    {
-      "id": "stacy-liveloop-setup",
-      "title": "Stacy Williams: LiveLoop setup call (Thu 12/17)",
-      "description": "Once she connects accounts in My LiveLoop, LiveLoop starts on its own.",
+      "id": "stacy-youtube-0105",
+      "title": "Stacy: help set up her YouTube channel",
+      "description": "Tue 1/5, or Wed 1/6 as backup. Then connect it in LiveLoop.",
       "category": "week",
       "priority": "high",
       "src_section": "week",
       "status": "pending",
-      "who": "ken",
-      "due": "2026-12-23",
-      "dueEnd": "",
-      "time": ""
+      "who": "both",
+      "due": "2027-01-05",
+      "dueEnd": "2027-01-06",
+      "time": "10:00"
     },
     {
       "id": "storylines-scale-queue",
@@ -1031,19 +1044,6 @@
       "src_section": "later"
     },
     {
-      "id": "sw-policy-pages-fix",
-      "title": "Miguel: test each of the 3 website forms",
-      "description": "All 3 forms tested; each showed thank-you and emailed a copy.",
-      "category": "money",
-      "priority": "high",
-      "src_section": "money",
-      "status": "pending",
-      "who": "them",
-      "due": "2026-12-26",
-      "dueEnd": "",
-      "time": ""
-    },
-    {
       "id": "sw-remove-holiday-note-0104",
       "title": "Take the holiday note off Shanita's scheduling page",
       "description": "Put the line back to the normal wording with Ken's OK; confirm the test booking was canceled.",
@@ -1055,19 +1055,6 @@
       "due": "2027-01-04",
       "dueEnd": "",
       "time": "9:00 AM"
-    },
-    {
-      "id": "sw-texting-approval-1230",
-      "title": "Check Shanita's texting campaign approval",
-      "description": "Campaign approved. Shanita does a one-time ID check on the 12/29 call, then the number is bought and linked.",
-      "category": "ezra",
-      "priority": "low",
-      "src_section": "ezra",
-      "status": "pending",
-      "who": "Ezra",
-      "due": "2026-12-29",
-      "dueEnd": "",
-      "time": ""
     },
     {
       "id": "t2027-01",
@@ -1109,17 +1096,17 @@
       "time": "10:00 AM"
     },
     {
-      "id": "tharon-atlanta-reply-1226",
-      "title": "Tharon: waiting on times for a quick call (ambassador program)",
-      "description": "Replied 12/26. On the call: the ambassador program and the annual refresh.",
+      "id": "tharon-images-followup-1230",
+      "title": "Follow up with Tharon about her images",
+      "description": "Only if she hasn't sent them. She still needs to add her photos and press Submit.",
       "category": "week",
       "priority": "high",
       "src_section": "week",
       "status": "pending",
-      "who": "them",
+      "who": "ken",
       "due": "2026-12-30",
       "dueEnd": "",
-      "time": ""
+      "time": "2:00 PM"
     },
     {
       "id": "wic-carousels-time-freedom",
@@ -1175,19 +1162,6 @@
       "time": ""
     },
     {
-      "id": "wic-voice-note-0101",
-      "title": "Approve the new WIC 1/1 Voice Note in WIC's LiveLoop",
-      "description": "Replacement made 12/16.",
-      "category": "week",
-      "priority": "high",
-      "src_section": "week",
-      "status": "pending",
-      "who": "you",
-      "due": "2026-12-28",
-      "dueEnd": "",
-      "time": ""
-    },
-    {
       "id": "yadira-connect-1223",
       "title": "Yadira: waiting on her to connect social accounts",
       "description": "Email sent 12/23; LiveLoop then starts on its own.",
@@ -1214,17 +1188,129 @@
       "src_section": "threads"
     },
     {
-      "id": "liveloop-talk-to-ken-1226",
-      "title": "Talk to Ken First button is live on the LiveLoop page",
+      "id": "multi-tab-signin-1229",
+      "title": "LiveLoop sign-in fix: old open tabs no longer block it",
       "description": "",
       "category": "done",
       "priority": "low",
       "who": "",
-      "due": "2026-12-26",
+      "due": "2026-12-29",
       "dueEnd": "",
       "time": "",
       "status": "done",
-      "doneAt": "2026-12-26T17:45:00+00:00",
+      "doneAt": "2026-12-29T00:00:00-05:00",
+      "src_section": ""
+    },
+    {
+      "id": "miguel-next-steps-1223",
+      "title": "Waiting on Miguel: holiday dates on the website calendar",
+      "description": "Website forms tested and working. Calendar still open while Shanita is away; Miguel is out 12/26 to 1/11.",
+      "category": "done",
+      "priority": "high",
+      "who": "both",
+      "due": "2026-12-29",
+      "dueEnd": "",
+      "time": "",
+      "status": "done",
+      "doneAt": "2026-12-29T00:00:00-05:00",
+      "src_section": ""
+    },
+    {
+      "id": "shanita-after-yes",
+      "title": "Shanita: submit the texting registration",
+      "description": "Waiting on the Terms page age line, then a re-scan and the final submit.",
+      "category": "done",
+      "priority": "high",
+      "who": "both",
+      "due": "2026-12-29",
+      "dueEnd": "",
+      "time": "",
+      "status": "done",
+      "doneAt": "2026-12-29T00:00:00-05:00",
+      "src_section": ""
+    },
+    {
+      "id": "sw-policy-pages-fix",
+      "title": "Miguel: test each of the 3 website forms",
+      "description": "All 3 forms tested; each showed thank-you and emailed a copy.",
+      "category": "done",
+      "priority": "high",
+      "who": "them",
+      "due": "2026-12-29",
+      "dueEnd": "",
+      "time": "",
+      "status": "done",
+      "doneAt": "2026-12-29T00:00:00-05:00",
+      "src_section": ""
+    },
+    {
+      "id": "sw-texting-approval-1230",
+      "title": "Check Shanita's texting campaign approval",
+      "description": "Campaign approved. Shanita does a one-time ID check on the 12/29 call, then the number is bought and linked.",
+      "category": "done",
+      "priority": "low",
+      "who": "Ezra",
+      "due": "2026-12-29",
+      "dueEnd": "",
+      "time": "",
+      "status": "done",
+      "doneAt": "2026-12-29T00:00:00-05:00",
+      "src_section": ""
+    },
+    {
+      "id": "tharon-atlanta-reply-1226",
+      "title": "Tharon: waiting on times for a quick call (ambassador program)",
+      "description": "Replied 12/26. On the call: the ambassador program and the annual refresh.",
+      "category": "done",
+      "priority": "high",
+      "who": "them",
+      "due": "2026-12-29",
+      "dueEnd": "",
+      "time": "",
+      "status": "done",
+      "doneAt": "2026-12-29T00:00:00-05:00",
+      "src_section": ""
+    },
+    {
+      "id": "wic-voice-note-0101",
+      "title": "Approve the new WIC 1/1 Voice Note in WIC's LiveLoop",
+      "description": "Replacement made 12/16.",
+      "category": "done",
+      "priority": "high",
+      "who": "you",
+      "due": "2026-12-29",
+      "dueEnd": "",
+      "time": "",
+      "status": "done",
+      "doneAt": "2026-12-29T00:00:00-05:00",
+      "src_section": ""
+    },
+    {
+      "id": "stacy-kit",
+      "title": "Stacy: watch her start LiveLoop setup",
+      "description": "Setup note sent 12/10. The 9 AM stuck-client email flags her if she doesn't start; weekday nudges go to her too.",
+      "category": "done",
+      "priority": "medium",
+      "who": "both",
+      "due": "2026-12-29",
+      "dueEnd": "",
+      "time": "",
+      "status": "done",
+      "doneAt": "2026-12-30T00:50:00+00:00",
+      "src_section": ""
+    },
+    {
+      "id": "stacy-liveloop-setup",
+      "title": "Stacy Williams: LiveLoop setup call (Thu 12/17)",
+      "description": "Once she connects accounts in My LiveLoop, LiveLoop starts on its own.",
+      "category": "done",
+      "priority": "high",
+      "who": "ken",
+      "due": "2026-12-29",
+      "dueEnd": "",
+      "time": "",
+      "status": "done",
+      "doneAt": "2026-12-30T00:50:00+00:00",
       "src_section": ""
     }
   ],
