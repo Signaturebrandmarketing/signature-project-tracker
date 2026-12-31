@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-30T17:06:16.955692Z",
+  "lastUpdated": "2026-12-31T02:05:29.076028Z",
   "updatedBy": "Claude (tracker-sync)",
   "target": 95,
   "actionItems": [
@@ -537,6 +537,19 @@
       "time": ""
     },
     {
+      "id": "january-ad-plan-1230",
+      "title": "Look over the January ad plan",
+      "description": "One page, two decisions: ages for the LiveLoop ads and the 5-question path.",
+      "category": "week",
+      "priority": "high",
+      "src_section": "week",
+      "status": "pending",
+      "who": "ken",
+      "due": "2026-12-31",
+      "dueEnd": "",
+      "time": ""
+    },
+    {
       "id": "jonathan-liveloop-47",
       "title": "Jonathan: LiveLoop account ready, waiting on his setup",
       "description": "Signed up 12/24. Next, he does his setup steps and connects his social accounts.",
@@ -1018,6 +1031,19 @@
       "time": ""
     },
     {
+      "id": "shanita-campaign-review-1231",
+      "title": "Look over the Shanita campaign",
+      "description": "Videos, carousel, client email, ads and dates on one page. All drafts.",
+      "category": "week",
+      "priority": "high",
+      "src_section": "week",
+      "status": "pending",
+      "who": "ken",
+      "due": "2026-12-31",
+      "dueEnd": "",
+      "time": ""
+    },
+    {
       "id": "shanita-ebook-1226",
       "title": "Shanita: talk through the e-book refresh and the Facebook group",
       "description": "E-book sent. Waiting on her OK; Ken's thoughts on the Facebook group still to share.",
@@ -1148,17 +1174,17 @@
       "time": "10:00 AM"
     },
     {
-      "id": "tharon-images-followup-1230",
-      "title": "Follow up with Tharon about her images",
-      "description": "Only if she hasn't sent them. She still needs to add her photos and press Submit.",
+      "id": "tharon-review-0105",
+      "title": "Tharon: last day to ask for changes",
+      "description": "Welcome email sent 12/30. Post Thu 1/7; client email Tue 1/12.",
       "category": "week",
       "priority": "high",
       "src_section": "week",
       "status": "pending",
-      "who": "ken",
-      "due": "2026-12-30",
+      "who": "ezra",
+      "due": "2027-01-05",
       "dueEnd": "",
-      "time": "2:00 PM"
+      "time": "9:15 AM"
     },
     {
       "id": "wic-carousels-time-freedom",
@@ -1349,6 +1375,20 @@
       "time": "",
       "status": "done",
       "doneAt": "2026-12-29T00:00:00-05:00",
+      "src_section": ""
+    },
+    {
+      "id": "tharon-images-followup-1230",
+      "title": "Follow up with Tharon about her images",
+      "description": "Only if she hasn't sent them. She still needs to add her photos and press Submit.",
+      "category": "done",
+      "priority": "high",
+      "who": "ken",
+      "due": "2026-12-30",
+      "dueEnd": "",
+      "time": "",
+      "status": "done",
+      "doneAt": "2026-12-30T00:00:00-05:00",
       "src_section": ""
     },
     {
