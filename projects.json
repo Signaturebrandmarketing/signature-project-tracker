@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-01T17:06:08.819479Z",
+  "lastUpdated": "2027-01-02T02:05:33.526549Z",
   "updatedBy": "Claude (tracker-sync)",
   "target": 95,
   "actionItems": [
@@ -26,6 +26,19 @@
       "status": "pending",
       "who": "both",
       "due": "2027-01-04",
+      "dueEnd": "",
+      "time": ""
+    },
+    {
+      "id": "amb-one-on-one-0103",
+      "title": "Ambassador one-on-one email goes out Sun 9 AM",
+      "description": "Sent to all ambassadors; Ezra checks it Sunday morning.",
+      "category": "week",
+      "priority": "high",
+      "src_section": "week",
+      "status": "pending",
+      "who": "ezra",
+      "due": "2027-01-03",
       "dueEnd": "",
       "time": ""
     },
@@ -236,6 +249,19 @@
       "due": "2026-12-30",
       "dueEnd": "",
       "time": "10:00 AM"
+    },
+    {
+      "id": "comment-reply-dates-0116",
+      "title": "Update dates in the automatic comment reply after each event",
+      "description": "Take each city out right after its event (Winter Haven, then Orlando).",
+      "category": "ezra",
+      "priority": "low",
+      "src_section": "ezra",
+      "status": "pending",
+      "who": "ezra",
+      "due": "2027-01-13",
+      "dueEnd": "",
+      "time": ""
     },
     {
       "id": "credential-cleanup-ok",
@@ -550,6 +576,19 @@
       "time": ""
     },
     {
+      "id": "instantly-support-0101",
+      "title": "Instantly: waiting on support to restore the six inboxes",
+      "description": "Support was emailed 1/1. Warm-up turns on when they're back.",
+      "category": "week",
+      "priority": "high",
+      "src_section": "week",
+      "status": "pending",
+      "who": "ezra",
+      "due": "2027-01-06",
+      "dueEnd": "",
+      "time": ""
+    },
+    {
       "id": "ip-trademark-review",
       "title": "Trademark & IP review",
       "description": "A focused hour to review the brand protection plan and next steps.",
@@ -586,6 +625,19 @@
       "who": "ken",
       "due": "2026-12-31",
       "dueEnd": "",
+      "time": ""
+    },
+    {
+      "id": "jessica-scott-47-0126",
+      "title": "Jessica: decide on her plan before her free month ends",
+      "description": "Her free month ends Feb 2. Talk to her in person first.",
+      "category": "decide",
+      "priority": "medium",
+      "src_section": "decide",
+      "status": "pending",
+      "who": "you",
+      "due": "2027-01-26",
+      "dueEnd": "2027-02-02",
       "time": ""
     },
     {
@@ -901,6 +953,32 @@
       "src_section": "money"
     },
     {
+      "id": "magazine-chat-signup-0101",
+      "title": "Magazine sign-up in the chats: watch the first few",
+      "description": "Live 1/1. Ezra checks the first real sign-ups.",
+      "category": "ezra",
+      "priority": "low",
+      "src_section": "ezra",
+      "status": "pending",
+      "who": "ezra",
+      "due": "2027-01-08",
+      "dueEnd": "",
+      "time": ""
+    },
+    {
+      "id": "magazine-editorial-design-0104",
+      "title": "Make every client magazine look more editorial",
+      "description": "Ezra brings before-and-after pictures next week. Nothing changes without Ken's yes.",
+      "category": "week",
+      "priority": "high",
+      "src_section": "week",
+      "status": "pending",
+      "who": "both",
+      "due": "2027-01-05",
+      "dueEnd": "2027-01-08",
+      "time": ""
+    },
+    {
       "id": "make-me-a-flyer-feb",
       "title": "Build 'Make me a flyer' (Elite + Platinum)",
       "description": "Client says what's happening; LiveLoop designs it from their real photos and brand kit for approval. Monthly limits set in February.",
@@ -912,6 +990,19 @@
       "time": "",
       "status": "pending",
       "src_section": "later"
+    },
+    {
+      "id": "mark-this-day-0701",
+      "title": "Mark this day: look back at January 1, 2027",
+      "description": "Put July's numbers next to where we stood on New Year's night.",
+      "category": "later",
+      "priority": "low",
+      "src_section": "later",
+      "status": "pending",
+      "who": "both",
+      "due": "2027-07-01",
+      "dueEnd": "",
+      "time": ""
     },
     {
       "id": "mc-lastcall-0110",
@@ -1044,6 +1135,19 @@
       "time": ""
     },
     {
+      "id": "one-price-answer-check-0108",
+      "title": "See if the one-price headshot answer gets more bookings",
+      "description": "Live since 1/1 evening. Compare bookings against before.",
+      "category": "ezra",
+      "priority": "low",
+      "src_section": "ezra",
+      "status": "pending",
+      "who": "ezra",
+      "due": "2027-01-08",
+      "dueEnd": "",
+      "time": ""
+    },
+    {
       "id": "orlando-feb-date",
       "title": "Pick the February Orlando headshot date",
       "description": "Once Ken gives the date, time and venue, Ezra opens it and pre-registered people are emailed automatically.",
@@ -1081,6 +1185,32 @@
       "due": "2026-12-30",
       "dueEnd": "",
       "time": "7:00 PM"
+    },
+    {
+      "id": "ron-how-liveloop-works",
+      "title": "Dr. Ron's \"How does LiveLoop work?\" video: pick a date",
+      "description": "Built 1/1. Nothing is scheduled until Ken says so.",
+      "category": "decide",
+      "priority": "medium",
+      "src_section": "decide",
+      "status": "pending",
+      "who": "you",
+      "due": "2027-01-04",
+      "dueEnd": "",
+      "time": ""
+    },
+    {
+      "id": "rule-comment-reply-every-ad",
+      "title": "Standard practice: every new ad gets the automatic comment reply",
+      "description": "Connect each new ad's post the same day it goes live.",
+      "category": "ezra",
+      "priority": "low",
+      "src_section": "ezra",
+      "status": "pending",
+      "who": "ezra",
+      "due": "",
+      "dueEnd": "",
+      "time": ""
     },
     {
       "id": "senior-care-next",
@@ -1146,6 +1276,19 @@
       "due": "2026-12-30",
       "dueEnd": "",
       "time": "10:30 AM"
+    },
+    {
+      "id": "signature-magazine-home-0104",
+      "title": "TOP PRIORITY: finalize the Sig-nuh-ture Magazine site",
+      "description": "One home page that lists every client's magazine. Private draft Monday.",
+      "category": "week",
+      "priority": "high",
+      "src_section": "week",
+      "status": "pending",
+      "who": "both",
+      "due": "2027-01-04",
+      "dueEnd": "",
+      "time": ""
     },
     {
       "id": "sms-number-a2p",
@@ -1331,6 +1474,19 @@
       "time": ""
     },
     {
+      "id": "winter-haven-studio-0113",
+      "title": "Reserve the studio for Winter Haven, Wed Jan 13",
+      "description": "Booking is open 1 to 4 PM. Reserve hours once bookings show.",
+      "category": "week",
+      "priority": "high",
+      "src_section": "week",
+      "status": "pending",
+      "who": "you",
+      "due": "2027-01-11",
+      "dueEnd": "",
+      "time": ""
+    },
+    {
       "id": "yadira-connect-1223",
       "title": "Yadira: waiting on her to connect social accounts",
       "description": "Email sent 12/23; LiveLoop then starts on its own.",
@@ -1357,34 +1513,6 @@
       "src_section": "threads"
     },
     {
-      "id": "stacy-kit",
-      "title": "Stacy: watch her start LiveLoop setup",
-      "description": "Setup note sent 12/10. The 9 AM stuck-client email flags her if she doesn't start; weekday nudges go to her too.",
-      "category": "done",
-      "priority": "medium",
-      "who": "both",
-      "due": "2026-12-29",
-      "dueEnd": "",
-      "time": "",
-      "status": "done",
-      "doneAt": "2026-12-30T00:50:00+00:00",
-      "src_section": ""
-    },
-    {
-      "id": "stacy-liveloop-setup",
-      "title": "Stacy Williams: LiveLoop setup call (Thu 12/17)",
-      "description": "Once she connects accounts in My LiveLoop, LiveLoop starts on its own.",
-      "category": "done",
-      "priority": "high",
-      "who": "ken",
-      "due": "2026-12-29",
-      "dueEnd": "",
-      "time": "",
-      "status": "done",
-      "doneAt": "2026-12-30T00:50:00+00:00",
-      "src_section": ""
-    },
-    {
       "id": "tharon-images-followup-1230",
       "title": "Follow up with Tharon about her images",
       "description": "Only if she hasn't sent them. She still needs to add her photos and press Submit.",
@@ -1396,6 +1524,20 @@
       "time": "",
       "status": "done",
       "doneAt": "2026-12-30T00:00:00-05:00",
+      "src_section": ""
+    },
+    {
+      "id": "winter-haven-next-date",
+      "title": "Next Winter Haven headshot date opened (Wed 1/13)",
+      "description": "",
+      "category": "done",
+      "priority": "low",
+      "who": "",
+      "due": "2027-01-01",
+      "dueEnd": "",
+      "time": "",
+      "status": "done",
+      "doneAt": "2027-01-01T00:00:00-05:00",
       "src_section": ""
     }
   ],
